@@ -34,9 +34,11 @@ export function inferTypeFromPhrase(phrase: string): EntityResult['type'] {
 
 function countOccurrences(haystack: string, needle: string): number {
   if (!needle) return 0;
-  const escaped = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  const matches = haystack.match(new RegExp(escaped, 'gi'));
-  return matches ? matches.length : 0;
+  // Case-insensitive substring count without compiling a RegExp per call.
+  const lowerHaystack = haystack.toLowerCase();
+  const lowerNeedle = needle.toLowerCase();
+  if (!lowerHaystack.includes(lowerNeedle)) return 0;
+  return lowerHaystack.split(lowerNeedle).length - 1;
 }
 
 export interface ExtractEntitiesInput {

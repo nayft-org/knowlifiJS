@@ -86,10 +86,13 @@ export const DOMAIN_LEXICON: Record<string, Array<{ t: string; w: number }>> = {
     { t: 'airline', w: 2.5 },
     { t: 'flights', w: 2 },
     { t: 'flight', w: 1.5 },
-    { t: 'carrier', w: 1.5 },
+    { t: 'carrier', w: 0.5 },
     { t: 'airport', w: 2 },
     { t: 'passengers', w: 2 },
-    { t: 'direct route', w: 2.5 }
+    { t: 'direct route', w: 2.5 },
+    { t: 'airliner', w: 2.5 },
+    { t: 'aircraft', w: 2.5 },
+    { t: 'tarmac', w: 2 }
   ],
   agriculture: [
     { t: 'tonnes', w: 2.5 },
@@ -122,8 +125,113 @@ export const DOMAIN_LEXICON: Record<string, Array<{ t: string; w: number }>> = {
     { t: 'venture', w: 1.5 },
     { t: 'startup', w: 2 },
     { t: 'vc funding', w: 3 }
+  ],
+  space: [
+    { t: 'nasa', w: 3 },
+    { t: 'spacecraft', w: 3 },
+    { t: 'satellite', w: 2.5 },
+    { t: 'orbit', w: 2.5 },
+    { t: 'launch vehicle', w: 3 },
+    { t: 'mission control', w: 3 },
+    { t: 'rover', w: 2.5 },
+    { t: 'astronaut', w: 3 },
+    { t: 'rocket', w: 2 },
+    { t: 'space station', w: 3 },
+    { t: 'lunar', w: 2.5 },
+    { t: 'orbital', w: 2 }
+  ],
+  renewable_energy: [
+    { t: 'renewable energy', w: 3 },
+    { t: 'solar farm', w: 3 },
+    { t: 'wind farm', w: 3 },
+    { t: 'green hydrogen', w: 3 },
+    { t: 'electrolysis', w: 3 },
+    { t: 'carbon emissions', w: 2 },
+    { t: 'clean energy', w: 2.5 },
+    { t: 'solar panel', w: 2.5 },
+    { t: 'wind turbine', w: 2.5 },
+    { t: 'photovoltaic', w: 2.5 },
+    { t: 'hydrogen', w: 1.5 }
+  ],
+  manufacturing: [
+    { t: 'assembly line', w: 3 },
+    { t: 'factory', w: 2 },
+    { t: 'production line', w: 2.5 },
+    { t: 'manufacturing plant', w: 3 },
+    { t: 'output capacity', w: 2 },
+    { t: 'manufacturing', w: 2 },
+    { t: 'production facility', w: 2.5 },
+    { t: 'industrial plant', w: 2.5 },
+    { t: 'units produced', w: 2 }
+  ],
+  logistics: [
+    { t: 'shipment', w: 2.5 },
+    { t: 'freight', w: 2.5 },
+    { t: 'logistics', w: 3 },
+    { t: 'warehouse', w: 2 },
+    { t: 'parcel', w: 2 },
+    { t: 'supply chain', w: 2.5 },
+    { t: 'courier', w: 2 },
+    { t: 'distribution center', w: 2.5 },
+    { t: 'last-mile', w: 2.5 }
+  ],
+  transportation: [
+    { t: 'rail network', w: 2 },
+    { t: 'highway', w: 1.5 },
+    { t: 'transit system', w: 2.5 },
+    { t: 'commuters', w: 2 },
+    { t: 'public transport', w: 2.5 },
+    { t: 'bus route', w: 2 },
+    { t: 'metro line', w: 2.5 }
+  ],
+  aviation: [
+    { t: 'airliner', w: 2.5 },
+    { t: 'aircraft', w: 2.5 },
+    { t: 'runway', w: 2.5 },
+    { t: 'tarmac', w: 2 },
+    { t: 'fleet of aircraft', w: 3 },
+    { t: 'air traffic control', w: 3 },
+    { t: 'jet engine', w: 2.5 },
+    { t: 'cockpit', w: 2.5 }
+  ],
+  maritime: [
+    { t: 'vessel', w: 2.5 },
+    { t: 'cargo ship', w: 3 },
+    { t: 'port authority', w: 2.5 },
+    { t: 'shipping lane', w: 2 },
+    { t: 'tanker', w: 2.5 },
+    { t: 'harbor', w: 2 },
+    { t: 'container ship', w: 3 },
+    { t: 'maritime', w: 2.5 }
   ]
 };
+
+interface CompiledTerm {
+  term: string;
+  weight: number;
+  wordRe: RegExp;
+  flatNeedle: string;
+}
+
+// Precompute the per-term regexes once at module load instead of on every
+// `inferDomain` call (each call previously constructed N regexes per
+// domain, for every record).
+const COMPILED_LEXICON: Record<string, CompiledTerm[]> = Object.fromEntries(
+  Object.entries(DOMAIN_LEXICON).map(([domain, terms]) => [
+    domain,
+    terms.map(({ t: term, w: weight }) => {
+      const needle = term.toLowerCase();
+      const flatNeedle = needle.replace(/\s+/g, '');
+      // Word-boundary match for free text so single-word terms like "crypto"
+      // don't false-positive inside unrelated words like "cryptocurrency".
+      // Allow a trailing "s"/"es" so simple plurals ("patient" -> "patients")
+      // still match, while "crypto" still won't match inside "cryptocurrency".
+      const escaped = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      const wordRe = new RegExp(`\\b${escaped}(s|es)?\\b`);
+      return { term, weight, wordRe, flatNeedle };
+    })
+  ])
+);
 
 export interface InferDomainInput {
   title?: string;
@@ -153,20 +261,11 @@ export function inferDomain({
   const scores: Record<string, number> = {};
   const reasons: Record<string, string[]> = {};
 
-  for (const [domain, terms] of Object.entries(DOMAIN_LEXICON)) {
+  for (const [domain, terms] of Object.entries(COMPILED_LEXICON)) {
     let score = 0;
     const matched: string[] = [];
 
-    for (const { t: term, w: weight } of terms) {
-      const needle = term.toLowerCase();
-      const flatNeedle = needle.replace(/\s+/g, '');
-      // Word-boundary match for free text so single-word terms like "crypto"
-      // don't false-positive inside unrelated words like "cryptocurrency".
-      // Word-boundary match allowing a trailing "s"/"es" so simple plurals
-      // ("patient" -> "patients") still match, while "crypto" still won't
-      // match inside "cryptocurrency".
-      const escaped = needle.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      const wordRe = new RegExp(`\\b${escaped}(s|es)?\\b`);
+    for (const { term, weight, wordRe, flatNeedle } of terms) {
       let hitWhere: string | null = null;
 
       if (wordRe.test(lowerTitle)) {
@@ -208,6 +307,21 @@ export function inferDomain({
       domain: 'general',
       confidence: 0.2,
       reasoning: ['No domain-specific vocabulary matched; defaulting to "general".'],
+      scores
+    };
+  }
+
+  // A lone, weakly-weighted match (e.g. one term scoring < 1 after channel
+  // discounting) is more likely to be noise than a genuine signal - fall
+  // back to "general" rather than overfitting on a single stray keyword,
+  // while still surfacing the near-miss in the reasoning trail.
+  if (bestScore < 1) {
+    return {
+      domain: 'general',
+      confidence: 0.25,
+      reasoning: [
+        `Closest match was "${bestDomain}" but its evidence was too weak (score ${bestScore}); defaulting to "general".`
+      ],
       scores
     };
   }

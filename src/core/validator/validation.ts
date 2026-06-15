@@ -47,10 +47,12 @@ export function validate({
   }
 
   // 3. Entities should be traceable back to the source record.
-  const sourceText = JSON.stringify(record).toLowerCase();
-  for (const entity of entities) {
-    if (!sourceText.includes(entity.name.toLowerCase())) {
-      warnings.push(`Entity "${entity.name}" was not found verbatim in the source record.`);
+  if (entities.length) {
+    const sourceText = JSON.stringify(record).toLowerCase();
+    for (const entity of entities) {
+      if (!sourceText.includes(entity.name.toLowerCase())) {
+        warnings.push(`Entity "${entity.name}" was not found verbatim in the source record.`);
+      }
     }
   }
 

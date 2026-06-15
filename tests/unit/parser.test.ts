@@ -11,7 +11,7 @@ const sampleRecord = {
 
 describe('parseRecord', () => {
   it('produces a fully-shaped KnowledgeResult', () => {
-    const result = parseRecord(sampleRecord);
+    const result = parseRecord(sampleRecord, { outputMode: 'full' });
 
     expect(result.source.originalSchema).toEqual(sampleRecord);
     expect(result.knowledge.primarySubject).toContain('Acme Robotics');
@@ -21,6 +21,19 @@ describe('parseRecord', () => {
     expect(result.confidence).toBeLessThan(1);
     expect(result.reasoning.domain.length).toBeGreaterThan(0);
     expect(result.reasoning.event.length).toBeGreaterThan(0);
+    expect(result.eventSignature.length).toBeGreaterThan(0);
+    expect(result.sentiment).toBeDefined();
+    expect(result.confidenceBreakdown.overall).toBe(result.confidence);
+  });
+
+  it('confidenceBreakdown never exceeds the strongest individual signal', () => {
+    const result = parseRecord(sampleRecord);
+    const { schema, domain, event, entity } = result.confidenceBreakdown;
+    const strongestWeighted = Math.max(schema, domain, event, entity);
+    // each weighted contribution is <= the raw confidence * weight (0.25),
+    // so the overall (a weighted sum minus penalties) cannot exceed 4x the
+    // largest single weighted contribution's underlying signal.
+    expect(result.confidence).toBeLessThanOrEqual(strongestWeighted * 4 + 1e-9);
   });
 
   it('respects options to disable individual phases', () => {

@@ -31,6 +31,19 @@ export interface SchemaResult {
   booleanFields: string[];
   maxDepth: number;
   leaves: SchemaLeaf[];
+  warnings: string[];
+}
+
+/** Safety limits applied during recursive schema scanning. */
+export interface ParserLimits {
+  /** Maximum object/array nesting depth to traverse. */
+  maxDepth: number;
+  /** Maximum number of leaf values to collect. */
+  maxLeaves: number;
+  /** Maximum number of items to scan per array. */
+  maxArrayItems: number;
+  /** Maximum size (in bytes, approximated via JSON length) of an input record. */
+  maxPayloadSizeBytes: number;
 }
 
 /** A candidate entity discovered during field detection, before typing/scoring. */
@@ -113,10 +126,27 @@ export interface ConfidenceInputs {
   validation: ValidationResult;
 }
 
+/** Explainable breakdown of how the overall confidence score was derived. */
+export interface ConfidenceBreakdown {
+  schema: number;
+  domain: number;
+  event: number;
+  entity: number;
+  consistencyPenalty: number;
+  validationPenalty: number;
+  overall: number;
+}
+
+/** Sentiment assessment exposed on the knowledge result, with explainability. */
+export interface SentimentSummary extends SentimentResult {
+  confidence: number;
+  reasoning: string[];
+}
+
 /** The canonical knowledge representation produced for a single record. */
 export interface KnowledgeResult {
   source: {
-    originalSchema: JsonRecord;
+    originalSchema?: JsonRecord;
     detectedSchema: {
       paths: string[];
       textFields: string[];
@@ -141,9 +171,12 @@ export interface KnowledgeResult {
     type: string;
     confidence: number;
   };
+  eventSignature: string;
+  sentiment?: SentimentSummary;
   consistency: ConsistencyResult;
   validation: ValidationResult;
   confidence: number;
+  confidenceBreakdown: ConfidenceBreakdown;
   reasoning: {
     domain: string[];
     event: string[];
@@ -180,6 +213,16 @@ export interface ParserOptions {
   checkConsistency?: boolean;
   /** Run the integrity validation layer. Defaults to `true`. */
   validate?: boolean;
+  /** Compute and expose the public sentiment layer. Defaults to `true`. */
+  includeSentiment?: boolean;
+  /**
+   * Controls how much of the source record is echoed back.
+   * `'slim'` (default) omits `source.originalSchema` to reduce memory
+   * footprint; `'full'` includes it for debugging.
+   */
+  outputMode?: 'full' | 'slim';
+  /** Safety limits applied during recursive schema scanning. */
+  limits?: Partial<ParserLimits>;
   /** Plugins to install at construction time. */
   plugins?: KnowlifiPlugin[];
 }
