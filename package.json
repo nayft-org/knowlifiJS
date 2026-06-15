@@ -74,10 +74,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/your-org/knowlifi.git"
+    "url": "git+https://github.com/nayft-org/knowlifiJS.git"
   },
-  "homepage": "https://github.com/your-org/knowlifi#readme",
+  "homepage": "https://github.com/nayft-org/knowlifiJS#readme",
   "bugs": {
-    "url": "https://github.com/your-org/knowlifi/issues"
+    "url": "https://github.com/nayft-org/knowlifiJS/issues"
   }
 }

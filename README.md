@@ -9,7 +9,7 @@ healthcare, legal, sports, ...), classifies the event/topic, checks for
 internal contradictions, validates the result, and scores its own
 confidence. Every decision comes with a human-readable reasoning trail.
 
-[![CI](https://github.com/your-org/knowlifi/actions/workflows/ci.yml/badge.svg)](https://github.com/your-org/knowlifi/actions/workflows/ci.yml)
+[![CI](https://github.com/nayft-org/knowlifiJS/actions/workflows/ci.yml/badge.svg)](https://github.com/nayft-org/knowlifiJS/actions/workflows/ci.yml)
 [![npm version](https://img.shields.io/npm/v/knowlifi.svg)](https://www.npmjs.com/package/knowlifi)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 
