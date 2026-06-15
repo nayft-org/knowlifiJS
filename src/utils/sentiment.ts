@@ -1,4 +1,4 @@
-import type { SentimentResult } from '../types/index.js';
+import type { SentimentResult, SentimentSummary } from '../types/index.js';
 
 // Small, generic polarity lexicon. Not domain-specific - these are words
 // that signal "things are going up/well" vs "things are going down/badly"
@@ -142,4 +142,29 @@ export function analyzeSentiment(text: string | null | undefined): SentimentResu
   else if (score < -0.15) polarity = 'negative';
 
   return { polarity, score, positiveMatches, negativeMatches };
+}
+
+/**
+ * Wraps `analyzeSentiment` with explainability fields for public exposure:
+ *  - `confidence`: grows with the number of sentiment-bearing words found.
+ *  - `reasoning`: human-readable trail of which words drove the polarity.
+ */
+export function buildSentimentSummary(text: string | null | undefined): SentimentSummary {
+  const result = analyzeSentiment(text);
+  const total = result.positiveMatches.length + result.negativeMatches.length;
+
+  if (total === 0) {
+    return { ...result, confidence: 0, reasoning: ['No sentiment-bearing language detected.'] };
+  }
+
+  const confidence = Math.round(Math.min(0.95, 0.4 + total * 0.1) * 100) / 100;
+  const reasoning: string[] = [];
+  if (result.positiveMatches.length) {
+    reasoning.push(`Positive words: ${result.positiveMatches.join(', ')}`);
+  }
+  if (result.negativeMatches.length) {
+    reasoning.push(`Negative words: ${result.negativeMatches.join(', ')}`);
+  }
+
+  return { ...result, confidence, reasoning };
 }

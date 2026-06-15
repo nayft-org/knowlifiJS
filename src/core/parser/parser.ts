@@ -1,11 +1,13 @@
-import { scanSchema } from '../scanner/schemaScanner.js';
+import { scanSchema, DEFAULT_LIMITS } from '../scanner/schemaScanner.js';
 import { detectFields, buildKnowledge } from '../extractor/knowledgeExtractor.js';
 import { extractEntities } from '../../entities/entityExtractor.js';
 import { inferDomain } from '../../domains/domainInference.js';
 import { detectEvent } from '../../events/eventDetector.js';
+import { buildEventSignature } from '../../events/eventSignature.js';
 import { checkConsistency } from '../validator/consistency.js';
 import { validate } from '../validator/validation.js';
-import { computeOverallConfidence } from '../confidence/confidenceScorer.js';
+import { computeConfidenceBreakdown } from '../confidence/confidenceScorer.js';
+import { buildSentimentSummary } from '../../utils/sentiment.js';
 import type {
   ConsistencyResult,
   DomainResult,
@@ -14,16 +16,20 @@ import type {
   JsonRecord,
   JsonValue,
   KnowledgeResult,
+  ParserLimits,
   ParserOptions,
+  SchemaResult,
   ValidationResult
 } from '../../types/index.js';
 
-const DEFAULT_OPTIONS: Required<Omit<ParserOptions, 'plugins'>> = {
+const DEFAULT_OPTIONS: Required<Omit<ParserOptions, 'plugins' | 'limits'>> = {
   detectDomain: true,
   detectEvents: true,
   extractEntities: true,
   checkConsistency: true,
-  validate: true
+  validate: true,
+  includeSentiment: true,
+  outputMode: 'slim'
 };
 
 const EMPTY_DOMAIN: DomainResult = { domain: 'unknown', confidence: 0, reasoning: [], scores: {} };
@@ -38,7 +44,17 @@ const EMPTY_CONSISTENCY: ConsistencyResult = {
   reason: null,
   details: null
 };
-const EMPTY_VALIDATION: ValidationResult = { passed: true, warnings: [] };
+
+const EMPTY_SCHEMA: SchemaResult = {
+  paths: [],
+  textFields: [],
+  dateFields: [],
+  numericFields: [],
+  booleanFields: [],
+  maxDepth: 0,
+  leaves: [],
+  warnings: []
+};
 
 /**
  * Converts a single raw JSON record (object) of unknown shape into the
@@ -47,8 +63,16 @@ const EMPTY_VALIDATION: ValidationResult = { passed: true, warnings: [] };
  */
 export function parseRecord(record: JsonRecord, options: ParserOptions = {}): KnowledgeResult {
   const opts = { ...DEFAULT_OPTIONS, ...options };
+  const limits: ParserLimits = { ...DEFAULT_LIMITS, ...options.limits };
 
-  const schema = scanSchema(record as JsonValue);
+  // --- Phase 1: payload size guard ---
+  // Approximate the payload size via its JSON length. Oversized payloads
+  // skip the recursive schema scan entirely (graceful degradation) rather
+  // than throwing.
+  const approxSizeBytes = JSON.stringify(record).length;
+  const payloadOversized = approxSizeBytes > limits.maxPayloadSizeBytes;
+
+  const schema = payloadOversized ? EMPTY_SCHEMA : scanSchema(record as JsonValue, limits);
   const detected = detectFields(schema);
 
   const entities: EntityResult[] = opts.extractEntities
@@ -72,6 +96,16 @@ export function parseRecord(record: JsonRecord, options: ParserOptions = {}): Kn
 
   const event: EventResult = opts.detectEvents ? detectEvent(knowledge.combinedText) : EMPTY_EVENT;
 
+  const eventSignature = buildEventSignature({
+    eventType: event.type,
+    entities,
+    primarySubject: knowledge.primarySubject
+  });
+
+  const sentiment = opts.includeSentiment
+    ? buildSentimentSummary(knowledge.combinedText)
+    : undefined;
+
   const consistency: ConsistencyResult = opts.checkConsistency
     ? checkConsistency({
         title: detected.title,
@@ -89,7 +123,16 @@ export function parseRecord(record: JsonRecord, options: ParserOptions = {}): Kn
         event,
         consistency
       })
-    : EMPTY_VALIDATION;
+    : { passed: true, warnings: [] };
+
+  // Surface schema-scan safety warnings (depth/leaves/array/circular limits
+  // and oversized payloads) through the validation layer.
+  const extraWarnings: string[] = [...schema.warnings];
+  if (payloadOversized) extraWarnings.push('payload_size_exceeded');
+  if (extraWarnings.length) {
+    validation.warnings = [...validation.warnings, ...extraWarnings];
+    validation.passed = validation.warnings.length === 0;
+  }
 
   // --- Confidence inputs ---
   // schema confidence: did we actually find a title and a description?
@@ -101,7 +144,7 @@ export function parseRecord(record: JsonRecord, options: ParserOptions = {}): Kn
     ? Math.round((entities.reduce((sum, e) => sum + e.confidence, 0) / entities.length) * 100) / 100
     : 0.3; // no entities found is itself a (mild) signal of low extraction confidence
 
-  const overallConfidence = computeOverallConfidence({
+  const confidenceBreakdown = computeConfidenceBreakdown({
     schemaConfidence,
     domainConfidence: domain.confidence,
     eventConfidence: event.confidence,
@@ -112,7 +155,7 @@ export function parseRecord(record: JsonRecord, options: ParserOptions = {}): Kn
 
   return {
     source: {
-      originalSchema: record,
+      ...(opts.outputMode === 'full' ? { originalSchema: record } : {}),
       detectedSchema: {
         paths: schema.paths,
         textFields: schema.textFields,
@@ -137,9 +180,12 @@ export function parseRecord(record: JsonRecord, options: ParserOptions = {}): Kn
       type: event.type,
       confidence: event.confidence
     },
+    eventSignature,
+    ...(sentiment ? { sentiment } : {}),
     consistency,
     validation,
-    confidence: overallConfidence,
+    confidence: confidenceBreakdown.overall,
+    confidenceBreakdown,
     reasoning: {
       domain: domain.reasoning,
       event: event.reasoning

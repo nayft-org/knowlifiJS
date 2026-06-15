@@ -51,4 +51,47 @@ describe('inferDomain', () => {
     });
     expect(result.confidence).toBeLessThan(1);
   });
+
+  it('detects space domain for NASA mission text', () => {
+    const result = inferDomain({
+      title: 'NASA Mission Successfully Launches New Satellite into Orbit',
+      description:
+        'The NASA mission control team confirmed the spacecraft reached orbit after launch from the space station.',
+      keywords: [],
+      schema: { paths: [] }
+    });
+    expect(result.domain).toBe('space');
+  });
+
+  it('detects renewable_energy domain for green hydrogen text, not agriculture', () => {
+    const result = inferDomain({
+      title: 'Green Hydrogen Plant Begins Production',
+      description:
+        'The new green hydrogen facility uses electrolysis powered by a wind farm to produce clean energy and reduce carbon emissions.',
+      keywords: [],
+      schema: { paths: [] }
+    });
+    expect(result.domain).toBe('renewable_energy');
+  });
+
+  it('detects logistics domain for a DHL shipment, not airline', () => {
+    const result = inferDomain({
+      title: 'DHL Shipment Delayed at Distribution Center',
+      description:
+        'DHL reported a delay in freight shipment as the parcel moved through the warehouse and supply chain.',
+      keywords: [],
+      schema: { paths: [] }
+    });
+    expect(result.domain).toBe('logistics');
+  });
+
+  it('detects manufacturing domain', () => {
+    const result = inferDomain({
+      title: 'New Manufacturing Plant Opens Assembly Line',
+      description: 'The factory increased its production line output capacity for the new manufacturing plant.',
+      keywords: [],
+      schema: { paths: [] }
+    });
+    expect(result.domain).toBe('manufacturing');
+  });
 });

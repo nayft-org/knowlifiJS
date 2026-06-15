@@ -131,19 +131,154 @@ See [Extensibility](#extensibility) below for the plugin contract.
 
 ## Configuration
 
-`ParserOptions` (all default to `true`):
+`ParserOptions`:
 
-| Option             | Type               | Default | Description                                          |
-| ------------------ | ------------------ | ------- | ---------------------------------------------------- |
-| `detectDomain`     | `boolean`          | `true`  | Run domain inference (`result.domain`).              |
-| `detectEvents`     | `boolean`          | `true`  | Run event/topic classification (`result.event`).     |
-| `extractEntities`  | `boolean`          | `true`  | Run entity extraction (`result.knowledge.entities`). |
-| `checkConsistency` | `boolean`          | `true`  | Run the headline/summary contradiction check.        |
-| `validate`         | `boolean`          | `true`  | Run the integrity validation layer.                  |
-| `plugins`          | `KnowlifiPlugin[]` | `[]`    | Plugins to register at construction time.            |
+| Option             | Type                    | Default    | Description                                          |
+| ------------------ | ----------------------- | ---------- | ---------------------------------------------------- |
+| `detectDomain`     | `boolean`               | `true`     | Run domain inference (`result.domain`).              |
+| `detectEvents`     | `boolean`               | `true`     | Run event/topic classification (`result.event`).     |
+| `extractEntities`  | `boolean`               | `true`     | Run entity extraction (`result.knowledge.entities`). |
+| `checkConsistency` | `boolean`               | `true`     | Run the headline/summary contradiction check.        |
+| `validate`         | `boolean`               | `true`     | Run the integrity validation layer.                  |
+| `includeSentiment` | `boolean`               | `true`     | Compute and expose `result.sentiment`.               |
+| `outputMode`       | `'full' \| 'slim'`      | `'slim'`   | Whether to echo `source.originalSchema`. See [Output Modes](#output-modes). |
+| `limits`           | `Partial<ParserLimits>` | see below  | Recursion/payload safety limits. See [Security Limits](#security-limits). |
+| `plugins`          | `KnowlifiPlugin[]`      | `[]`       | Plugins to register at construction time.            |
 
 Disabled phases return neutral placeholder values (e.g. `{ name: 'unknown', confidence: 0 }`)
 so the result shape is always stable.
+
+## Output Modes
+
+By default (`outputMode: 'slim'`), the result omits `source.originalSchema`
+to keep memory usage down — only `source.detectedSchema` (the flattened
+paths/field types KnowlifiJS discovered) is included. Use
+`outputMode: 'full'` to also echo back the original record, e.g. for
+debugging:
+
+```ts
+const slim = await parse(record); // result.source.originalSchema === undefined
+const full = await parse(record, { outputMode: 'full' }); // result.source.originalSchema === record
+```
+
+## Security Limits
+
+Schema scanning enforces safety limits so that deeply nested, circular, or
+oversized input can never cause unbounded work or crash the process.
+Limits are never enforced by throwing — traversal stops early and a warning
+is appended to `result.validation.warnings` (which also sets
+`result.validation.passed = false`).
+
+```ts
+interface ParserLimits {
+  maxDepth: number;           // default 20
+  maxLeaves: number;          // default 500
+  maxArrayItems: number;      // default 100
+  maxPayloadSizeBytes: number; // default 2 * 1024 * 1024 (2MB)
+}
+```
+
+Possible warnings: `max_depth_exceeded`, `max_leaves_exceeded`,
+`max_array_items_exceeded`, `circular_reference_detected`,
+`payload_size_exceeded`.
+
+```ts
+const result = await parse(record, {
+  limits: { maxDepth: 10, maxArrayItems: 50 }
+});
+```
+
+## Adapters
+
+Lightweight, dependency-free adapters convert common feed formats into
+records ready for `parse()`/`parseAll()`:
+
+```ts
+import { parseJsonFeed, parseRssFeed, parse } from 'knowlifijs';
+
+// JSON Feed (https://jsonfeed.org)
+const records = parseJsonFeed(jsonFeedDocument);
+const results = await parse(records);
+
+// RSS 2.0 XML
+const rssRecords = parseRssFeed(rssXmlString);
+const rssResults = await parse(rssRecords);
+```
+
+`parseRssFeed` extracts `title`, `description`, `link`, `pubDate`, `guid`,
+`author` and `category` from each `<item>`, decodes basic XML entities, and
+strips `CDATA` wrappers. Unrecognized tags are ignored; malformed XML never
+throws.
+
+## Event Signatures
+
+Every result includes a deterministic `eventSignature` string, intended for
+future semantic deduplication of equivalent records (e.g. the same funding
+round reported by multiple sources):
+
+```ts
+result.eventSignature; // "funding_round:openai:microsoft"
+```
+
+It's built from the detected event type plus the top entities (or the
+primary subject if no entities were found), slugified and joined with `:`.
+
+## Sentiment Analysis
+
+When `includeSentiment` is enabled (default), each result includes a
+`sentiment` field:
+
+```ts
+result.sentiment;
+// {
+//   polarity: 'positive',
+//   score: 0.6,
+//   positiveMatches: ['surged', 'growth'],
+//   negativeMatches: [],
+//   confidence: 0.6,
+//   reasoning: ['Positive words: surged, growth']
+// }
+```
+
+Set `includeSentiment: false` to omit it.
+
+## Performance Notes
+
+- Domain lexicon regexes are compiled once at module load, not per record.
+- Entity occurrence counting avoids per-call regex compilation.
+- The integrity validation layer skips `JSON.stringify(record)` entirely
+  when there are no extracted entities to verify.
+- Default `outputMode: 'slim'` avoids retaining the original record in
+  every result.
+
+See [`benchmarks/REPORT.md`](./benchmarks/REPORT.md) for before/after
+numbers. Run `npm run bench` to reproduce locally.
+
+## Socialyx Integration Example
+
+```ts
+import { Parser, parseRssFeed } from 'knowlifijs';
+
+const parser = new Parser({
+  outputMode: 'slim',
+  limits: { maxDepth: 15, maxPayloadSizeBytes: 1 * 1024 * 1024 },
+  includeSentiment: true
+});
+
+const records = parseRssFeed(rssXmlFromUpstream);
+const results = await parser.parseAll(records);
+
+for (const result of results) {
+  if (!result.validation.passed) continue; // skip records that hit safety limits
+  socialyx.ingest({
+    subject: result.knowledge.primarySubject,
+    domain: result.domain.name,
+    event: result.eventSignature,
+    sentiment: result.sentiment?.polarity,
+    confidence: result.confidence
+  });
+}
+```
 
 ## Architecture
 
@@ -151,7 +286,11 @@ so the result shape is always stable.
 JSON record
    │
    ▼
+payload size guard   — reject-gracefully if > maxPayloadSizeBytes
+   │
+   ▼
 scanSchema()         — flatten into typed paths/leaves
+                        (depth/leaves/array limits, circular-ref detection)
    │
    ▼
 detectFields()       — find title, description, entity candidates, dates
@@ -162,16 +301,18 @@ extractEntities()    — type + score entities
    ▼
 buildKnowledge()      — primarySubject, keywords, textSummary
    │
-   ├─▶ inferDomain()      — domain + confidence + reasoning
-   ├─▶ detectEvent()      — event category/type + confidence + reasoning
-   ├─▶ checkConsistency() — headline/summary/event contradiction check
-   └─▶ validate()         — integrity warnings
+   ├─▶ inferDomain()         — domain + confidence + reasoning
+   ├─▶ detectEvent()         — event category/type + confidence + reasoning
+   ├─▶ buildEventSignature() — deterministic dedup key
+   ├─▶ buildSentimentSummary() — sentiment polarity + confidence (optional)
+   ├─▶ checkConsistency()    — headline/summary/event contradiction check
+   └─▶ validate()            — integrity + safety-limit warnings
    │
    ▼
-computeOverallConfidence() — combine all signals into one score
+computeConfidenceBreakdown() — combine all signals + explainable breakdown
    │
    ▼
-KnowledgeResult
+KnowledgeResult (outputMode: 'slim' | 'full')
 ```
 
 Each phase lives in its own module under `src/` and can be imported and
@@ -186,7 +327,7 @@ import { scanSchema, detectFields, inferDomain } from 'knowlifijs';
 ```ts
 interface KnowledgeResult {
   source: {
-    originalSchema: JsonRecord;
+    originalSchema?: JsonRecord; // only present when outputMode: 'full'
     detectedSchema: {
       paths: string[];
       textFields: string[];
@@ -204,9 +345,12 @@ interface KnowledgeResult {
   };
   domain: { name: string; confidence: number };
   event: { category: string; type: string; confidence: number };
+  eventSignature: string;
+  sentiment?: SentimentSummary; // present unless includeSentiment: false
   consistency: ConsistencyResult;
   validation: ValidationResult;
   confidence: number;
+  confidenceBreakdown: ConfidenceBreakdown;
   reasoning: { domain: string[]; event: string[] };
 }
 ```
