@@ -5,8 +5,8 @@ Thanks for your interest in improving KnowlifiJS!
 ## Getting started
 
 ```bash
-git clone https://github.com/your-org/knowlifi.git
-cd knowlifi
+git clone https://github.com/nayft-org/knowlifiJS.git
+cd knowlifiJS
 npm install
 ```
 

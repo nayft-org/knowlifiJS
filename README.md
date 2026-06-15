@@ -10,7 +10,7 @@ internal contradictions, validates the result, and scores its own
 confidence. Every decision comes with a human-readable reasoning trail.
 
 [![CI](https://github.com/nayft-org/knowlifiJS/actions/workflows/ci.yml/badge.svg)](https://github.com/nayft-org/knowlifiJS/actions/workflows/ci.yml)
-[![npm version](https://img.shields.io/npm/v/knowlifi.svg)](https://www.npmjs.com/package/knowlifi)
+[![npm version](https://img.shields.io/npm/v/knowlifijs.svg)](https://www.npmjs.com/package/knowlifijs)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE)
 
 ---
@@ -43,7 +43,7 @@ event was chosen.
 ## Installation
 
 ```bash
-npm install knowlifi
+npm install knowlifijs
 ```
 
 Works in Node.js (>= 18) and modern browsers. Ships ESM + CommonJS builds
@@ -52,7 +52,7 @@ with full TypeScript declarations.
 ## Quick Start
 
 ```ts
-import { parse } from 'knowlifi';
+import { parse } from 'knowlifijs';
 
 const result = await parse({
   headline: 'Acme Robotics raises $50M in Series B funding',
@@ -86,7 +86,7 @@ Use the `Parser` class for repeated parsing with shared options, and to
 register plugins:
 
 ```ts
-import { Parser } from 'knowlifi';
+import { Parser } from 'knowlifijs';
 
 const parser = new Parser({
   detectDomain: true,
@@ -105,8 +105,8 @@ const results = await parser.parseAll([recordA, recordB]);
 Plugins can post-process every parsed record without modifying core code:
 
 ```ts
-import { Parser } from 'knowlifi';
-import type { KnowlifiPlugin } from 'knowlifi';
+import { Parser } from 'knowlifijs';
+import type { KnowlifiPlugin } from 'knowlifijs';
 
 const tagHighConfidence: KnowlifiPlugin = {
   name: 'tag-high-confidence',
@@ -178,7 +178,7 @@ Each phase lives in its own module under `src/` and can be imported and
 used independently for advanced/extension scenarios:
 
 ```ts
-import { scanSchema, detectFields, inferDomain } from 'knowlifi';
+import { scanSchema, detectFields, inferDomain } from 'knowlifijs';
 ```
 
 ## Output Format

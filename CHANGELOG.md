@@ -1,4 +1,4 @@
-# knowlifi
+# knowlifijs
 
 ## 0.1.0
 

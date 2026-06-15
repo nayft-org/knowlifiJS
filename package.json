@@ -1,5 +1,5 @@
 {
-  "name": "knowlifi",
+  "name": "knowlifijs",
   "version": "0.1.0",
   "description": "Turn arbitrary JSON into structured, explainable knowledge: schema discovery, domain detection, event classification, entity extraction, validation and confidence scoring.",
   "keywords": [
