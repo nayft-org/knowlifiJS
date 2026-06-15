@@ -1,0 +1,902 @@
+[
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Record Q2 Profit Amid Rising Demand",
+      "summary": "TotalEnergies posted net income of $13.3B for Q3 2026, beating analyst expectations as Brent crude averaged $58/barrel. The company attributed results to strong LNG demand.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 13273081639,
+      "publishedAt": "2026-11-06"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Strong Q4 Profit Amid Rising Demand",
+      "summary": "BP posted net income of $30.4B for Q1 2026, beating analyst expectations as Brent crude averaged $92/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "BP",
+      "netIncomeUSD": 30415227223,
+      "publishedAt": "2026-10-09"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Lower-Than-Expected Q4 Profit Amid Rising Demand",
+      "summary": "BP posted net income of $14.4B for Q4 2026, missing analyst expectations as Brent crude averaged $81/barrel. The company attributed results to strong LNG demand.",
+      "company": "BP",
+      "netIncomeUSD": 14350203308,
+      "publishedAt": "2025-02-11"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Strong Q4 Profit Amid Market Volatility",
+      "summary": "Chevron posted net income of $25.1B for Q2 2025, missing analyst expectations as Brent crude averaged $72/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Chevron",
+      "netIncomeUSD": 25092189509,
+      "publishedAt": "2025-01-18"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Record Q2 Profit Amid Rising Demand",
+      "summary": "Chevron posted net income of $12.7B for Q2 2026, missing analyst expectations as Brent crude averaged $67/barrel. The company attributed results to strong LNG demand.",
+      "company": "Chevron",
+      "netIncomeUSD": 12653963873,
+      "publishedAt": "2026-10-02"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Record Q2 Profit Amid Falling Oil Prices",
+      "summary": "ExxonMobil posted net income of $26.6B for Q1 2026, beating analyst expectations as Brent crude averaged $94/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 26585927519,
+      "publishedAt": "2025-01-14"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Strong Q3 Profit Amid Rising Demand",
+      "summary": "BP posted net income of $9.7B for Q2 2026, beating analyst expectations as Brent crude averaged $62/barrel. The company attributed results to strong LNG demand.",
+      "company": "BP",
+      "netIncomeUSD": 9681207798,
+      "publishedAt": "2026-05-20"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Record Q3 Profit Amid Falling Oil Prices",
+      "summary": "TotalEnergies posted net income of $3.5B for Q1 2025, beating analyst expectations as Brent crude averaged $80/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 3520045631,
+      "publishedAt": "2025-06-05"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Strong Q1 Profit Amid Falling Oil Prices",
+      "summary": "BP posted net income of $1.0B for Q4 2026, beating analyst expectations as Brent crude averaged $71/barrel. The company attributed results to strong LNG demand.",
+      "company": "BP",
+      "netIncomeUSD": 1038282607,
+      "publishedAt": "2025-12-11"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Strong Q2 Profit Amid Falling Oil Prices",
+      "summary": "Chevron posted net income of $28.7B for Q3 2026, beating analyst expectations as Brent crude averaged $77/barrel. The company attributed results to strong LNG demand.",
+      "company": "Chevron",
+      "netIncomeUSD": 28727081794,
+      "publishedAt": "2025-04-02"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Lower-Than-Expected Q4 Profit Amid Rising Demand",
+      "summary": "Chevron posted net income of $1.8B for Q1 2026, missing analyst expectations as Brent crude averaged $70/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Chevron",
+      "netIncomeUSD": 1802690946,
+      "publishedAt": "2026-06-02"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Lower-Than-Expected Q3 Profit Amid Market Volatility",
+      "summary": "BP posted net income of $26.7B for Q2 2025, beating analyst expectations as Brent crude averaged $68/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "BP",
+      "netIncomeUSD": 26705169628,
+      "publishedAt": "2026-05-22"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Strong Q4 Profit Amid Rising Demand",
+      "summary": "TotalEnergies posted net income of $27.4B for Q3 2025, beating analyst expectations as Brent crude averaged $74/barrel. The company attributed results to strong LNG demand.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 27365554681,
+      "publishedAt": "2026-07-06"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Strong Q2 Profit Amid Market Volatility",
+      "summary": "Shell posted net income of $27.9B for Q4 2025, missing analyst expectations as Brent crude averaged $55/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Shell",
+      "netIncomeUSD": 27903115230,
+      "publishedAt": "2025-02-05"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Strong Q2 Profit Amid Falling Oil Prices",
+      "summary": "TotalEnergies posted net income of $26.3B for Q4 2025, beating analyst expectations as Brent crude averaged $74/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 26256897627,
+      "publishedAt": "2026-01-22"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Saudi Aramco Reports Strong Q1 Profit Amid Market Volatility",
+      "summary": "Saudi Aramco posted net income of $2.4B for Q3 2026, beating analyst expectations as Brent crude averaged $64/barrel. The company attributed results to strong LNG demand.",
+      "company": "Saudi Aramco",
+      "netIncomeUSD": 2372798445,
+      "publishedAt": "2025-04-28"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Record Q1 Profit Amid Market Volatility",
+      "summary": "BP posted net income of $26.6B for Q2 2025, missing analyst expectations as Brent crude averaged $81/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "BP",
+      "netIncomeUSD": 26573774956,
+      "publishedAt": "2025-08-11"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Record Q1 Profit Amid Falling Oil Prices",
+      "summary": "BP posted net income of $25.0B for Q1 2025, beating analyst expectations as Brent crude averaged $92/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "BP",
+      "netIncomeUSD": 25044398117,
+      "publishedAt": "2026-06-23"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Record Q4 Profit Amid Market Volatility",
+      "summary": "Chevron posted net income of $7.8B for Q1 2025, missing analyst expectations as Brent crude averaged $89/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Chevron",
+      "netIncomeUSD": 7823175257,
+      "publishedAt": "2025-06-27"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Record Q3 Profit Amid Market Volatility",
+      "summary": "Chevron posted net income of $33.8B for Q3 2025, missing analyst expectations as Brent crude averaged $89/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Chevron",
+      "netIncomeUSD": 33829429448,
+      "publishedAt": "2025-07-04"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Strong Q2 Profit Amid Falling Oil Prices",
+      "summary": "Chevron posted net income of $3.9B for Q3 2025, missing analyst expectations as Brent crude averaged $81/barrel. The company attributed results to strong LNG demand.",
+      "company": "Chevron",
+      "netIncomeUSD": 3933217062,
+      "publishedAt": "2025-04-01"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Lower-Than-Expected Q2 Profit Amid Market Volatility",
+      "summary": "ExxonMobil posted net income of $17.2B for Q1 2025, beating analyst expectations as Brent crude averaged $63/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 17193377158,
+      "publishedAt": "2026-10-13"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Lower-Than-Expected Q3 Profit Amid Rising Demand",
+      "summary": "BP posted net income of $3.2B for Q3 2026, beating analyst expectations as Brent crude averaged $77/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "BP",
+      "netIncomeUSD": 3233008514,
+      "publishedAt": "2025-08-14"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Saudi Aramco Reports Record Q1 Profit Amid Rising Demand",
+      "summary": "Saudi Aramco posted net income of $31.0B for Q2 2025, beating analyst expectations as Brent crude averaged $94/barrel. The company attributed results to strong LNG demand.",
+      "company": "Saudi Aramco",
+      "netIncomeUSD": 31036888884,
+      "publishedAt": "2026-05-25"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Strong Q3 Profit Amid Falling Oil Prices",
+      "summary": "ExxonMobil posted net income of $16.5B for Q1 2025, missing analyst expectations as Brent crude averaged $63/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 16481898039,
+      "publishedAt": "2026-03-09"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Lower-Than-Expected Q3 Profit Amid Market Volatility",
+      "summary": "Chevron posted net income of $14.9B for Q1 2025, missing analyst expectations as Brent crude averaged $86/barrel. The company attributed results to strong LNG demand.",
+      "company": "Chevron",
+      "netIncomeUSD": 14884686605,
+      "publishedAt": "2026-05-06"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Strong Q4 Profit Amid Rising Demand",
+      "summary": "TotalEnergies posted net income of $4.7B for Q4 2025, beating analyst expectations as Brent crude averaged $81/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 4722765728,
+      "publishedAt": "2026-03-19"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Strong Q3 Profit Amid Falling Oil Prices",
+      "summary": "Chevron posted net income of $33.3B for Q1 2026, beating analyst expectations as Brent crude averaged $84/barrel. The company attributed results to strong LNG demand.",
+      "company": "Chevron",
+      "netIncomeUSD": 33323771843,
+      "publishedAt": "2025-06-26"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Lower-Than-Expected Q4 Profit Amid Rising Demand",
+      "summary": "Chevron posted net income of $6.0B for Q4 2025, beating analyst expectations as Brent crude averaged $83/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Chevron",
+      "netIncomeUSD": 5977503334,
+      "publishedAt": "2026-02-11"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Saudi Aramco Reports Lower-Than-Expected Q2 Profit Amid Falling Oil Prices",
+      "summary": "Saudi Aramco posted net income of $18.0B for Q1 2026, missing analyst expectations as Brent crude averaged $92/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Saudi Aramco",
+      "netIncomeUSD": 17963412939,
+      "publishedAt": "2025-09-05"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Record Q2 Profit Amid Rising Demand",
+      "summary": "Shell posted net income of $20.6B for Q3 2026, missing analyst expectations as Brent crude averaged $84/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Shell",
+      "netIncomeUSD": 20609105161,
+      "publishedAt": "2026-03-21"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Lower-Than-Expected Q4 Profit Amid Rising Demand",
+      "summary": "Shell posted net income of $22.4B for Q1 2025, missing analyst expectations as Brent crude averaged $89/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Shell",
+      "netIncomeUSD": 22365450074,
+      "publishedAt": "2025-11-21"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Saudi Aramco Reports Strong Q3 Profit Amid Falling Oil Prices",
+      "summary": "Saudi Aramco posted net income of $5.0B for Q4 2025, missing analyst expectations as Brent crude averaged $76/barrel. The company attributed results to strong LNG demand.",
+      "company": "Saudi Aramco",
+      "netIncomeUSD": 4969742424,
+      "publishedAt": "2026-07-19"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Record Q2 Profit Amid Market Volatility",
+      "summary": "Chevron posted net income of $19.0B for Q3 2026, missing analyst expectations as Brent crude averaged $60/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Chevron",
+      "netIncomeUSD": 18989345957,
+      "publishedAt": "2026-06-30"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Record Q3 Profit Amid Market Volatility",
+      "summary": "BP posted net income of $22.8B for Q4 2025, beating analyst expectations as Brent crude averaged $78/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "BP",
+      "netIncomeUSD": 22819631323,
+      "publishedAt": "2025-01-05"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Lower-Than-Expected Q3 Profit Amid Market Volatility",
+      "summary": "TotalEnergies posted net income of $7.9B for Q2 2026, missing analyst expectations as Brent crude averaged $77/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 7886847168,
+      "publishedAt": "2026-04-20"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Saudi Aramco Reports Strong Q1 Profit Amid Falling Oil Prices",
+      "summary": "Saudi Aramco posted net income of $8.0B for Q2 2025, beating analyst expectations as Brent crude averaged $61/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Saudi Aramco",
+      "netIncomeUSD": 7985589743,
+      "publishedAt": "2025-06-03"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Record Q4 Profit Amid Market Volatility",
+      "summary": "Shell posted net income of $3.7B for Q1 2026, missing analyst expectations as Brent crude averaged $65/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Shell",
+      "netIncomeUSD": 3721377569,
+      "publishedAt": "2025-01-24"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Strong Q3 Profit Amid Falling Oil Prices",
+      "summary": "BP posted net income of $25.3B for Q2 2025, beating analyst expectations as Brent crude averaged $67/barrel. The company attributed results to strong LNG demand.",
+      "company": "BP",
+      "netIncomeUSD": 25316247845,
+      "publishedAt": "2026-09-12"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Strong Q1 Profit Amid Rising Demand",
+      "summary": "ExxonMobil posted net income of $4.5B for Q2 2025, beating analyst expectations as Brent crude averaged $86/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 4525480184,
+      "publishedAt": "2025-07-20"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Saudi Aramco Reports Lower-Than-Expected Q2 Profit Amid Rising Demand",
+      "summary": "Saudi Aramco posted net income of $9.3B for Q4 2025, missing analyst expectations as Brent crude averaged $91/barrel. The company attributed results to strong LNG demand.",
+      "company": "Saudi Aramco",
+      "netIncomeUSD": 9334041123,
+      "publishedAt": "2026-01-08"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Strong Q3 Profit Amid Falling Oil Prices",
+      "summary": "ExxonMobil posted net income of $33.1B for Q3 2026, beating analyst expectations as Brent crude averaged $72/barrel. The company attributed results to strong LNG demand.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 33081574019,
+      "publishedAt": "2026-02-05"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Lower-Than-Expected Q4 Profit Amid Market Volatility",
+      "summary": "TotalEnergies posted net income of $22.3B for Q4 2026, beating analyst expectations as Brent crude averaged $79/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 22307466272,
+      "publishedAt": "2026-05-20"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Lower-Than-Expected Q3 Profit Amid Rising Demand",
+      "summary": "ExxonMobil posted net income of $24.0B for Q2 2026, missing analyst expectations as Brent crude averaged $59/barrel. The company attributed results to strong LNG demand.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 24029129368,
+      "publishedAt": "2026-01-25"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Strong Q4 Profit Amid Rising Demand",
+      "summary": "TotalEnergies posted net income of $32.9B for Q2 2026, beating analyst expectations as Brent crude averaged $73/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 32907902072,
+      "publishedAt": "2025-08-23"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Strong Q4 Profit Amid Market Volatility",
+      "summary": "TotalEnergies posted net income of $24.0B for Q2 2026, missing analyst expectations as Brent crude averaged $68/barrel. The company attributed results to strong LNG demand.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 23991706029,
+      "publishedAt": "2026-02-06"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Record Q2 Profit Amid Falling Oil Prices",
+      "summary": "Shell posted net income of $11.8B for Q4 2026, missing analyst expectations as Brent crude averaged $88/barrel. The company attributed results to strong LNG demand.",
+      "company": "Shell",
+      "netIncomeUSD": 11812946091,
+      "publishedAt": "2025-01-05"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Lower-Than-Expected Q2 Profit Amid Falling Oil Prices",
+      "summary": "Chevron posted net income of $22.1B for Q4 2025, missing analyst expectations as Brent crude averaged $74/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Chevron",
+      "netIncomeUSD": 22050030408,
+      "publishedAt": "2026-03-17"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Strong Q1 Profit Amid Rising Demand",
+      "summary": "Chevron posted net income of $12.6B for Q1 2026, missing analyst expectations as Brent crude averaged $58/barrel. The company attributed results to strong LNG demand.",
+      "company": "Chevron",
+      "netIncomeUSD": 12555647400,
+      "publishedAt": "2025-02-02"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Lower-Than-Expected Q4 Profit Amid Rising Demand",
+      "summary": "Chevron posted net income of $18.9B for Q2 2025, beating analyst expectations as Brent crude averaged $84/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Chevron",
+      "netIncomeUSD": 18930923494,
+      "publishedAt": "2025-10-15"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Record Q1 Profit Amid Market Volatility",
+      "summary": "ExxonMobil posted net income of $21.4B for Q4 2026, beating analyst expectations as Brent crude averaged $86/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 21436134217,
+      "publishedAt": "2026-08-28"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Lower-Than-Expected Q1 Profit Amid Falling Oil Prices",
+      "summary": "Shell posted net income of $23.6B for Q1 2025, missing analyst expectations as Brent crude averaged $63/barrel. The company attributed results to strong LNG demand.",
+      "company": "Shell",
+      "netIncomeUSD": 23632936104,
+      "publishedAt": "2026-07-27"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Record Q2 Profit Amid Market Volatility",
+      "summary": "Shell posted net income of $10.1B for Q1 2026, missing analyst expectations as Brent crude averaged $56/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Shell",
+      "netIncomeUSD": 10062117634,
+      "publishedAt": "2025-07-09"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Record Q3 Profit Amid Falling Oil Prices",
+      "summary": "Chevron posted net income of $10.0B for Q1 2025, missing analyst expectations as Brent crude averaged $93/barrel. The company attributed results to strong LNG demand.",
+      "company": "Chevron",
+      "netIncomeUSD": 9994577512,
+      "publishedAt": "2026-12-02"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Record Q2 Profit Amid Rising Demand",
+      "summary": "TotalEnergies posted net income of $25.4B for Q3 2025, beating analyst expectations as Brent crude averaged $61/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 25362496080,
+      "publishedAt": "2025-05-26"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Strong Q1 Profit Amid Rising Demand",
+      "summary": "ExxonMobil posted net income of $12.4B for Q2 2026, missing analyst expectations as Brent crude averaged $66/barrel. The company attributed results to strong LNG demand.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 12410956556,
+      "publishedAt": "2025-09-28"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Strong Q4 Profit Amid Falling Oil Prices",
+      "summary": "ExxonMobil posted net income of $16.3B for Q3 2025, beating analyst expectations as Brent crude averaged $88/barrel. The company attributed results to strong LNG demand.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 16252977889,
+      "publishedAt": "2026-05-23"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Strong Q3 Profit Amid Rising Demand",
+      "summary": "ExxonMobil posted net income of $7.6B for Q3 2026, beating analyst expectations as Brent crude averaged $71/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 7564985137,
+      "publishedAt": "2026-03-18"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Saudi Aramco Reports Strong Q1 Profit Amid Market Volatility",
+      "summary": "Saudi Aramco posted net income of $21.6B for Q2 2026, beating analyst expectations as Brent crude averaged $60/barrel. The company attributed results to strong LNG demand.",
+      "company": "Saudi Aramco",
+      "netIncomeUSD": 21608053367,
+      "publishedAt": "2026-11-13"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Lower-Than-Expected Q3 Profit Amid Market Volatility",
+      "summary": "Shell posted net income of $28.2B for Q2 2026, beating analyst expectations as Brent crude averaged $81/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Shell",
+      "netIncomeUSD": 28247358548,
+      "publishedAt": "2026-05-01"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Record Q4 Profit Amid Rising Demand",
+      "summary": "ExxonMobil posted net income of $29.1B for Q2 2025, missing analyst expectations as Brent crude averaged $71/barrel. The company attributed results to strong LNG demand.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 29105476845,
+      "publishedAt": "2025-04-08"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Strong Q3 Profit Amid Rising Demand",
+      "summary": "ExxonMobil posted net income of $4.6B for Q3 2026, beating analyst expectations as Brent crude averaged $82/barrel. The company attributed results to strong LNG demand.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 4632924185,
+      "publishedAt": "2025-04-14"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Record Q3 Profit Amid Market Volatility",
+      "summary": "ExxonMobil posted net income of $17.1B for Q1 2026, missing analyst expectations as Brent crude averaged $65/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 17120117974,
+      "publishedAt": "2026-08-27"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Lower-Than-Expected Q2 Profit Amid Falling Oil Prices",
+      "summary": "Chevron posted net income of $5.0B for Q4 2025, beating analyst expectations as Brent crude averaged $70/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Chevron",
+      "netIncomeUSD": 5006815018,
+      "publishedAt": "2026-09-05"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Lower-Than-Expected Q4 Profit Amid Falling Oil Prices",
+      "summary": "Shell posted net income of $5.1B for Q3 2026, beating analyst expectations as Brent crude averaged $76/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Shell",
+      "netIncomeUSD": 5079447483,
+      "publishedAt": "2026-09-23"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Record Q4 Profit Amid Rising Demand",
+      "summary": "Chevron posted net income of $7.6B for Q2 2025, beating analyst expectations as Brent crude averaged $68/barrel. The company attributed results to strong LNG demand.",
+      "company": "Chevron",
+      "netIncomeUSD": 7613617807,
+      "publishedAt": "2025-08-23"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Strong Q1 Profit Amid Rising Demand",
+      "summary": "Chevron posted net income of $22.1B for Q3 2025, missing analyst expectations as Brent crude averaged $64/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Chevron",
+      "netIncomeUSD": 22130198999,
+      "publishedAt": "2025-05-29"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Record Q4 Profit Amid Rising Demand",
+      "summary": "Shell posted net income of $29.4B for Q3 2025, beating analyst expectations as Brent crude averaged $90/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Shell",
+      "netIncomeUSD": 29380313716,
+      "publishedAt": "2025-09-01"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Saudi Aramco Reports Record Q4 Profit Amid Rising Demand",
+      "summary": "Saudi Aramco posted net income of $10.6B for Q3 2026, missing analyst expectations as Brent crude averaged $84/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Saudi Aramco",
+      "netIncomeUSD": 10647855910,
+      "publishedAt": "2026-09-13"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Strong Q3 Profit Amid Rising Demand",
+      "summary": "Chevron posted net income of $1.3B for Q1 2026, missing analyst expectations as Brent crude averaged $67/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Chevron",
+      "netIncomeUSD": 1274548823,
+      "publishedAt": "2026-06-18"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Lower-Than-Expected Q2 Profit Amid Rising Demand",
+      "summary": "TotalEnergies posted net income of $23.3B for Q3 2025, beating analyst expectations as Brent crude averaged $57/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 23347244292,
+      "publishedAt": "2026-10-31"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Strong Q4 Profit Amid Rising Demand",
+      "summary": "ExxonMobil posted net income of $33.9B for Q1 2025, missing analyst expectations as Brent crude averaged $56/barrel. The company attributed results to strong LNG demand.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 33918658471,
+      "publishedAt": "2025-05-31"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Strong Q4 Profit Amid Market Volatility",
+      "summary": "TotalEnergies posted net income of $3.5B for Q2 2026, missing analyst expectations as Brent crude averaged $59/barrel. The company attributed results to strong LNG demand.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 3510608411,
+      "publishedAt": "2025-08-07"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Lower-Than-Expected Q2 Profit Amid Market Volatility",
+      "summary": "ExxonMobil posted net income of $3.2B for Q1 2025, missing analyst expectations as Brent crude averaged $69/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 3187141812,
+      "publishedAt": "2025-06-09"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Strong Q2 Profit Amid Rising Demand",
+      "summary": "ExxonMobil posted net income of $18.6B for Q1 2026, missing analyst expectations as Brent crude averaged $68/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 18600562199,
+      "publishedAt": "2026-04-17"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Record Q1 Profit Amid Rising Demand",
+      "summary": "BP posted net income of $17.2B for Q2 2026, missing analyst expectations as Brent crude averaged $55/barrel. The company attributed results to strong LNG demand.",
+      "company": "BP",
+      "netIncomeUSD": 17226446752,
+      "publishedAt": "2026-10-21"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Strong Q1 Profit Amid Rising Demand",
+      "summary": "Shell posted net income of $28.3B for Q2 2025, missing analyst expectations as Brent crude averaged $72/barrel. The company attributed results to strong LNG demand.",
+      "company": "Shell",
+      "netIncomeUSD": 28256966659,
+      "publishedAt": "2025-02-22"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Saudi Aramco Reports Record Q1 Profit Amid Falling Oil Prices",
+      "summary": "Saudi Aramco posted net income of $34.5B for Q4 2025, missing analyst expectations as Brent crude averaged $90/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Saudi Aramco",
+      "netIncomeUSD": 34538817684,
+      "publishedAt": "2025-02-05"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Lower-Than-Expected Q3 Profit Amid Falling Oil Prices",
+      "summary": "ExxonMobil posted net income of $34.3B for Q2 2026, missing analyst expectations as Brent crude averaged $83/barrel. The company attributed results to strong LNG demand.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 34263560038,
+      "publishedAt": "2025-02-18"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Record Q3 Profit Amid Falling Oil Prices",
+      "summary": "ExxonMobil posted net income of $29.6B for Q2 2026, missing analyst expectations as Brent crude averaged $84/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 29555407944,
+      "publishedAt": "2025-12-23"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Strong Q2 Profit Amid Falling Oil Prices",
+      "summary": "Shell posted net income of $3.7B for Q4 2025, beating analyst expectations as Brent crude averaged $59/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Shell",
+      "netIncomeUSD": 3686217445,
+      "publishedAt": "2026-07-17"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Record Q1 Profit Amid Falling Oil Prices",
+      "summary": "TotalEnergies posted net income of $14.5B for Q3 2025, beating analyst expectations as Brent crude averaged $70/barrel. The company attributed results to strong LNG demand.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 14452535355,
+      "publishedAt": "2026-01-20"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Saudi Aramco Reports Lower-Than-Expected Q2 Profit Amid Falling Oil Prices",
+      "summary": "Saudi Aramco posted net income of $18.6B for Q1 2025, beating analyst expectations as Brent crude averaged $89/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Saudi Aramco",
+      "netIncomeUSD": 18611728330,
+      "publishedAt": "2026-07-15"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Record Q2 Profit Amid Falling Oil Prices",
+      "summary": "ExxonMobil posted net income of $28.3B for Q2 2025, missing analyst expectations as Brent crude averaged $88/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 28323130441,
+      "publishedAt": "2026-10-15"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Record Q2 Profit Amid Market Volatility",
+      "summary": "BP posted net income of $14.8B for Q1 2026, beating analyst expectations as Brent crude averaged $79/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "BP",
+      "netIncomeUSD": 14839516889,
+      "publishedAt": "2025-01-13"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Strong Q3 Profit Amid Market Volatility",
+      "summary": "BP posted net income of $21.4B for Q4 2026, missing analyst expectations as Brent crude averaged $66/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "BP",
+      "netIncomeUSD": 21397169803,
+      "publishedAt": "2025-02-13"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Saudi Aramco Reports Record Q3 Profit Amid Market Volatility",
+      "summary": "Saudi Aramco posted net income of $6.8B for Q1 2025, missing analyst expectations as Brent crude averaged $55/barrel. The company attributed results to strong LNG demand.",
+      "company": "Saudi Aramco",
+      "netIncomeUSD": 6813617010,
+      "publishedAt": "2025-04-27"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Strong Q3 Profit Amid Falling Oil Prices",
+      "summary": "BP posted net income of $10.6B for Q3 2025, beating analyst expectations as Brent crude averaged $68/barrel. The company attributed results to strong LNG demand.",
+      "company": "BP",
+      "netIncomeUSD": 10626929484,
+      "publishedAt": "2025-01-07"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Record Q1 Profit Amid Market Volatility",
+      "summary": "Chevron posted net income of $2.6B for Q3 2026, missing analyst expectations as Brent crude averaged $71/barrel. The company attributed results to strong LNG demand.",
+      "company": "Chevron",
+      "netIncomeUSD": 2594783207,
+      "publishedAt": "2026-03-07"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Strong Q4 Profit Amid Rising Demand",
+      "summary": "Chevron posted net income of $7.3B for Q3 2026, beating analyst expectations as Brent crude averaged $93/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Chevron",
+      "netIncomeUSD": 7324815871,
+      "publishedAt": "2026-04-10"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Record Q4 Profit Amid Rising Demand",
+      "summary": "BP posted net income of $3.1B for Q1 2026, beating analyst expectations as Brent crude averaged $82/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "BP",
+      "netIncomeUSD": 3141111200,
+      "publishedAt": "2026-08-22"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Record Q4 Profit Amid Rising Demand",
+      "summary": "Shell posted net income of $2.7B for Q4 2025, beating analyst expectations as Brent crude averaged $78/barrel. The company attributed results to strong LNG demand.",
+      "company": "Shell",
+      "netIncomeUSD": 2721388556,
+      "publishedAt": "2026-05-22"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "ExxonMobil Reports Record Q4 Profit Amid Market Volatility",
+      "summary": "ExxonMobil posted net income of $3.0B for Q3 2025, beating analyst expectations as Brent crude averaged $63/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "ExxonMobil",
+      "netIncomeUSD": 2970386647,
+      "publishedAt": "2026-12-05"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Lower-Than-Expected Q4 Profit Amid Falling Oil Prices",
+      "summary": "TotalEnergies posted net income of $26.5B for Q3 2026, missing analyst expectations as Brent crude averaged $79/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 26458974100,
+      "publishedAt": "2026-05-22"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "BP Reports Record Q1 Profit Amid Rising Demand",
+      "summary": "BP posted net income of $23.4B for Q1 2025, missing analyst expectations as Brent crude averaged $81/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "BP",
+      "netIncomeUSD": 23354417966,
+      "publishedAt": "2026-12-02"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Shell Reports Strong Q1 Profit Amid Rising Demand",
+      "summary": "Shell posted net income of $23.2B for Q2 2026, beating analyst expectations as Brent crude averaged $62/barrel. The company attributed results to divestments of non-core assets.",
+      "company": "Shell",
+      "netIncomeUSD": 23222658083,
+      "publishedAt": "2026-02-11"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Record Q4 Profit Amid Rising Demand",
+      "summary": "Chevron posted net income of $17.1B for Q4 2025, missing analyst expectations as Brent crude averaged $79/barrel. The company attributed results to strong LNG demand.",
+      "company": "Chevron",
+      "netIncomeUSD": 17050816637,
+      "publishedAt": "2026-01-22"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Lower-Than-Expected Q4 Profit Amid Falling Oil Prices",
+      "summary": "Chevron posted net income of $22.4B for Q2 2026, beating analyst expectations as Brent crude averaged $55/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Chevron",
+      "netIncomeUSD": 22375869197,
+      "publishedAt": "2025-10-12"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "Chevron Reports Strong Q2 Profit Amid Rising Demand",
+      "summary": "Chevron posted net income of $14.8B for Q2 2025, missing analyst expectations as Brent crude averaged $91/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "Chevron",
+      "netIncomeUSD": 14829319337,
+      "publishedAt": "2025-05-29"
+    }
+  },
+  {
+    "energyNews": {
+      "headline": "TotalEnergies Reports Strong Q2 Profit Amid Rising Demand",
+      "summary": "TotalEnergies posted net income of $3.6B for Q1 2026, missing analyst expectations as Brent crude averaged $93/barrel. The company attributed results to cost-cutting in refining operations.",
+      "company": "TotalEnergies",
+      "netIncomeUSD": 3550605518,
+      "publishedAt": "2025-10-14"
+    }
+  }
+]

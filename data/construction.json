@@ -1,0 +1,1454 @@
+[
+  {
+    "project": {
+      "name": "Seoul Tunnel",
+      "summary": "Construction of a new transit hub has reached groundbreaking. The project, led by Vantix Corp, aims to modernize aging infrastructure.",
+      "status": "completed",
+      "budgetUSD": 479368936,
+      "contractor": "Meridian Financial",
+      "startDate": "2026-08-03",
+      "expectedCompletion": "2027-08-02",
+      "location": {
+        "city": "Rotterdam, NL",
+        "coords": {
+          "lat": -31.4405,
+          "lon": 173.6567
+        }
+      }
+    },
+    "ref": "CN-620287"
+  },
+  {
+    "project": {
+      "name": "Mumbai Highway Overpass",
+      "summary": "Construction of a new hospital wing has reached final inspection. The project, led by Nexora Inc., aims to modernize aging infrastructure.",
+      "status": "in_progress",
+      "budgetUSD": 540884921,
+      "contractor": "Apex Pharmaceuticals",
+      "startDate": "2025-03-11",
+      "expectedCompletion": "2028-12-18"
+    },
+    "ref": "CN-369125"
+  },
+  {
+    "project": {
+      "name": "Austin Transit Hub",
+      "summary": "Construction of a new tunnel has reached final inspection. The project, led by RouteSense, aims to reduce congestion.",
+      "status": "in_progress",
+      "budgetUSD": 1904560956,
+      "contractor": "Tidewater Shipping",
+      "startDate": "2026-05-20",
+      "expectedCompletion": "2031-12-11"
+    },
+    "ref": "CN-497108"
+  },
+  {
+    "project": {
+      "name": "Manchester Highway Overpass",
+      "summary": "Construction of a new airport terminal has reached groundbreaking. The project, led by Orbital Dynamics, aims to reduce congestion.",
+      "status": "planning",
+      "budgetUSD": 1721257263,
+      "contractor": "Brandt Automotive AG",
+      "startDate": "2025-02-04",
+      "expectedCompletion": "2028-08-26"
+    },
+    "ref": "CN-121053"
+  },
+  {
+    "project": {
+      "name": "Singapore Highway Overpass",
+      "summary": "Construction of a new hospital wing has reached groundbreaking. The project, led by Innotech Semiconductor, aims to reduce congestion.",
+      "status": "in_progress",
+      "budgetUSD": 1576926010,
+      "contractor": "Brightline Corp",
+      "startDate": "2026-07-15",
+      "expectedCompletion": "2027-07-10"
+    },
+    "ref": "CN-454366"
+  },
+  {
+    "project": {
+      "name": "Lisbon Airport Terminal",
+      "summary": "Construction of a new transit hub has reached final inspection. The project, led by Meridian Financial, aims to add capacity for growing populations.",
+      "status": "completed",
+      "budgetUSD": 1915730605,
+      "contractor": "Tidewater Shipping",
+      "startDate": "2025-06-10",
+      "expectedCompletion": "2027-04-20"
+    },
+    "ref": "CN-206176"
+  },
+  {
+    "project": {
+      "name": "Tokyo Tunnel",
+      "summary": "Construction of a new stadium renovation has reached the halfway point. The project, led by Stratos Logistics, aims to add capacity for growing populations.",
+      "status": "planning",
+      "budgetUSD": 111591304,
+      "contractor": "Marlow & Co.",
+      "startDate": "2026-08-09",
+      "expectedCompletion": "2030-01-30"
+    },
+    "ref": "CN-980651"
+  },
+  {
+    "project": {
+      "name": "Lagos Hospital Wing",
+      "summary": "Construction of a new transit hub has reached final inspection. The project, led by Brightline Corp, aims to modernize aging infrastructure.",
+      "status": "completed",
+      "budgetUSD": 1036497376,
+      "contractor": "Cedarwood Group",
+      "startDate": "2025-04-10",
+      "expectedCompletion": "2027-02-22",
+      "location": {
+        "city": "Stuttgart, Germany",
+        "coords": {
+          "lat": 57.2469,
+          "lon": -9.5146
+        }
+      }
+    },
+    "ref": "CN-317005"
+  },
+  {
+    "project": {
+      "name": "Singapore Stadium Renovation",
+      "summary": "Construction of a new tunnel has reached final inspection. The project, led by Crestview Properties, aims to modernize aging infrastructure.",
+      "status": "planning",
+      "budgetUSD": 1383397552,
+      "contractor": "Ironclad Defense",
+      "startDate": "2026-02-01",
+      "expectedCompletion": "2028-01-14"
+    },
+    "ref": "CN-489043"
+  },
+  {
+    "project": {
+      "name": "Dubai Residential Tower",
+      "summary": "Construction of a new airport terminal has reached the planning stage. The project, led by Aurora Biotech, aims to reduce congestion.",
+      "status": "on_hold",
+      "budgetUSD": 570648932,
+      "contractor": "Pinnacle Mutual",
+      "startDate": "2025-10-03",
+      "expectedCompletion": "2030-03-01",
+      "location": {
+        "city": "Singapore",
+        "coords": {
+          "lat": -49.7151,
+          "lon": -56.2351
+        }
+      }
+    },
+    "ref": "CN-164633"
+  },
+  {
+    "project": {
+      "name": "Nairobi Tunnel",
+      "summary": "Construction of a new bridge expansion has reached the planning stage. The project, led by TechGiant Corp, aims to reduce congestion.",
+      "status": "completed",
+      "budgetUSD": 904005532,
+      "contractor": "Ironclad Defense",
+      "startDate": "2026-12-05",
+      "expectedCompletion": "2031-11-11"
+    },
+    "ref": "CN-597889"
+  },
+  {
+    "project": {
+      "name": "Denver Airport Terminal",
+      "summary": "Construction of a new stadium renovation has reached the planning stage. The project, led by Marlow & Co., aims to improve regional connectivity.",
+      "status": "completed",
+      "budgetUSD": 1231685456,
+      "contractor": "Innotech Semiconductor",
+      "startDate": "2026-06-14",
+      "expectedCompletion": "2031-06-28"
+    },
+    "ref": "CN-699245"
+  },
+  {
+    "project": {
+      "name": "Lisbon Residential Tower",
+      "summary": "Construction of a new highway overpass has reached final inspection. The project, led by Orbital Dynamics, aims to add capacity for growing populations.",
+      "status": "in_progress",
+      "budgetUSD": 1741156180,
+      "contractor": "Cedarwood Group",
+      "startDate": "2025-05-10",
+      "expectedCompletion": "2027-03-29",
+      "location": {
+        "city": "Cairo, Egypt",
+        "coords": {
+          "lat": -35.7697,
+          "lon": 116.1231
+        }
+      }
+    },
+    "ref": "CN-543940"
+  },
+  {
+    "project": {
+      "name": "Barcelona Stadium Renovation",
+      "summary": "Construction of a new hospital wing has reached the planning stage. The project, led by Brightline Corp, aims to reduce congestion.",
+      "status": "completed",
+      "budgetUSD": 858313354,
+      "contractor": "Ironclad Defense",
+      "startDate": "2025-11-30",
+      "expectedCompletion": "2031-10-21"
+    },
+    "ref": "CN-389617"
+  },
+  {
+    "project": {
+      "name": "Austin Tunnel",
+      "summary": "Construction of a new highway overpass has reached final inspection. The project, led by Helios Energy, aims to add capacity for growing populations.",
+      "status": "completed",
+      "budgetUSD": 1267578943,
+      "contractor": "Lumina Pharma",
+      "startDate": "2025-04-13",
+      "expectedCompletion": "2027-08-05"
+    },
+    "ref": "CN-690016"
+  },
+  {
+    "project": {
+      "name": "Stuttgart Hospital Wing",
+      "summary": "Construction of a new tunnel has reached the halfway point. The project, led by Marlow & Co., aims to reduce congestion.",
+      "status": "completed",
+      "budgetUSD": 1312736271,
+      "contractor": "Crestview Properties",
+      "startDate": "2025-02-08",
+      "expectedCompletion": "2027-12-19"
+    },
+    "ref": "CN-388792"
+  },
+  {
+    "project": {
+      "name": "Lisbon Tunnel",
+      "summary": "Construction of a new transit hub has reached final inspection. The project, led by Innotech Semiconductor, aims to modernize aging infrastructure.",
+      "status": "in_progress",
+      "budgetUSD": 110851560,
+      "contractor": "RouteSense",
+      "startDate": "2026-05-02",
+      "expectedCompletion": "2028-07-04",
+      "location": {
+        "city": "Stuttgart, Germany",
+        "coords": {
+          "lat": -22.6861,
+          "lon": 123.4248
+        }
+      }
+    },
+    "ref": "CN-490532"
+  },
+  {
+    "project": {
+      "name": "Singapore Bridge Expansion",
+      "summary": "Construction of a new residential tower has reached the halfway point. The project, led by RouteSense, aims to reduce congestion.",
+      "status": "construction_started",
+      "budgetUSD": 583575006,
+      "contractor": "RouteSense",
+      "startDate": "2026-03-03",
+      "expectedCompletion": "2030-05-23",
+      "location": {
+        "city": "Sao Paulo, Brazil",
+        "coords": {
+          "lat": -34.6331,
+          "lon": 116.629
+        }
+      }
+    },
+    "ref": "CN-776913"
+  },
+  {
+    "project": {
+      "name": "Toronto Hospital Wing",
+      "summary": "Construction of a new transit hub has reached groundbreaking. The project, led by Brightline Corp, aims to modernize aging infrastructure.",
+      "status": "completed",
+      "budgetUSD": 871263004,
+      "contractor": "Helios Energy",
+      "startDate": "2026-06-21",
+      "expectedCompletion": "2031-12-06",
+      "location": {
+        "city": "Tokyo, Japan",
+        "coords": {
+          "lat": 45.0217,
+          "lon": -107.7384
+        }
+      }
+    },
+    "ref": "CN-696296"
+  },
+  {
+    "project": {
+      "name": "Lagos Bridge Expansion",
+      "summary": "Construction of a new transit hub has reached final inspection. The project, led by Vertex Holdings, aims to modernize aging infrastructure.",
+      "status": "in_progress",
+      "budgetUSD": 593362196,
+      "contractor": "Solace Health",
+      "startDate": "2026-04-21",
+      "expectedCompletion": "2029-10-31"
+    },
+    "ref": "CN-516224"
+  },
+  {
+    "project": {
+      "name": "Singapore Transit Hub",
+      "summary": "Construction of a new bridge expansion has reached the halfway point. The project, led by Crestview Properties, aims to reduce congestion.",
+      "status": "in_progress",
+      "budgetUSD": 1874343223,
+      "contractor": "Crestview Properties",
+      "startDate": "2026-08-24",
+      "expectedCompletion": "2030-02-03"
+    },
+    "ref": "CN-466749"
+  },
+  {
+    "project": {
+      "name": "Lafayette Highway Overpass",
+      "summary": "Construction of a new stadium renovation has reached the planning stage. The project, led by Marlow & Co., aims to improve regional connectivity.",
+      "status": "in_progress",
+      "budgetUSD": 1838567328,
+      "contractor": "Lumina Pharma",
+      "startDate": "2025-08-08",
+      "expectedCompletion": "2031-10-22"
+    },
+    "ref": "CN-332103"
+  },
+  {
+    "project": {
+      "name": "Tokyo Stadium Renovation",
+      "summary": "Construction of a new tunnel has reached the planning stage. The project, led by Brandt Automotive AG, aims to improve regional connectivity.",
+      "status": "on_hold",
+      "budgetUSD": 1962464511,
+      "contractor": "Helios Energy",
+      "startDate": "2026-10-25",
+      "expectedCompletion": "2027-12-21"
+    },
+    "ref": "CN-730343"
+  },
+  {
+    "project": {
+      "name": "Denver Stadium Renovation",
+      "summary": "Construction of a new stadium renovation has reached the halfway point. The project, led by Tidewater Shipping, aims to reduce congestion.",
+      "status": "construction_started",
+      "budgetUSD": 990690740,
+      "contractor": "Aurora Biotech",
+      "startDate": "2025-08-12",
+      "expectedCompletion": "2029-08-13"
+    },
+    "ref": "CN-416822"
+  },
+  {
+    "project": {
+      "name": "Lisbon Tunnel",
+      "summary": "Construction of a new highway overpass has reached the planning stage. The project, led by Northgate Retail, aims to modernize aging infrastructure.",
+      "status": "completed",
+      "budgetUSD": 1395156617,
+      "contractor": "Vantix Corp",
+      "startDate": "2026-09-16",
+      "expectedCompletion": "2028-08-01"
+    },
+    "ref": "CN-412974"
+  },
+  {
+    "project": {
+      "name": "Toronto Highway Overpass",
+      "summary": "Construction of a new hospital wing has reached the halfway point. The project, led by Meridian Financial, aims to modernize aging infrastructure.",
+      "status": "construction_started",
+      "budgetUSD": 565808708,
+      "contractor": "Meridian Financial",
+      "startDate": "2026-12-30",
+      "expectedCompletion": "2030-08-27",
+      "location": {
+        "city": "Sydney, Australia",
+        "coords": {
+          "lat": 31.8569,
+          "lon": 143.8873
+        }
+      }
+    },
+    "ref": "CN-413305"
+  },
+  {
+    "project": {
+      "name": "Lisbon Tunnel",
+      "summary": "Construction of a new hospital wing has reached groundbreaking. The project, led by RouteSense, aims to improve regional connectivity.",
+      "status": "on_hold",
+      "budgetUSD": 639806127,
+      "contractor": "Aurora Biotech",
+      "startDate": "2026-03-05",
+      "expectedCompletion": "2029-04-08"
+    },
+    "ref": "CN-507135"
+  },
+  {
+    "project": {
+      "name": "Seoul Bridge Expansion",
+      "summary": "Construction of a new hospital wing has reached groundbreaking. The project, led by GlobalBank, aims to reduce congestion.",
+      "status": "construction_started",
+      "budgetUSD": 1094450362,
+      "contractor": "Stratos Logistics",
+      "startDate": "2025-06-24",
+      "expectedCompletion": "2031-09-18"
+    },
+    "ref": "CN-789558"
+  },
+  {
+    "project": {
+      "name": "Mumbai Stadium Renovation",
+      "summary": "Construction of a new highway overpass has reached final inspection. The project, led by Helios Energy, aims to modernize aging infrastructure.",
+      "status": "completed",
+      "budgetUSD": 1643354391,
+      "contractor": "Oceanic Carriers Ltd.",
+      "startDate": "2025-07-07",
+      "expectedCompletion": "2030-10-24"
+    },
+    "ref": "CN-451936"
+  },
+  {
+    "project": {
+      "name": "Denver Hospital Wing",
+      "summary": "Construction of a new bridge expansion has reached the halfway point. The project, led by Tidewater Shipping, aims to modernize aging infrastructure.",
+      "status": "construction_started",
+      "budgetUSD": 564546688,
+      "contractor": "Lumina Pharma",
+      "startDate": "2025-10-29",
+      "expectedCompletion": "2029-08-07",
+      "location": {
+        "city": "Lagos, Nigeria",
+        "coords": {
+          "lat": 43.9672,
+          "lon": 30.0869
+        }
+      }
+    },
+    "ref": "CN-992562"
+  },
+  {
+    "project": {
+      "name": "Lisbon Highway Overpass",
+      "summary": "Construction of a new airport terminal has reached groundbreaking. The project, led by Northgate Retail, aims to improve regional connectivity.",
+      "status": "on_hold",
+      "budgetUSD": 1142819528,
+      "contractor": "Stratos Logistics",
+      "startDate": "2026-02-28",
+      "expectedCompletion": "2027-04-21",
+      "location": {
+        "city": "Tokyo, Japan",
+        "coords": {
+          "lat": -18.8796,
+          "lon": 175.389
+        }
+      }
+    },
+    "ref": "CN-995735"
+  },
+  {
+    "project": {
+      "name": "Sao Paulo Residential Tower",
+      "summary": "Construction of a new hospital wing has reached groundbreaking. The project, led by NeuroLeap, aims to improve regional connectivity.",
+      "status": "on_hold",
+      "budgetUSD": 719316291,
+      "contractor": "Meridian Financial",
+      "startDate": "2025-07-01",
+      "expectedCompletion": "2028-10-03",
+      "location": {
+        "city": "Sao Paulo, Brazil",
+        "coords": {
+          "lat": -27.1767,
+          "lon": 94.0296
+        }
+      }
+    },
+    "ref": "CN-765320"
+  },
+  {
+    "project": {
+      "name": "Mumbai Residential Tower",
+      "summary": "Construction of a new airport terminal has reached the planning stage. The project, led by Helios Energy, aims to reduce congestion.",
+      "status": "on_hold",
+      "budgetUSD": 871280911,
+      "contractor": "Tidewater Shipping",
+      "startDate": "2026-05-04",
+      "expectedCompletion": "2029-02-24",
+      "location": {
+        "city": "Tokyo, Japan",
+        "coords": {
+          "lat": 27.6791,
+          "lon": 162.0247
+        }
+      }
+    },
+    "ref": "CN-104895"
+  },
+  {
+    "project": {
+      "name": "Shanghai Bridge Expansion",
+      "summary": "Construction of a new transit hub has reached the planning stage. The project, led by Meridian Financial, aims to add capacity for growing populations.",
+      "status": "in_progress",
+      "budgetUSD": 1494333054,
+      "contractor": "Innotech Semiconductor",
+      "startDate": "2025-12-19",
+      "expectedCompletion": "2028-10-01",
+      "location": {
+        "city": "Sydney, Australia",
+        "coords": {
+          "lat": 10.6405,
+          "lon": -119.8727
+        }
+      }
+    },
+    "ref": "CN-235193"
+  },
+  {
+    "project": {
+      "name": "Lagos Stadium Renovation",
+      "summary": "Construction of a new stadium renovation has reached final inspection. The project, led by RouteSense, aims to modernize aging infrastructure.",
+      "status": "on_hold",
+      "budgetUSD": 1911909730,
+      "contractor": "GlobalBank",
+      "startDate": "2025-05-18",
+      "expectedCompletion": "2028-12-02"
+    },
+    "ref": "CN-613989"
+  },
+  {
+    "project": {
+      "name": "Tokyo Residential Tower",
+      "summary": "Construction of a new tunnel has reached the planning stage. The project, led by Pinnacle Mutual, aims to add capacity for growing populations.",
+      "status": "in_progress",
+      "budgetUSD": 458527566,
+      "contractor": "RouteSense",
+      "startDate": "2025-01-23",
+      "expectedCompletion": "2030-04-22",
+      "location": {
+        "city": "Dubai, UAE",
+        "coords": {
+          "lat": 25.3332,
+          "lon": 105.1658
+        }
+      }
+    },
+    "ref": "CN-629146"
+  },
+  {
+    "project": {
+      "name": "Manchester Stadium Renovation",
+      "summary": "Construction of a new transit hub has reached the planning stage. The project, led by GlobalBank, aims to improve regional connectivity.",
+      "status": "planning",
+      "budgetUSD": 108583996,
+      "contractor": "Apex Pharmaceuticals",
+      "startDate": "2025-04-29",
+      "expectedCompletion": "2029-05-03"
+    },
+    "ref": "CN-565897"
+  },
+  {
+    "project": {
+      "name": "Nairobi Stadium Renovation",
+      "summary": "Construction of a new airport terminal has reached groundbreaking. The project, led by Cedarwood Group, aims to improve regional connectivity.",
+      "status": "construction_started",
+      "budgetUSD": 908814573,
+      "contractor": "GlobalBank",
+      "startDate": "2025-04-14",
+      "expectedCompletion": "2030-09-18",
+      "location": {
+        "city": "Lisbon, Portugal",
+        "coords": {
+          "lat": 24.0872,
+          "lon": -29.2227
+        }
+      }
+    },
+    "ref": "CN-645583"
+  },
+  {
+    "project": {
+      "name": "Singapore Highway Overpass",
+      "summary": "Construction of a new stadium renovation has reached the planning stage. The project, led by Helios Grid, aims to improve regional connectivity.",
+      "status": "on_hold",
+      "budgetUSD": 431590456,
+      "contractor": "Vantix Corp",
+      "startDate": "2025-07-24",
+      "expectedCompletion": "2031-05-13"
+    },
+    "ref": "CN-375769"
+  },
+  {
+    "project": {
+      "name": "Tokyo Hospital Wing",
+      "summary": "Construction of a new tunnel has reached the halfway point. The project, led by Orbital Dynamics, aims to improve regional connectivity.",
+      "status": "completed",
+      "budgetUSD": 1070913627,
+      "contractor": "Oceanic Carriers Ltd.",
+      "startDate": "2025-08-01",
+      "expectedCompletion": "2030-11-10"
+    },
+    "ref": "CN-604012"
+  },
+  {
+    "project": {
+      "name": "Austin Transit Hub",
+      "summary": "Construction of a new highway overpass has reached the planning stage. The project, led by TechGiant Corp, aims to reduce congestion.",
+      "status": "in_progress",
+      "budgetUSD": 198451069,
+      "contractor": "NeuroLeap",
+      "startDate": "2026-06-08",
+      "expectedCompletion": "2027-06-03"
+    },
+    "ref": "CN-858711"
+  },
+  {
+    "project": {
+      "name": "Lafayette Bridge Expansion",
+      "summary": "Construction of a new airport terminal has reached the halfway point. The project, led by Aurora Biotech, aims to reduce congestion.",
+      "status": "planning",
+      "budgetUSD": 219338002,
+      "contractor": "TechGiant Corp",
+      "startDate": "2025-06-28",
+      "expectedCompletion": "2031-11-26"
+    },
+    "ref": "CN-141360"
+  },
+  {
+    "project": {
+      "name": "Dubai Hospital Wing",
+      "summary": "Construction of a new tunnel has reached the planning stage. The project, led by Quantix Systems, aims to improve regional connectivity.",
+      "status": "planning",
+      "budgetUSD": 1834653335,
+      "contractor": "Helios Energy",
+      "startDate": "2026-11-11",
+      "expectedCompletion": "2030-08-18"
+    },
+    "ref": "CN-278795"
+  },
+  {
+    "project": {
+      "name": "Sao Paulo Stadium Renovation",
+      "summary": "Construction of a new highway overpass has reached the halfway point. The project, led by TechGiant Corp, aims to modernize aging infrastructure.",
+      "status": "in_progress",
+      "budgetUSD": 249452366,
+      "contractor": "Marlow & Co.",
+      "startDate": "2026-02-14",
+      "expectedCompletion": "2029-07-23"
+    },
+    "ref": "CN-385037"
+  },
+  {
+    "project": {
+      "name": "Toronto Tunnel",
+      "summary": "Construction of a new residential tower has reached the planning stage. The project, led by Helios Energy, aims to improve regional connectivity.",
+      "status": "in_progress",
+      "budgetUSD": 227722206,
+      "contractor": "Tidewater Shipping",
+      "startDate": "2026-08-28",
+      "expectedCompletion": "2029-09-15"
+    },
+    "ref": "CN-941235"
+  },
+  {
+    "project": {
+      "name": "Sao Paulo Residential Tower",
+      "summary": "Construction of a new tunnel has reached the halfway point. The project, led by Vantix Corp, aims to improve regional connectivity.",
+      "status": "in_progress",
+      "budgetUSD": 1042405653,
+      "contractor": "Oceanic Carriers Ltd.",
+      "startDate": "2026-05-15",
+      "expectedCompletion": "2027-08-20"
+    },
+    "ref": "CN-531262"
+  },
+  {
+    "project": {
+      "name": "Rotterdam Stadium Renovation",
+      "summary": "Construction of a new hospital wing has reached the planning stage. The project, led by Apex Pharmaceuticals, aims to add capacity for growing populations.",
+      "status": "construction_started",
+      "budgetUSD": 1119758074,
+      "contractor": "Northgate Retail",
+      "startDate": "2026-12-06",
+      "expectedCompletion": "2030-12-05",
+      "location": {
+        "city": "Denver, CO",
+        "coords": {
+          "lat": -2.1684,
+          "lon": 58.9358
+        }
+      }
+    },
+    "ref": "CN-748270"
+  },
+  {
+    "project": {
+      "name": "Manchester Residential Tower",
+      "summary": "Construction of a new transit hub has reached the planning stage. The project, led by Meridian Financial, aims to add capacity for growing populations.",
+      "status": "completed",
+      "budgetUSD": 1827881988,
+      "contractor": "Crestview Properties",
+      "startDate": "2026-05-23",
+      "expectedCompletion": "2031-11-16",
+      "location": {
+        "city": "Toronto, Canada",
+        "coords": {
+          "lat": -21.5239,
+          "lon": -60.8779
+        }
+      }
+    },
+    "ref": "CN-273438"
+  },
+  {
+    "project": {
+      "name": "Lafayette Transit Hub",
+      "summary": "Construction of a new bridge expansion has reached final inspection. The project, led by Marlow & Co., aims to add capacity for growing populations.",
+      "status": "planning",
+      "budgetUSD": 990898128,
+      "contractor": "Falcon Robotics",
+      "startDate": "2026-08-10",
+      "expectedCompletion": "2029-07-06"
+    },
+    "ref": "CN-192295"
+  },
+  {
+    "project": {
+      "name": "Sao Paulo Hospital Wing",
+      "summary": "Construction of a new highway overpass has reached final inspection. The project, led by RouteSense, aims to improve regional connectivity.",
+      "status": "planning",
+      "budgetUSD": 871380069,
+      "contractor": "Tidewater Shipping",
+      "startDate": "2025-02-06",
+      "expectedCompletion": "2030-02-15",
+      "location": {
+        "city": "Rotterdam, NL",
+        "coords": {
+          "lat": 35.014,
+          "lon": 166.7416
+        }
+      }
+    },
+    "ref": "CN-675771"
+  },
+  {
+    "project": {
+      "name": "Stuttgart Bridge Expansion",
+      "summary": "Construction of a new airport terminal has reached the halfway point. The project, led by Solace Health, aims to improve regional connectivity.",
+      "status": "in_progress",
+      "budgetUSD": 1818157896,
+      "contractor": "Falcon Robotics",
+      "startDate": "2025-12-06",
+      "expectedCompletion": "2030-02-21"
+    },
+    "ref": "CN-904694"
+  },
+  {
+    "project": {
+      "name": "Toronto Hospital Wing",
+      "summary": "Construction of a new airport terminal has reached the planning stage. The project, led by Quantix Systems, aims to add capacity for growing populations.",
+      "status": "planning",
+      "budgetUSD": 738058831,
+      "contractor": "Solace Health",
+      "startDate": "2026-10-11",
+      "expectedCompletion": "2031-06-27"
+    },
+    "ref": "CN-406166"
+  },
+  {
+    "project": {
+      "name": "Dubai Highway Overpass",
+      "summary": "Construction of a new transit hub has reached groundbreaking. The project, led by Crestview Properties, aims to add capacity for growing populations.",
+      "status": "on_hold",
+      "budgetUSD": 234698089,
+      "contractor": "Aurora Biotech",
+      "startDate": "2026-09-18",
+      "expectedCompletion": "2028-02-06",
+      "location": {
+        "city": "Manchester, UK",
+        "coords": {
+          "lat": -34.1293,
+          "lon": 116.8395
+        }
+      }
+    },
+    "ref": "CN-296653"
+  },
+  {
+    "project": {
+      "name": "Tokyo Hospital Wing",
+      "summary": "Construction of a new highway overpass has reached final inspection. The project, led by Vertex Holdings, aims to improve regional connectivity.",
+      "status": "on_hold",
+      "budgetUSD": 987232988,
+      "contractor": "GlobalBank",
+      "startDate": "2026-08-27",
+      "expectedCompletion": "2029-10-29"
+    },
+    "ref": "CN-241176"
+  },
+  {
+    "project": {
+      "name": "Austin Transit Hub",
+      "summary": "Construction of a new tunnel has reached final inspection. The project, led by Oceanic Carriers Ltd., aims to add capacity for growing populations.",
+      "status": "completed",
+      "budgetUSD": 377911104,
+      "contractor": "RouteSense",
+      "startDate": "2025-05-12",
+      "expectedCompletion": "2027-08-01"
+    },
+    "ref": "CN-506224"
+  },
+  {
+    "project": {
+      "name": "Lisbon Hospital Wing",
+      "summary": "Construction of a new tunnel has reached final inspection. The project, led by Vantix Corp, aims to add capacity for growing populations.",
+      "status": "construction_started",
+      "budgetUSD": 859419304,
+      "contractor": "Granite Capital",
+      "startDate": "2025-10-29",
+      "expectedCompletion": "2029-07-16",
+      "location": {
+        "city": "Cairo, Egypt",
+        "coords": {
+          "lat": 12.3029,
+          "lon": 139.1173
+        }
+      }
+    },
+    "ref": "CN-943890"
+  },
+  {
+    "project": {
+      "name": "Sydney Stadium Renovation",
+      "summary": "Construction of a new hospital wing has reached groundbreaking. The project, led by Cedarwood Group, aims to add capacity for growing populations.",
+      "status": "completed",
+      "budgetUSD": 1539129110,
+      "contractor": "Stratos Logistics",
+      "startDate": "2026-12-05",
+      "expectedCompletion": "2028-12-08",
+      "location": {
+        "city": "Mumbai, India",
+        "coords": {
+          "lat": 0.4672,
+          "lon": 69.9523
+        }
+      }
+    },
+    "ref": "CN-805034"
+  },
+  {
+    "project": {
+      "name": "Shanghai Highway Overpass",
+      "summary": "Construction of a new hospital wing has reached final inspection. The project, led by Lumina Pharma, aims to reduce congestion.",
+      "status": "completed",
+      "budgetUSD": 619025655,
+      "contractor": "Innotech Semiconductor",
+      "startDate": "2026-03-09",
+      "expectedCompletion": "2031-07-14"
+    },
+    "ref": "CN-113390"
+  },
+  {
+    "project": {
+      "name": "Austin Tunnel",
+      "summary": "Construction of a new residential tower has reached the planning stage. The project, led by GlobalBank, aims to improve regional connectivity.",
+      "status": "in_progress",
+      "budgetUSD": 578331459,
+      "contractor": "NeuroLeap",
+      "startDate": "2025-06-14",
+      "expectedCompletion": "2028-08-09",
+      "location": {
+        "city": "Lagos, Nigeria",
+        "coords": {
+          "lat": 22.8714,
+          "lon": -73.7494
+        }
+      }
+    },
+    "ref": "CN-816586"
+  },
+  {
+    "project": {
+      "name": "Nairobi Transit Hub",
+      "summary": "Construction of a new hospital wing has reached final inspection. The project, led by Quantix Systems, aims to add capacity for growing populations.",
+      "status": "completed",
+      "budgetUSD": 840127748,
+      "contractor": "Pinnacle Mutual",
+      "startDate": "2026-06-08",
+      "expectedCompletion": "2031-05-26"
+    },
+    "ref": "CN-935540"
+  },
+  {
+    "project": {
+      "name": "Stuttgart Transit Hub",
+      "summary": "Construction of a new tunnel has reached final inspection. The project, led by Tidewater Shipping, aims to modernize aging infrastructure.",
+      "status": "completed",
+      "budgetUSD": 120539331,
+      "contractor": "Nexora Inc.",
+      "startDate": "2025-09-15",
+      "expectedCompletion": "2028-02-20"
+    },
+    "ref": "CN-750706"
+  },
+  {
+    "project": {
+      "name": "Sao Paulo Bridge Expansion",
+      "summary": "Construction of a new hospital wing has reached groundbreaking. The project, led by NeuroLeap, aims to add capacity for growing populations.",
+      "status": "construction_started",
+      "budgetUSD": 968822708,
+      "contractor": "Orbital Dynamics",
+      "startDate": "2026-12-01",
+      "expectedCompletion": "2027-06-02"
+    },
+    "ref": "CN-296059"
+  },
+  {
+    "project": {
+      "name": "Sydney Highway Overpass",
+      "summary": "Construction of a new tunnel has reached the planning stage. The project, led by Tidewater Shipping, aims to modernize aging infrastructure.",
+      "status": "completed",
+      "budgetUSD": 572450217,
+      "contractor": "Helios Energy",
+      "startDate": "2025-06-14",
+      "expectedCompletion": "2030-04-11",
+      "location": {
+        "city": "Shanghai, CN",
+        "coords": {
+          "lat": -4.0402,
+          "lon": 157.498
+        }
+      }
+    },
+    "ref": "CN-987110"
+  },
+  {
+    "project": {
+      "name": "Lagos Residential Tower",
+      "summary": "Construction of a new hospital wing has reached the planning stage. The project, led by NeuroLeap, aims to modernize aging infrastructure.",
+      "status": "on_hold",
+      "budgetUSD": 1701314907,
+      "contractor": "Lumina Pharma",
+      "startDate": "2026-07-18",
+      "expectedCompletion": "2029-01-03"
+    },
+    "ref": "CN-176421"
+  },
+  {
+    "project": {
+      "name": "Shanghai Bridge Expansion",
+      "summary": "Construction of a new residential tower has reached the planning stage. The project, led by Helios Grid, aims to add capacity for growing populations.",
+      "status": "on_hold",
+      "budgetUSD": 1171255757,
+      "contractor": "Ironclad Defense",
+      "startDate": "2026-02-18",
+      "expectedCompletion": "2027-07-08",
+      "location": {
+        "city": "Tokyo, Japan",
+        "coords": {
+          "lat": 19.6001,
+          "lon": -60.816
+        }
+      }
+    },
+    "ref": "CN-466375"
+  },
+  {
+    "project": {
+      "name": "Stuttgart Bridge Expansion",
+      "summary": "Construction of a new airport terminal has reached the planning stage. The project, led by Quantix Systems, aims to modernize aging infrastructure.",
+      "status": "on_hold",
+      "budgetUSD": 521143130,
+      "contractor": "Innotech Semiconductor",
+      "startDate": "2026-10-20",
+      "expectedCompletion": "2030-06-10",
+      "location": {
+        "city": "Lagos, Nigeria",
+        "coords": {
+          "lat": 21.9062,
+          "lon": -64.4627
+        }
+      }
+    },
+    "ref": "CN-751303"
+  },
+  {
+    "project": {
+      "name": "Singapore Tunnel",
+      "summary": "Construction of a new stadium renovation has reached the halfway point. The project, led by Nexora Inc., aims to modernize aging infrastructure.",
+      "status": "completed",
+      "budgetUSD": 1729035815,
+      "contractor": "Northgate Retail",
+      "startDate": "2026-04-02",
+      "expectedCompletion": "2029-09-23",
+      "location": {
+        "city": "Tokyo, Japan",
+        "coords": {
+          "lat": -21.5625,
+          "lon": -150.3556
+        }
+      }
+    },
+    "ref": "CN-145981"
+  },
+  {
+    "project": {
+      "name": "Singapore Residential Tower",
+      "summary": "Construction of a new transit hub has reached the planning stage. The project, led by Cedarwood Group, aims to add capacity for growing populations.",
+      "status": "on_hold",
+      "budgetUSD": 1799577091,
+      "contractor": "Quantix Systems",
+      "startDate": "2025-07-30",
+      "expectedCompletion": "2030-01-06"
+    },
+    "ref": "CN-969005"
+  },
+  {
+    "project": {
+      "name": "Cairo Highway Overpass",
+      "summary": "Construction of a new residential tower has reached the planning stage. The project, led by Falcon Robotics, aims to modernize aging infrastructure.",
+      "status": "planning",
+      "budgetUSD": 192949708,
+      "contractor": "Brightline Corp",
+      "startDate": "2025-02-25",
+      "expectedCompletion": "2027-12-31",
+      "location": {
+        "city": "Rotterdam, NL",
+        "coords": {
+          "lat": 8.9955,
+          "lon": -98.0476
+        }
+      }
+    },
+    "ref": "CN-932794"
+  },
+  {
+    "project": {
+      "name": "Lafayette Tunnel",
+      "summary": "Construction of a new tunnel has reached final inspection. The project, led by Meridian Financial, aims to reduce congestion.",
+      "status": "on_hold",
+      "budgetUSD": 684472946,
+      "contractor": "Nexora Inc.",
+      "startDate": "2026-02-03",
+      "expectedCompletion": "2030-10-10"
+    },
+    "ref": "CN-224052"
+  },
+  {
+    "project": {
+      "name": "Lisbon Highway Overpass",
+      "summary": "Construction of a new transit hub has reached the planning stage. The project, led by Solace Health, aims to improve regional connectivity.",
+      "status": "construction_started",
+      "budgetUSD": 1694837480,
+      "contractor": "GlobalBank",
+      "startDate": "2025-11-05",
+      "expectedCompletion": "2030-05-27",
+      "location": {
+        "city": "Sao Paulo, Brazil",
+        "coords": {
+          "lat": -14.2304,
+          "lon": 115.9641
+        }
+      }
+    },
+    "ref": "CN-190707"
+  },
+  {
+    "project": {
+      "name": "Austin Airport Terminal",
+      "summary": "Construction of a new residential tower has reached groundbreaking. The project, led by Helios Energy, aims to reduce congestion.",
+      "status": "completed",
+      "budgetUSD": 638461432,
+      "contractor": "Meridian Financial",
+      "startDate": "2025-05-28",
+      "expectedCompletion": "2028-09-02"
+    },
+    "ref": "CN-810189"
+  },
+  {
+    "project": {
+      "name": "Dubai Transit Hub",
+      "summary": "Construction of a new residential tower has reached the planning stage. The project, led by Vertex Holdings, aims to improve regional connectivity.",
+      "status": "completed",
+      "budgetUSD": 1286306616,
+      "contractor": "Marlow & Co.",
+      "startDate": "2026-07-05",
+      "expectedCompletion": "2030-01-26"
+    },
+    "ref": "CN-189261"
+  },
+  {
+    "project": {
+      "name": "Dubai Bridge Expansion",
+      "summary": "Construction of a new tunnel has reached groundbreaking. The project, led by Orbital Dynamics, aims to add capacity for growing populations.",
+      "status": "in_progress",
+      "budgetUSD": 1329750273,
+      "contractor": "TechGiant Corp",
+      "startDate": "2025-09-16",
+      "expectedCompletion": "2028-02-02",
+      "location": {
+        "city": "Seoul, South Korea",
+        "coords": {
+          "lat": 42.2701,
+          "lon": 126.4996
+        }
+      }
+    },
+    "ref": "CN-220190"
+  },
+  {
+    "project": {
+      "name": "Nairobi Airport Terminal",
+      "summary": "Construction of a new highway overpass has reached the halfway point. The project, led by GlobalBank, aims to improve regional connectivity.",
+      "status": "construction_started",
+      "budgetUSD": 215888062,
+      "contractor": "Cedarwood Group",
+      "startDate": "2026-08-18",
+      "expectedCompletion": "2029-09-24"
+    },
+    "ref": "CN-446922"
+  },
+  {
+    "project": {
+      "name": "Denver Highway Overpass",
+      "summary": "Construction of a new stadium renovation has reached the planning stage. The project, led by Innotech Semiconductor, aims to add capacity for growing populations.",
+      "status": "construction_started",
+      "budgetUSD": 1048379055,
+      "contractor": "Falcon Robotics",
+      "startDate": "2025-12-03",
+      "expectedCompletion": "2030-06-16"
+    },
+    "ref": "CN-791454"
+  },
+  {
+    "project": {
+      "name": "Seoul Residential Tower",
+      "summary": "Construction of a new hospital wing has reached the halfway point. The project, led by Tidewater Shipping, aims to add capacity for growing populations.",
+      "status": "planning",
+      "budgetUSD": 677623628,
+      "contractor": "Pinnacle Mutual",
+      "startDate": "2025-08-15",
+      "expectedCompletion": "2030-12-29"
+    },
+    "ref": "CN-875753"
+  },
+  {
+    "project": {
+      "name": "Lafayette Hospital Wing",
+      "summary": "Construction of a new residential tower has reached the halfway point. The project, led by Innotech Semiconductor, aims to reduce congestion.",
+      "status": "on_hold",
+      "budgetUSD": 961398962,
+      "contractor": "Solace Health",
+      "startDate": "2025-11-09",
+      "expectedCompletion": "2029-09-24",
+      "location": {
+        "city": "Lisbon, Portugal",
+        "coords": {
+          "lat": -50.1632,
+          "lon": -78.9783
+        }
+      }
+    },
+    "ref": "CN-678469"
+  },
+  {
+    "project": {
+      "name": "Barcelona Bridge Expansion",
+      "summary": "Construction of a new stadium renovation has reached the planning stage. The project, led by RouteSense, aims to improve regional connectivity.",
+      "status": "planning",
+      "budgetUSD": 1829474782,
+      "contractor": "Northgate Retail",
+      "startDate": "2026-10-09",
+      "expectedCompletion": "2027-03-05"
+    },
+    "ref": "CN-952117"
+  },
+  {
+    "project": {
+      "name": "Manchester Bridge Expansion",
+      "summary": "Construction of a new transit hub has reached the halfway point. The project, led by Ironclad Defense, aims to reduce congestion.",
+      "status": "in_progress",
+      "budgetUSD": 790589533,
+      "contractor": "Marlow & Co.",
+      "startDate": "2025-08-17",
+      "expectedCompletion": "2031-12-31"
+    },
+    "ref": "CN-909652"
+  },
+  {
+    "project": {
+      "name": "Stuttgart Residential Tower",
+      "summary": "Construction of a new airport terminal has reached the planning stage. The project, led by Marlow & Co., aims to modernize aging infrastructure.",
+      "status": "completed",
+      "budgetUSD": 27745460,
+      "contractor": "GlobalBank",
+      "startDate": "2025-09-02",
+      "expectedCompletion": "2031-10-03"
+    },
+    "ref": "CN-945718"
+  },
+  {
+    "project": {
+      "name": "Mumbai Residential Tower",
+      "summary": "Construction of a new airport terminal has reached groundbreaking. The project, led by Orbital Dynamics, aims to add capacity for growing populations.",
+      "status": "on_hold",
+      "budgetUSD": 775507562,
+      "contractor": "Vertex Holdings",
+      "startDate": "2025-08-13",
+      "expectedCompletion": "2031-04-09",
+      "location": {
+        "city": "Lafayette, LA",
+        "coords": {
+          "lat": -15.6678,
+          "lon": -164.589
+        }
+      }
+    },
+    "ref": "CN-611329"
+  },
+  {
+    "project": {
+      "name": "Tokyo Hospital Wing",
+      "summary": "Construction of a new tunnel has reached final inspection. The project, led by Oceanic Carriers Ltd., aims to reduce congestion.",
+      "status": "planning",
+      "budgetUSD": 90694677,
+      "contractor": "Meridian Financial",
+      "startDate": "2025-11-28",
+      "expectedCompletion": "2027-07-31"
+    },
+    "ref": "CN-837920"
+  },
+  {
+    "project": {
+      "name": "Lafayette Stadium Renovation",
+      "summary": "Construction of a new residential tower has reached final inspection. The project, led by Meridian Financial, aims to reduce congestion.",
+      "status": "construction_started",
+      "budgetUSD": 1267030668,
+      "contractor": "Meridian Financial",
+      "startDate": "2025-03-21",
+      "expectedCompletion": "2029-11-24"
+    },
+    "ref": "CN-363807"
+  },
+  {
+    "project": {
+      "name": "Denver Tunnel",
+      "summary": "Construction of a new hospital wing has reached the halfway point. The project, led by Crestview Properties, aims to reduce congestion.",
+      "status": "completed",
+      "budgetUSD": 19168416,
+      "contractor": "Northgate Retail",
+      "startDate": "2025-05-23",
+      "expectedCompletion": "2029-06-19",
+      "location": {
+        "city": "Sydney, Australia",
+        "coords": {
+          "lat": 17.2172,
+          "lon": -103.8538
+        }
+      }
+    },
+    "ref": "CN-273650"
+  },
+  {
+    "project": {
+      "name": "Mumbai Residential Tower",
+      "summary": "Construction of a new hospital wing has reached the planning stage. The project, led by GlobalBank, aims to add capacity for growing populations.",
+      "status": "on_hold",
+      "budgetUSD": 1746979957,
+      "contractor": "Granite Capital",
+      "startDate": "2025-04-27",
+      "expectedCompletion": "2029-09-13"
+    },
+    "ref": "CN-808029"
+  },
+  {
+    "project": {
+      "name": "Tokyo Residential Tower",
+      "summary": "Construction of a new tunnel has reached the planning stage. The project, led by Pinnacle Mutual, aims to improve regional connectivity.",
+      "status": "in_progress",
+      "budgetUSD": 1236552908,
+      "contractor": "Lumina Pharma",
+      "startDate": "2025-06-14",
+      "expectedCompletion": "2027-10-03"
+    },
+    "ref": "CN-760120"
+  },
+  {
+    "project": {
+      "name": "Seoul Residential Tower",
+      "summary": "Construction of a new transit hub has reached groundbreaking. The project, led by Aurora Biotech, aims to add capacity for growing populations.",
+      "status": "completed",
+      "budgetUSD": 875710812,
+      "contractor": "Vantix Corp",
+      "startDate": "2026-08-01",
+      "expectedCompletion": "2030-07-29"
+    },
+    "ref": "CN-119524"
+  },
+  {
+    "project": {
+      "name": "Stuttgart Highway Overpass",
+      "summary": "Construction of a new bridge expansion has reached final inspection. The project, led by Vantix Corp, aims to reduce congestion.",
+      "status": "on_hold",
+      "budgetUSD": 371289380,
+      "contractor": "Pinnacle Mutual",
+      "startDate": "2026-02-25",
+      "expectedCompletion": "2030-05-15"
+    },
+    "ref": "CN-249644"
+  },
+  {
+    "project": {
+      "name": "Mumbai Stadium Renovation",
+      "summary": "Construction of a new residential tower has reached the halfway point. The project, led by Oceanic Carriers Ltd., aims to reduce congestion.",
+      "status": "completed",
+      "budgetUSD": 1273295240,
+      "contractor": "Brightline Corp",
+      "startDate": "2025-08-24",
+      "expectedCompletion": "2029-02-13",
+      "location": {
+        "city": "Austin, TX",
+        "coords": {
+          "lat": -35.7182,
+          "lon": 129.453
+        }
+      }
+    },
+    "ref": "CN-504186"
+  },
+  {
+    "project": {
+      "name": "Sydney Tunnel",
+      "summary": "Construction of a new residential tower has reached the planning stage. The project, led by Orbital Dynamics, aims to reduce congestion.",
+      "status": "completed",
+      "budgetUSD": 1293090333,
+      "contractor": "Vertex Holdings",
+      "startDate": "2026-06-29",
+      "expectedCompletion": "2029-10-27",
+      "location": {
+        "city": "Toronto, Canada",
+        "coords": {
+          "lat": 19.1271,
+          "lon": 144.7145
+        }
+      }
+    },
+    "ref": "CN-888930"
+  },
+  {
+    "project": {
+      "name": "Nairobi Transit Hub",
+      "summary": "Construction of a new tunnel has reached final inspection. The project, led by Solace Health, aims to improve regional connectivity.",
+      "status": "completed",
+      "budgetUSD": 926176569,
+      "contractor": "Pinnacle Mutual",
+      "startDate": "2026-05-09",
+      "expectedCompletion": "2031-06-06"
+    },
+    "ref": "CN-906010"
+  },
+  {
+    "project": {
+      "name": "Seoul Highway Overpass",
+      "summary": "Construction of a new tunnel has reached groundbreaking. The project, led by Aurora Biotech, aims to reduce congestion.",
+      "status": "in_progress",
+      "budgetUSD": 1959393419,
+      "contractor": "Brandt Automotive AG",
+      "startDate": "2025-03-27",
+      "expectedCompletion": "2028-08-03"
+    },
+    "ref": "CN-727354"
+  },
+  {
+    "project": {
+      "name": "Cairo Stadium Renovation",
+      "summary": "Construction of a new bridge expansion has reached the planning stage. The project, led by Apex Pharmaceuticals, aims to improve regional connectivity.",
+      "status": "completed",
+      "budgetUSD": 1127147464,
+      "contractor": "Quantix Systems",
+      "startDate": "2026-06-17",
+      "expectedCompletion": "2027-01-15"
+    },
+    "ref": "CN-493247"
+  },
+  {
+    "project": {
+      "name": "Shanghai Tunnel",
+      "summary": "Construction of a new hospital wing has reached the planning stage. The project, led by Helios Energy, aims to reduce congestion.",
+      "status": "completed",
+      "budgetUSD": 549672142,
+      "contractor": "Aurora Biotech",
+      "startDate": "2026-07-03",
+      "expectedCompletion": "2029-05-17"
+    },
+    "ref": "CN-692099"
+  },
+  {
+    "project": {
+      "name": "Lafayette Tunnel",
+      "summary": "Construction of a new bridge expansion has reached final inspection. The project, led by Ironclad Defense, aims to reduce congestion.",
+      "status": "in_progress",
+      "budgetUSD": 800026293,
+      "contractor": "Ironclad Defense",
+      "startDate": "2026-07-23",
+      "expectedCompletion": "2029-09-17"
+    },
+    "ref": "CN-366105"
+  },
+  {
+    "project": {
+      "name": "Seoul Hospital Wing",
+      "summary": "Construction of a new tunnel has reached groundbreaking. The project, led by Brandt Automotive AG, aims to improve regional connectivity.",
+      "status": "in_progress",
+      "budgetUSD": 964055195,
+      "contractor": "Helios Grid",
+      "startDate": "2026-12-18",
+      "expectedCompletion": "2027-11-28",
+      "location": {
+        "city": "Manchester, UK",
+        "coords": {
+          "lat": 34.3297,
+          "lon": 108.3073
+        }
+      }
+    },
+    "ref": "CN-205149"
+  },
+  {
+    "project": {
+      "name": "Lisbon Transit Hub",
+      "summary": "Construction of a new residential tower has reached final inspection. The project, led by Meridian Financial, aims to improve regional connectivity.",
+      "status": "planning",
+      "budgetUSD": 1772927649,
+      "contractor": "Helios Energy",
+      "startDate": "2026-04-28",
+      "expectedCompletion": "2030-05-14",
+      "location": {
+        "city": "Lafayette, LA",
+        "coords": {
+          "lat": -33.3876,
+          "lon": -151.1857
+        }
+      }
+    },
+    "ref": "CN-556526"
+  },
+  {
+    "project": {
+      "name": "Lagos Tunnel",
+      "summary": "Construction of a new tunnel has reached the halfway point. The project, led by Apex Pharmaceuticals, aims to improve regional connectivity.",
+      "status": "in_progress",
+      "budgetUSD": 1380015121,
+      "contractor": "Crestview Properties",
+      "startDate": "2026-03-26",
+      "expectedCompletion": "2027-01-22"
+    },
+    "ref": "CN-311505"
+  },
+  {
+    "project": {
+      "name": "Sydney Stadium Renovation",
+      "summary": "Construction of a new bridge expansion has reached the planning stage. The project, led by Helios Grid, aims to add capacity for growing populations.",
+      "status": "completed",
+      "budgetUSD": 368961740,
+      "contractor": "GlobalBank",
+      "startDate": "2025-02-06",
+      "expectedCompletion": "2029-01-06"
+    },
+    "ref": "CN-350878"
+  }
+]

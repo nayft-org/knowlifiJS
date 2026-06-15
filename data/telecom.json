@@ -1,0 +1,764 @@
+[
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Revises Pricing Plans Across 15 Cities",
+      "body": "Vodafone announced new pricing tiers for mobile plans, promising more flexible plans for consumers.",
+      "completionDate": "2026-11-08"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Airtel",
+      "headline": "Airtel Revises Pricing Plans Across 34 Cities",
+      "body": "Airtel announced new pricing tiers for mobile plans, promising more flexible plans for consumers.",
+      "completionDate": "2026-03-11"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Orange",
+      "headline": "Orange Announces Legacy Network Shutdown Across 25 Markets",
+      "body": "Orange announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2025-08-26"
+    }
+  },
+  {
+    "telecomAlert": "A major data center outage disrupted connectivity across parts of UK, Mexico for nearly 1 hours. Service providers restored service after a manual reboot.",
+    "outageDurationHours": 9,
+    "incidentDate": "2025-12-06",
+    "id": "TEL-OUTAGE-561010"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Orange",
+      "headline": "Orange Announces Legacy Network Shutdown Across 12 Cities",
+      "body": "Orange announced plans to decommission its legacy copper network, promising a transition to fiber alternatives.",
+      "completionDate": "2026-05-04"
+    }
+  },
+  {
+    "telecomAlert": "A major software bug disrupted connectivity across parts of UK, Japan for nearly 3 hours. Service providers are still investigating the root cause.",
+    "outageDurationHours": 2,
+    "incidentDate": "2025-06-20",
+    "id": "TEL-OUTAGE-990761"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "T-Mobile",
+      "headline": "T-Mobile Revises Pricing Plans Across 15 Regions",
+      "body": "T-Mobile announced new pricing tiers for mobile plans, promising more flexible plans for consumers.",
+      "completionDate": "2026-08-20"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Completes 5G Standalone Rollout Across 38 Regions",
+      "body": "Vodafone announced deployment of 5G Standalone architecture, promising more flexible plans for consumers.",
+      "completionDate": "2026-12-14"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Announces Legacy Network Shutdown Across 17 Regions",
+      "body": "Verizon announced new pricing tiers for mobile plans, promising lower latency for enterprise applications.",
+      "completionDate": "2025-03-05"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Deutsche Telekom",
+      "headline": "Deutsche Telekom Completes 5G Standalone Rollout Across 34 Regions",
+      "body": "Deutsche Telekom announced deployment of 5G Standalone architecture, promising lower latency for enterprise applications.",
+      "completionDate": "2026-06-27"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Revises Pricing Plans Across 30 Regions",
+      "body": "Verizon announced deployment of 5G Standalone architecture, promising a transition to fiber alternatives.",
+      "completionDate": "2025-05-07"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "T-Mobile",
+      "headline": "T-Mobile Announces Legacy Network Shutdown Across 40 Markets",
+      "body": "T-Mobile announced deployment of 5G Standalone architecture, promising a transition to fiber alternatives.",
+      "completionDate": "2025-11-09"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Completes 5G Standalone Rollout Across 22 Cities",
+      "body": "Vodafone announced plans to decommission its legacy copper network, promising a transition to fiber alternatives.",
+      "completionDate": "2026-02-25"
+    }
+  },
+  {
+    "telecomAlert": "A major fiber cut disrupted connectivity across parts of UK, USA for nearly 12 hours. Service providers restored service after a manual reboot.",
+    "outageDurationHours": 5,
+    "incidentDate": "2025-02-11",
+    "id": "TEL-OUTAGE-566126"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Airtel",
+      "headline": "Airtel Completes 5G Standalone Rollout Across 31 Markets",
+      "body": "Airtel announced new pricing tiers for mobile plans, promising lower latency for enterprise applications.",
+      "completionDate": "2025-06-30"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Deutsche Telekom",
+      "headline": "Deutsche Telekom Revises Pricing Plans Across 24 Cities",
+      "body": "Deutsche Telekom announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2025-10-01"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Revises Pricing Plans Across 14 Regions",
+      "body": "Verizon announced deployment of 5G Standalone architecture, promising more flexible plans for consumers.",
+      "completionDate": "2026-09-03"
+    }
+  },
+  {
+    "telecomAlert": "A major data center outage disrupted connectivity across parts of Canada, France for nearly 6 hours. Service providers restored service after a manual reboot.",
+    "outageDurationHours": 8,
+    "incidentDate": "2026-01-11",
+    "id": "TEL-OUTAGE-633441"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Airtel",
+      "headline": "Airtel Revises Pricing Plans Across 20 Markets",
+      "body": "Airtel announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2025-03-03"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Airtel",
+      "headline": "Airtel Completes 5G Standalone Rollout Across 14 Regions",
+      "body": "Airtel announced new pricing tiers for mobile plans, promising more flexible plans for consumers.",
+      "completionDate": "2026-08-28"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Revises Pricing Plans Across 36 Regions",
+      "body": "Vodafone announced deployment of 5G Standalone architecture, promising more flexible plans for consumers.",
+      "completionDate": "2025-11-28"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "AT&T",
+      "headline": "AT&T Completes 5G Standalone Rollout Across 11 Regions",
+      "body": "AT&T announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2026-12-19"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Completes 5G Standalone Rollout Across 15 Regions",
+      "body": "Vodafone announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2025-02-17"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Completes 5G Standalone Rollout Across 11 Regions",
+      "body": "Verizon announced new pricing tiers for mobile plans, promising a transition to fiber alternatives.",
+      "completionDate": "2026-05-22"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "T-Mobile",
+      "headline": "T-Mobile Completes 5G Standalone Rollout Across 35 Cities",
+      "body": "T-Mobile announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2025-06-09"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "T-Mobile",
+      "headline": "T-Mobile Completes 5G Standalone Rollout Across 33 Regions",
+      "body": "T-Mobile announced deployment of 5G Standalone architecture, promising more flexible plans for consumers.",
+      "completionDate": "2025-11-30"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Announces Legacy Network Shutdown Across 16 Markets",
+      "body": "Vodafone announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2026-08-07"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Deutsche Telekom",
+      "headline": "Deutsche Telekom Revises Pricing Plans Across 23 Cities",
+      "body": "Deutsche Telekom announced new pricing tiers for mobile plans, promising more flexible plans for consumers.",
+      "completionDate": "2026-10-07"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Revises Pricing Plans Across 31 Regions",
+      "body": "Vodafone announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2025-06-21"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Airtel",
+      "headline": "Airtel Completes 5G Standalone Rollout Across 14 Markets",
+      "body": "Airtel announced plans to decommission its legacy copper network, promising a transition to fiber alternatives.",
+      "completionDate": "2025-09-10"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Revises Pricing Plans Across 19 Markets",
+      "body": "Vodafone announced deployment of 5G Standalone architecture, promising a transition to fiber alternatives.",
+      "completionDate": "2026-06-07"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Announces Legacy Network Shutdown Across 35 Cities",
+      "body": "Verizon announced plans to decommission its legacy copper network, promising a transition to fiber alternatives.",
+      "completionDate": "2025-02-25"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Airtel",
+      "headline": "Airtel Announces Legacy Network Shutdown Across 34 Markets",
+      "body": "Airtel announced deployment of 5G Standalone architecture, promising more flexible plans for consumers.",
+      "completionDate": "2025-02-15"
+    }
+  },
+  {
+    "telecomAlert": "A major data center outage disrupted connectivity across parts of South Korea, USA for nearly 7 hours. Service providers are still investigating the root cause.",
+    "outageDurationHours": 2,
+    "incidentDate": "2025-11-24",
+    "id": "TEL-OUTAGE-844519"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Airtel",
+      "headline": "Airtel Completes 5G Standalone Rollout Across 16 Regions",
+      "body": "Airtel announced deployment of 5G Standalone architecture, promising lower latency for enterprise applications.",
+      "completionDate": "2025-09-21"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Completes 5G Standalone Rollout Across 10 Cities",
+      "body": "Vodafone announced deployment of 5G Standalone architecture, promising more flexible plans for consumers.",
+      "completionDate": "2025-02-26"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Airtel",
+      "headline": "Airtel Announces Legacy Network Shutdown Across 33 Regions",
+      "body": "Airtel announced plans to decommission its legacy copper network, promising a transition to fiber alternatives.",
+      "completionDate": "2025-10-21"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Deutsche Telekom",
+      "headline": "Deutsche Telekom Announces Legacy Network Shutdown Across 19 Markets",
+      "body": "Deutsche Telekom announced new pricing tiers for mobile plans, promising lower latency for enterprise applications.",
+      "completionDate": "2025-10-12"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "AT&T",
+      "headline": "AT&T Revises Pricing Plans Across 31 Markets",
+      "body": "AT&T announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2025-12-09"
+    }
+  },
+  {
+    "telecomAlert": "A major software bug disrupted connectivity across parts of Mexico, Canada for nearly 2 hours. Service providers restored service after a manual reboot.",
+    "outageDurationHours": 9,
+    "incidentDate": "2026-11-13",
+    "id": "TEL-OUTAGE-112610"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Completes 5G Standalone Rollout Across 38 Cities",
+      "body": "Verizon announced plans to decommission its legacy copper network, promising a transition to fiber alternatives.",
+      "completionDate": "2025-08-18"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "AT&T",
+      "headline": "AT&T Completes 5G Standalone Rollout Across 29 Regions",
+      "body": "AT&T announced new pricing tiers for mobile plans, promising more flexible plans for consumers.",
+      "completionDate": "2026-07-28"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "T-Mobile",
+      "headline": "T-Mobile Announces Legacy Network Shutdown Across 26 Regions",
+      "body": "T-Mobile announced deployment of 5G Standalone architecture, promising a transition to fiber alternatives.",
+      "completionDate": "2025-04-23"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Completes 5G Standalone Rollout Across 33 Cities",
+      "body": "Verizon announced new pricing tiers for mobile plans, promising a transition to fiber alternatives.",
+      "completionDate": "2026-11-13"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Completes 5G Standalone Rollout Across 28 Cities",
+      "body": "Verizon announced new pricing tiers for mobile plans, promising a transition to fiber alternatives.",
+      "completionDate": "2025-02-06"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Orange",
+      "headline": "Orange Revises Pricing Plans Across 36 Regions",
+      "body": "Orange announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2025-05-10"
+    }
+  },
+  {
+    "telecomAlert": "A major data center outage disrupted connectivity across parts of France, South Korea for nearly 10 hours. Service providers are still investigating the root cause.",
+    "outageDurationHours": 9,
+    "incidentDate": "2026-08-27",
+    "id": "TEL-OUTAGE-555101"
+  },
+  {
+    "telecomAlert": "A major data center outage disrupted connectivity across parts of Japan, Canada for nearly 10 hours. Service providers rerouted traffic through alternate cables.",
+    "outageDurationHours": 7,
+    "incidentDate": "2025-09-10",
+    "id": "TEL-OUTAGE-428876"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "T-Mobile",
+      "headline": "T-Mobile Completes 5G Standalone Rollout Across 29 Markets",
+      "body": "T-Mobile announced deployment of 5G Standalone architecture, promising a transition to fiber alternatives.",
+      "completionDate": "2026-11-13"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Announces Legacy Network Shutdown Across 10 Regions",
+      "body": "Verizon announced new pricing tiers for mobile plans, promising a transition to fiber alternatives.",
+      "completionDate": "2026-12-13"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Revises Pricing Plans Across 17 Regions",
+      "body": "Verizon announced new pricing tiers for mobile plans, promising a transition to fiber alternatives.",
+      "completionDate": "2026-08-26"
+    }
+  },
+  {
+    "telecomAlert": "A major fiber cut disrupted connectivity across parts of Germany, Australia for nearly 4 hours. Service providers restored service after a manual reboot.",
+    "outageDurationHours": 5,
+    "incidentDate": "2025-12-09",
+    "id": "TEL-OUTAGE-655703"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Deutsche Telekom",
+      "headline": "Deutsche Telekom Revises Pricing Plans Across 9 Markets",
+      "body": "Deutsche Telekom announced plans to decommission its legacy copper network, promising a transition to fiber alternatives.",
+      "completionDate": "2026-12-06"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "AT&T",
+      "headline": "AT&T Completes 5G Standalone Rollout Across 22 Regions",
+      "body": "AT&T announced deployment of 5G Standalone architecture, promising a transition to fiber alternatives.",
+      "completionDate": "2025-10-11"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Deutsche Telekom",
+      "headline": "Deutsche Telekom Completes 5G Standalone Rollout Across 25 Cities",
+      "body": "Deutsche Telekom announced new pricing tiers for mobile plans, promising a transition to fiber alternatives.",
+      "completionDate": "2025-12-10"
+    }
+  },
+  {
+    "telecomAlert": "A major fiber cut disrupted connectivity across parts of Germany, France for nearly 5 hours. Service providers restored service after a manual reboot.",
+    "outageDurationHours": 1,
+    "incidentDate": "2026-11-24",
+    "id": "TEL-OUTAGE-634834"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Completes 5G Standalone Rollout Across 22 Markets",
+      "body": "Vodafone announced new pricing tiers for mobile plans, promising lower latency for enterprise applications.",
+      "completionDate": "2025-06-21"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Orange",
+      "headline": "Orange Completes 5G Standalone Rollout Across 40 Markets",
+      "body": "Orange announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2026-07-23"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Orange",
+      "headline": "Orange Completes 5G Standalone Rollout Across 33 Regions",
+      "body": "Orange announced new pricing tiers for mobile plans, promising more flexible plans for consumers.",
+      "completionDate": "2026-10-26"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Deutsche Telekom",
+      "headline": "Deutsche Telekom Completes 5G Standalone Rollout Across 30 Markets",
+      "body": "Deutsche Telekom announced deployment of 5G Standalone architecture, promising a transition to fiber alternatives.",
+      "completionDate": "2026-09-08"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "AT&T",
+      "headline": "AT&T Revises Pricing Plans Across 5 Markets",
+      "body": "AT&T announced deployment of 5G Standalone architecture, promising a transition to fiber alternatives.",
+      "completionDate": "2026-06-12"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Orange",
+      "headline": "Orange Announces Legacy Network Shutdown Across 37 Cities",
+      "body": "Orange announced new pricing tiers for mobile plans, promising lower latency for enterprise applications.",
+      "completionDate": "2025-10-02"
+    }
+  },
+  {
+    "telecomAlert": "A major fiber cut disrupted connectivity across parts of India, USA for nearly 6 hours. Service providers rerouted traffic through alternate cables.",
+    "outageDurationHours": 9,
+    "incidentDate": "2025-04-26",
+    "id": "TEL-OUTAGE-828632"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Deutsche Telekom",
+      "headline": "Deutsche Telekom Announces Legacy Network Shutdown Across 29 Markets",
+      "body": "Deutsche Telekom announced deployment of 5G Standalone architecture, promising a transition to fiber alternatives.",
+      "completionDate": "2026-10-19"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Orange",
+      "headline": "Orange Revises Pricing Plans Across 7 Markets",
+      "body": "Orange announced deployment of 5G Standalone architecture, promising lower latency for enterprise applications.",
+      "completionDate": "2025-08-30"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Announces Legacy Network Shutdown Across 31 Markets",
+      "body": "Vodafone announced plans to decommission its legacy copper network, promising a transition to fiber alternatives.",
+      "completionDate": "2025-01-23"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "AT&T",
+      "headline": "AT&T Completes 5G Standalone Rollout Across 23 Regions",
+      "body": "AT&T announced plans to decommission its legacy copper network, promising a transition to fiber alternatives.",
+      "completionDate": "2025-09-22"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "AT&T",
+      "headline": "AT&T Completes 5G Standalone Rollout Across 27 Markets",
+      "body": "AT&T announced new pricing tiers for mobile plans, promising lower latency for enterprise applications.",
+      "completionDate": "2026-02-11"
+    }
+  },
+  {
+    "telecomAlert": "A major fiber cut disrupted connectivity across parts of Australia, India for nearly 10 hours. Service providers are still investigating the root cause.",
+    "outageDurationHours": 9,
+    "incidentDate": "2025-09-27",
+    "id": "TEL-OUTAGE-713194"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Deutsche Telekom",
+      "headline": "Deutsche Telekom Revises Pricing Plans Across 9 Cities",
+      "body": "Deutsche Telekom announced plans to decommission its legacy copper network, promising lower latency for enterprise applications.",
+      "completionDate": "2026-08-16"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "AT&T",
+      "headline": "AT&T Completes 5G Standalone Rollout Across 19 Cities",
+      "body": "AT&T announced new pricing tiers for mobile plans, promising a transition to fiber alternatives.",
+      "completionDate": "2026-03-20"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Revises Pricing Plans Across 27 Regions",
+      "body": "Verizon announced new pricing tiers for mobile plans, promising lower latency for enterprise applications.",
+      "completionDate": "2026-03-06"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "T-Mobile",
+      "headline": "T-Mobile Announces Legacy Network Shutdown Across 37 Markets",
+      "body": "T-Mobile announced deployment of 5G Standalone architecture, promising lower latency for enterprise applications.",
+      "completionDate": "2025-01-24"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Completes 5G Standalone Rollout Across 24 Cities",
+      "body": "Verizon announced new pricing tiers for mobile plans, promising more flexible plans for consumers.",
+      "completionDate": "2026-11-23"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Airtel",
+      "headline": "Airtel Announces Legacy Network Shutdown Across 11 Regions",
+      "body": "Airtel announced plans to decommission its legacy copper network, promising a transition to fiber alternatives.",
+      "completionDate": "2025-02-10"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Orange",
+      "headline": "Orange Completes 5G Standalone Rollout Across 25 Cities",
+      "body": "Orange announced deployment of 5G Standalone architecture, promising lower latency for enterprise applications.",
+      "completionDate": "2025-08-20"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Vodafone",
+      "headline": "Vodafone Completes 5G Standalone Rollout Across 22 Markets",
+      "body": "Vodafone announced new pricing tiers for mobile plans, promising a transition to fiber alternatives.",
+      "completionDate": "2026-01-30"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Completes 5G Standalone Rollout Across 31 Cities",
+      "body": "Verizon announced deployment of 5G Standalone architecture, promising more flexible plans for consumers.",
+      "completionDate": "2026-08-06"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Announces Legacy Network Shutdown Across 21 Regions",
+      "body": "Verizon announced new pricing tiers for mobile plans, promising a transition to fiber alternatives.",
+      "completionDate": "2025-05-02"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Orange",
+      "headline": "Orange Revises Pricing Plans Across 25 Markets",
+      "body": "Orange announced deployment of 5G Standalone architecture, promising more flexible plans for consumers.",
+      "completionDate": "2025-09-09"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Revises Pricing Plans Across 19 Regions",
+      "body": "Verizon announced plans to decommission its legacy copper network, promising more flexible plans for consumers.",
+      "completionDate": "2025-10-13"
+    }
+  },
+  {
+    "telecomAlert": "A major software bug disrupted connectivity across parts of France, Australia for nearly 9 hours. Service providers are still investigating the root cause.",
+    "outageDurationHours": 6,
+    "incidentDate": "2026-08-02",
+    "id": "TEL-OUTAGE-672234"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Orange",
+      "headline": "Orange Revises Pricing Plans Across 16 Cities",
+      "body": "Orange announced plans to decommission its legacy copper network, promising more flexible plans for consumers.",
+      "completionDate": "2026-01-28"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Revises Pricing Plans Across 17 Cities",
+      "body": "Verizon announced plans to decommission its legacy copper network, promising more flexible plans for consumers.",
+      "completionDate": "2026-09-05"
+    }
+  },
+  {
+    "telecomAlert": "A major data center outage disrupted connectivity across parts of Canada, Germany for nearly 3 hours. Service providers rerouted traffic through alternate cables.",
+    "outageDurationHours": 7,
+    "incidentDate": "2026-07-06",
+    "id": "TEL-OUTAGE-347418"
+  },
+  {
+    "telecomAlert": "A major data center outage disrupted connectivity across parts of Nigeria, Brazil for nearly 5 hours. Service providers rerouted traffic through alternate cables.",
+    "outageDurationHours": 9,
+    "incidentDate": "2025-07-30",
+    "id": "TEL-OUTAGE-742800"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Deutsche Telekom",
+      "headline": "Deutsche Telekom Announces Legacy Network Shutdown Across 35 Markets",
+      "body": "Deutsche Telekom announced new pricing tiers for mobile plans, promising lower latency for enterprise applications.",
+      "completionDate": "2025-06-14"
+    }
+  },
+  {
+    "telecomAlert": "A major software bug disrupted connectivity across parts of USA, UK for nearly 8 hours. Service providers restored service after a manual reboot.",
+    "outageDurationHours": 2,
+    "incidentDate": "2026-11-26",
+    "id": "TEL-OUTAGE-128034"
+  },
+  {
+    "telecomAlert": "A major software bug disrupted connectivity across parts of India, Nigeria for nearly 1 hours. Service providers rerouted traffic through alternate cables.",
+    "outageDurationHours": 12,
+    "incidentDate": "2026-01-31",
+    "id": "TEL-OUTAGE-792626"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Airtel",
+      "headline": "Airtel Announces Legacy Network Shutdown Across 34 Cities",
+      "body": "Airtel announced plans to decommission its legacy copper network, promising more flexible plans for consumers.",
+      "completionDate": "2025-08-07"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Verizon",
+      "headline": "Verizon Revises Pricing Plans Across 23 Markets",
+      "body": "Verizon announced deployment of 5G Standalone architecture, promising more flexible plans for consumers.",
+      "completionDate": "2025-03-16"
+    }
+  },
+  {
+    "telecomAlert": "A major fiber cut disrupted connectivity across parts of Brazil, UK for nearly 9 hours. Service providers restored service after a manual reboot.",
+    "outageDurationHours": 11,
+    "incidentDate": "2026-03-14",
+    "id": "TEL-OUTAGE-591425"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Airtel",
+      "headline": "Airtel Announces Legacy Network Shutdown Across 32 Markets",
+      "body": "Airtel announced plans to decommission its legacy copper network, promising more flexible plans for consumers.",
+      "completionDate": "2025-09-21"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "T-Mobile",
+      "headline": "T-Mobile Revises Pricing Plans Across 13 Cities",
+      "body": "T-Mobile announced new pricing tiers for mobile plans, promising lower latency for enterprise applications.",
+      "completionDate": "2025-03-23"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Deutsche Telekom",
+      "headline": "Deutsche Telekom Announces Legacy Network Shutdown Across 5 Markets",
+      "body": "Deutsche Telekom announced deployment of 5G Standalone architecture, promising more flexible plans for consumers.",
+      "completionDate": "2025-09-14"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "AT&T",
+      "headline": "AT&T Revises Pricing Plans Across 16 Regions",
+      "body": "AT&T announced deployment of 5G Standalone architecture, promising lower latency for enterprise applications.",
+      "completionDate": "2026-10-20"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "Orange",
+      "headline": "Orange Announces Legacy Network Shutdown Across 35 Markets",
+      "body": "Orange announced plans to decommission its legacy copper network, promising more flexible plans for consumers.",
+      "completionDate": "2025-08-16"
+    }
+  },
+  {
+    "telecomUpdate": {
+      "operator": "AT&T",
+      "headline": "AT&T Completes 5G Standalone Rollout Across 13 Regions",
+      "body": "AT&T announced deployment of 5G Standalone architecture, promising more flexible plans for consumers.",
+      "completionDate": "2025-08-20"
+    }
+  },
+  {
+    "telecomAlert": "A major fiber cut disrupted connectivity across parts of India, Germany for nearly 6 hours. Service providers restored service after a manual reboot.",
+    "outageDurationHours": 8,
+    "incidentDate": "2026-04-07",
+    "id": "TEL-OUTAGE-907364"
+  },
+  {
+    "telecomUpdate": {
+      "operator": "AT&T",
+      "headline": "AT&T Announces Legacy Network Shutdown Across 21 Regions",
+      "body": "AT&T announced plans to decommission its legacy copper network, promising more flexible plans for consumers.",
+      "completionDate": "2025-12-14"
+    }
+  }
+]

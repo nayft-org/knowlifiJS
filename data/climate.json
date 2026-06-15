@@ -1,0 +1,1208 @@
+[
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Global Deforestation Rates Decline",
+      "findings": "Data shows global deforestation rates increased by 18% compared to the previous year. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "NOAA",
+      "month": "March 2026",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Greenland",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Extreme Weather Events Increase",
+      "findings": "Data shows Arctic sea ice extent increased by 11% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "UNEP",
+      "month": "January 2026",
+      "regionsOfConcern": [
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Extreme Weather Events Increase",
+      "findings": "Data shows Arctic sea ice extent reached a new record by 14% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "UNEP",
+      "month": "March 2026",
+      "regionsOfConcern": [
+        "Siberia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Global Deforestation Rates Decline",
+      "findings": "Data shows extreme weather frequency reached a new record by 10% compared to the 10-year average. Scientists warn this could impact global food security.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "January 2025",
+      "regionsOfConcern": [
+        "Sahel",
+        "Greenland",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Global Deforestation Rates Decline",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 2% compared to the previous year. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "NOAA",
+      "month": "May 2025",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Siberia",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Ocean Temperatures Reach New High",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 5% compared to the previous year. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "March 2026",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Extreme Weather Events Increase",
+      "findings": "Data shows extreme weather frequency reached a new record by 17% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "UNEP",
+      "month": "January 2026",
+      "regionsOfConcern": [
+        "Sahel",
+        "Siberia",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows Arctic sea ice extent reached a new record by 17% compared to the previous year. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "UNEP",
+      "month": "May 2026",
+      "regionsOfConcern": [
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Ocean Temperatures Reach New High",
+      "findings": "Data shows Arctic sea ice extent increased by 20% compared to the previous year. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "World Resources Institute",
+      "month": "January 2026",
+      "regionsOfConcern": [
+        "Sahel",
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Global Deforestation Rates Decline",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 19% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "UNEP",
+      "month": "September 2026",
+      "regionsOfConcern": [
+        "Amazon Basin",
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Extreme Weather Events Increase",
+      "findings": "Data shows Arctic sea ice extent increased by 11% compared to the 2020 baseline. Scientists warn this could impact global food security.",
+      "issuedBy": "NOAA",
+      "month": "March 2026",
+      "regionsOfConcern": [
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Extreme Weather Events Increase",
+      "findings": "Data shows Arctic sea ice extent increased by 14% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "World Resources Institute",
+      "month": "January 2026",
+      "regionsOfConcern": [
+        "Siberia",
+        "Amazon Basin",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Ocean Temperatures Reach New High",
+      "findings": "Data shows Arctic sea ice extent increased by 7% compared to the 2020 baseline. Scientists warn this could impact global food security.",
+      "issuedBy": "UNEP",
+      "month": "September 2025",
+      "regionsOfConcern": [
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows Arctic sea ice extent increased by 9% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "World Resources Institute",
+      "month": "May 2026",
+      "regionsOfConcern": [
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Ocean Temperatures Reach New High",
+      "findings": "Data shows extreme weather frequency declined by 6% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "UNEP",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Greenland",
+        "Siberia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Ocean Temperatures Reach New High",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 16% compared to the 2020 baseline. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Greenland",
+        "Amazon Basin",
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Global Deforestation Rates Decline",
+      "findings": "Data shows global deforestation rates declined by 18% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "NOAA",
+      "month": "November 2025",
+      "regionsOfConcern": [
+        "Southeast Asia",
+        "Sahel",
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Ocean Temperatures Reach New High",
+      "findings": "Data shows extreme weather frequency increased by 17% compared to the previous year. Scientists warn this could impact global food security.",
+      "issuedBy": "UNEP",
+      "month": "September 2025",
+      "regionsOfConcern": [
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows global deforestation rates increased by 6% compared to the previous year. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "NOAA",
+      "month": "September 2025",
+      "regionsOfConcern": [
+        "Siberia",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Ocean Temperatures Reach New High",
+      "findings": "Data shows extreme weather frequency reached a new record by 15% compared to the 10-year average. Scientists warn this could impact global food security.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "May 2026",
+      "regionsOfConcern": [
+        "Sahel",
+        "Amazon Basin",
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 11% compared to the 10-year average. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "November 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows Arctic sea ice extent increased by 1% compared to the previous year. Scientists warn this could impact global food security.",
+      "issuedBy": "UNEP",
+      "month": "January 2025",
+      "regionsOfConcern": [
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows Arctic sea ice extent declined by 15% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "September 2026",
+      "regionsOfConcern": [
+        "Siberia",
+        "Amazon Basin",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Ocean Temperatures Reach New High",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 4% compared to the 2020 baseline. Scientists warn this could impact global food security.",
+      "issuedBy": "World Resources Institute",
+      "month": "January 2026",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Sahel",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Extreme Weather Events Increase",
+      "findings": "Data shows global deforestation rates increased by 7% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "World Resources Institute",
+      "month": "May 2026",
+      "regionsOfConcern": [
+        "Sahel",
+        "Southeast Asia",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Extreme Weather Events Increase",
+      "findings": "Data shows Arctic sea ice extent increased by 5% compared to the previous year. Scientists warn this could impact global food security.",
+      "issuedBy": "World Resources Institute",
+      "month": "May 2025",
+      "regionsOfConcern": [
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows global deforestation rates reached a new record by 1% compared to the previous year. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "World Resources Institute",
+      "month": "January 2026",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Global Deforestation Rates Decline",
+      "findings": "Data shows extreme weather frequency increased by 8% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "UNEP",
+      "month": "September 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Sahel",
+        "Siberia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows Arctic sea ice extent increased by 8% compared to the 2020 baseline. Scientists warn this could impact global food security.",
+      "issuedBy": "UNEP",
+      "month": "May 2025",
+      "regionsOfConcern": [
+        "Siberia",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Ocean Temperatures Reach New High",
+      "findings": "Data shows global deforestation rates reached a new record by 14% compared to the previous year. Scientists warn this could impact global food security.",
+      "issuedBy": "UNEP",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Siberia",
+        "Northern Canada",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows Arctic sea ice extent declined by 5% compared to the previous year. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "May 2025",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows extreme weather frequency reached a new record by 18% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "NOAA",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Greenland",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Ocean Temperatures Reach New High",
+      "findings": "Data shows extreme weather frequency increased by 7% compared to the previous year. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "NOAA",
+      "month": "May 2026",
+      "regionsOfConcern": [
+        "Siberia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Ocean Temperatures Reach New High",
+      "findings": "Data shows Arctic sea ice extent declined by 13% compared to the 2020 baseline. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "May 2025",
+      "regionsOfConcern": [
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Global Deforestation Rates Decline",
+      "findings": "Data shows extreme weather frequency reached a new record by 14% compared to the 10-year average. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Siberia",
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Global Deforestation Rates Decline",
+      "findings": "Data shows global deforestation rates declined by 3% compared to the 2020 baseline. Scientists warn this could impact global food security.",
+      "issuedBy": "World Resources Institute",
+      "month": "March 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Siberia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows global deforestation rates increased by 6% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "January 2025",
+      "regionsOfConcern": [
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Extreme Weather Events Increase",
+      "findings": "Data shows average ocean surface temperatures increased by 16% compared to the previous year. Scientists warn this could impact global food security.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "September 2026",
+      "regionsOfConcern": [
+        "Siberia",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Extreme Weather Events Increase",
+      "findings": "Data shows extreme weather frequency declined by 20% compared to the 2020 baseline. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "September 2026",
+      "regionsOfConcern": [
+        "Siberia",
+        "Amazon Basin",
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Extreme Weather Events Increase",
+      "findings": "Data shows global deforestation rates declined by 10% compared to the 10-year average. Scientists warn this could impact global food security.",
+      "issuedBy": "UNEP",
+      "month": "November 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Siberia",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows global deforestation rates reached a new record by 6% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "NOAA",
+      "month": "September 2026",
+      "regionsOfConcern": [
+        "Amazon Basin",
+        "Southeast Asia",
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows extreme weather frequency declined by 11% compared to the 10-year average. Scientists warn this could impact global food security.",
+      "issuedBy": "World Resources Institute",
+      "month": "November 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Extreme Weather Events Increase",
+      "findings": "Data shows Arctic sea ice extent declined by 10% compared to the previous year. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Siberia",
+        "Southeast Asia",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows global deforestation rates increased by 18% compared to the previous year. Scientists warn this could impact global food security.",
+      "issuedBy": "UNEP",
+      "month": "September 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Ocean Temperatures Reach New High",
+      "findings": "Data shows global deforestation rates declined by 20% compared to the previous year. Scientists warn this could impact global food security.",
+      "issuedBy": "UNEP",
+      "month": "March 2026",
+      "regionsOfConcern": [
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Global Deforestation Rates Decline",
+      "findings": "Data shows global deforestation rates declined by 14% compared to the 10-year average. Scientists warn this could impact global food security.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Greenland",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Global Deforestation Rates Decline",
+      "findings": "Data shows global deforestation rates declined by 12% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "NOAA",
+      "month": "March 2025",
+      "regionsOfConcern": [
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Extreme Weather Events Increase",
+      "findings": "Data shows global deforestation rates increased by 3% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "NOAA",
+      "month": "May 2026",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Greenland",
+        "Siberia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Global Deforestation Rates Decline",
+      "findings": "Data shows Arctic sea ice extent increased by 2% compared to the previous year. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "World Resources Institute",
+      "month": "March 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Southeast Asia",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Global Deforestation Rates Decline",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 15% compared to the previous year. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "UNEP",
+      "month": "January 2026",
+      "regionsOfConcern": [
+        "Siberia",
+        "Northern Canada",
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Extreme Weather Events Increase",
+      "findings": "Data shows extreme weather frequency declined by 19% compared to the 2020 baseline. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "World Resources Institute",
+      "month": "May 2026",
+      "regionsOfConcern": [
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Extreme Weather Events Increase",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 8% compared to the 10-year average. Scientists warn this could impact global food security.",
+      "issuedBy": "NOAA",
+      "month": "March 2025",
+      "regionsOfConcern": [
+        "Amazon Basin",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows extreme weather frequency increased by 15% compared to the 2020 baseline. Scientists warn this could impact global food security.",
+      "issuedBy": "UNEP",
+      "month": "January 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Ocean Temperatures Reach New High",
+      "findings": "Data shows extreme weather frequency reached a new record by 8% compared to the previous year. Scientists warn this could impact global food security.",
+      "issuedBy": "UNEP",
+      "month": "March 2025",
+      "regionsOfConcern": [
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Ocean Temperatures Reach New High",
+      "findings": "Data shows extreme weather frequency reached a new record by 15% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "NOAA",
+      "month": "May 2025",
+      "regionsOfConcern": [
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 15% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "November 2025",
+      "regionsOfConcern": [
+        "Amazon Basin",
+        "Siberia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Ocean Temperatures Reach New High",
+      "findings": "Data shows global deforestation rates increased by 2% compared to the 2020 baseline. Scientists warn this could impact global food security.",
+      "issuedBy": "NOAA",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Amazon Basin",
+        "Siberia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows Arctic sea ice extent increased by 19% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "NOAA",
+      "month": "September 2026",
+      "regionsOfConcern": [
+        "Southeast Asia",
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Ocean Temperatures Reach New High",
+      "findings": "Data shows extreme weather frequency declined by 17% compared to the 10-year average. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "World Resources Institute",
+      "month": "March 2026",
+      "regionsOfConcern": [
+        "Sahel",
+        "Northern Canada",
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Ocean Temperatures Reach New High",
+      "findings": "Data shows Arctic sea ice extent declined by 19% compared to the previous year. Scientists warn this could impact global food security.",
+      "issuedBy": "NOAA",
+      "month": "September 2026",
+      "regionsOfConcern": [
+        "Amazon Basin",
+        "Siberia",
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Global Deforestation Rates Decline",
+      "findings": "Data shows extreme weather frequency declined by 7% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Extreme Weather Events Increase",
+      "findings": "Data shows extreme weather frequency increased by 20% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "March 2026",
+      "regionsOfConcern": [
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Extreme Weather Events Increase",
+      "findings": "Data shows extreme weather frequency reached a new record by 6% compared to the 10-year average. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "January 2025",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Global Deforestation Rates Decline",
+      "findings": "Data shows extreme weather frequency declined by 6% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "November 2025",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Global Deforestation Rates Decline",
+      "findings": "Data shows global deforestation rates declined by 5% compared to the previous year. Scientists warn this could impact global food security.",
+      "issuedBy": "World Resources Institute",
+      "month": "May 2026",
+      "regionsOfConcern": [
+        "Siberia",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Extreme Weather Events Increase",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 8% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Southeast Asia",
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Extreme Weather Events Increase",
+      "findings": "Data shows average ocean surface temperatures declined by 20% compared to the 2020 baseline. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "World Resources Institute",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows extreme weather frequency increased by 9% compared to the 10-year average. Scientists warn this could impact global food security.",
+      "issuedBy": "NOAA",
+      "month": "May 2026",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Siberia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows average ocean surface temperatures declined by 12% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "World Resources Institute",
+      "month": "November 2025",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Ocean Temperatures Reach New High",
+      "findings": "Data shows global deforestation rates increased by 11% compared to the previous year. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "UNEP",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Amazon Basin",
+        "Siberia",
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Global Deforestation Rates Decline",
+      "findings": "Data shows global deforestation rates declined by 4% compared to the previous year. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "January 2025",
+      "regionsOfConcern": [
+        "Southeast Asia",
+        "Greenland",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Global Deforestation Rates Decline",
+      "findings": "Data shows global deforestation rates reached a new record by 16% compared to the 10-year average. Scientists warn this could impact global food security.",
+      "issuedBy": "UNEP",
+      "month": "March 2026",
+      "regionsOfConcern": [
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Ocean Temperatures Reach New High",
+      "findings": "Data shows global deforestation rates increased by 19% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "World Resources Institute",
+      "month": "November 2025",
+      "regionsOfConcern": [
+        "Southeast Asia",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Ocean Temperatures Reach New High",
+      "findings": "Data shows average ocean surface temperatures declined by 14% compared to the previous year. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "World Resources Institute",
+      "month": "March 2025",
+      "regionsOfConcern": [
+        "Siberia",
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows Arctic sea ice extent declined by 17% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "NOAA",
+      "month": "January 2025",
+      "regionsOfConcern": [
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows Arctic sea ice extent reached a new record by 16% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "NOAA",
+      "month": "May 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Global Deforestation Rates Decline",
+      "findings": "Data shows Arctic sea ice extent declined by 9% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "World Resources Institute",
+      "month": "September 2026",
+      "regionsOfConcern": [
+        "Southeast Asia",
+        "Siberia",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Global Deforestation Rates Decline",
+      "findings": "Data shows extreme weather frequency reached a new record by 19% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "NOAA",
+      "month": "March 2025",
+      "regionsOfConcern": [
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows extreme weather frequency reached a new record by 11% compared to the 2020 baseline. Scientists warn this could impact global food security.",
+      "issuedBy": "World Resources Institute",
+      "month": "March 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Sahel",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Global Deforestation Rates Decline",
+      "findings": "Data shows global deforestation rates increased by 18% compared to the 10-year average. Scientists warn this could impact global food security.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "September 2025",
+      "regionsOfConcern": [
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Extreme Weather Events Increase",
+      "findings": "Data shows global deforestation rates declined by 5% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "May 2026",
+      "regionsOfConcern": [
+        "Southeast Asia",
+        "Siberia",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows average ocean surface temperatures declined by 4% compared to the 10-year average. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "UNEP",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Siberia",
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Arctic Sea Ice Hits Near-Record Low",
+      "findings": "Data shows global deforestation rates declined by 4% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "NOAA",
+      "month": "March 2025",
+      "regionsOfConcern": [
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Extreme Weather Events Increase",
+      "findings": "Data shows Arctic sea ice extent increased by 19% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Sahel",
+        "Siberia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Ocean Temperatures Reach New High",
+      "findings": "Data shows average ocean surface temperatures declined by 3% compared to the 2020 baseline. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "January 2026",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Siberia",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Extreme Weather Events Increase",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 4% compared to the 2020 baseline. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "NOAA",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Global Deforestation Rates Decline",
+      "findings": "Data shows extreme weather frequency declined by 12% compared to the 10-year average. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "World Resources Institute",
+      "month": "January 2025",
+      "regionsOfConcern": [
+        "Southeast Asia",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Extreme Weather Events Increase",
+      "findings": "Data shows global deforestation rates reached a new record by 14% compared to the 10-year average. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "UNEP",
+      "month": "March 2026",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Ocean Temperatures Reach New High",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 15% compared to the 10-year average. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "World Resources Institute",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Amazon Basin",
+        "Siberia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Extreme Weather Events Increase",
+      "findings": "Data shows average ocean surface temperatures declined by 17% compared to the 10-year average. Scientists warn this could impact global food security.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "March 2025",
+      "regionsOfConcern": [
+        "Greenland"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Ocean Temperatures Reach New High",
+      "findings": "Data shows global deforestation rates increased by 16% compared to the 10-year average. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "January 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Siberia",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Ocean Temperatures Reach New High",
+      "findings": "Data shows extreme weather frequency declined by 16% compared to the 2020 baseline. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "NOAA",
+      "month": "March 2026",
+      "regionsOfConcern": [
+        "Southeast Asia",
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Ocean Temperatures Reach New High",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 5% compared to the previous year. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "November 2025",
+      "regionsOfConcern": [
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Ocean Temperatures Reach New High",
+      "findings": "Data shows Arctic sea ice extent declined by 11% compared to the previous year. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "World Resources Institute",
+      "month": "January 2025",
+      "regionsOfConcern": [
+        "Northern Canada",
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Ocean Temperatures Reach New High",
+      "findings": "Data shows Arctic sea ice extent increased by 16% compared to the 2020 baseline. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "January 2025",
+      "regionsOfConcern": [
+        "Greenland",
+        "Northern Canada",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "WRI Annual Report: Ocean Temperatures Reach New High",
+      "findings": "Data shows average ocean surface temperatures increased by 10% compared to the previous year. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "World Resources Institute",
+      "month": "May 2026",
+      "regionsOfConcern": [
+        "Amazon Basin",
+        "Southeast Asia",
+        "Sahel"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "IPCC Interim Briefing: Ocean Temperatures Reach New High",
+      "findings": "Data shows global deforestation rates reached a new record by 1% compared to the previous year. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "March 2026",
+      "regionsOfConcern": [
+        "Southeast Asia",
+        "Northern Canada"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "UNEP Assessment: Ocean Temperatures Reach New High",
+      "findings": "Data shows Arctic sea ice extent declined by 7% compared to the previous year. Scientists warn this could impact global food security.",
+      "issuedBy": "Intergovernmental Panel on Climate Change",
+      "month": "November 2025",
+      "regionsOfConcern": [
+        "Southeast Asia",
+        "Siberia",
+        "Amazon Basin"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Extreme Weather Events Increase",
+      "findings": "Data shows extreme weather frequency declined by 10% compared to the 2020 baseline. Scientists warn this could accelerate permafrost thaw.",
+      "issuedBy": "UNEP",
+      "month": "November 2026",
+      "regionsOfConcern": [
+        "Southeast Asia"
+      ]
+    }
+  },
+  {
+    "climateReport": {
+      "title": "NOAA Climate Bulletin: Ocean Temperatures Reach New High",
+      "findings": "Data shows average ocean surface temperatures reached a new record by 2% compared to the 10-year average. Scientists warn this could exacerbate coastal flooding.",
+      "issuedBy": "World Resources Institute",
+      "month": "March 2025",
+      "regionsOfConcern": [
+        "Sahel",
+        "Amazon Basin"
+      ]
+    }
+  }
+]

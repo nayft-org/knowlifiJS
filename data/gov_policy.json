@@ -1,0 +1,902 @@
+[
+  {
+    "announcement": {
+      "agency": "Dept. of Transportation",
+      "headline": "Dept. of Transportation Announces $1B Grant Program for School Funding",
+      "details": "The Dept. of Transportation unveiled a new program aimed at expanding access in underserved regions across 37 states. Applications open 2025-06-14, with awards expected by Q1 2027.",
+      "effectiveDate": "2026-02-10",
+      "policyRef": "DEPT.-2027-796"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $9B Infrastructure Plan for School Funding",
+      "details": "The Dept. of Defense unveiled a new program aimed at reducing emissions across 19 states. Applications open 2026-03-10, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-10-06",
+      "policyRef": "DEPT.-2026-634"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Education",
+      "headline": "Dept. of Education Announces $3B Regulatory Initiative for Public Health Access",
+      "details": "The Dept. of Education unveiled a new program aimed at upgrading aging infrastructure across 19 states. Applications open 2026-02-06, with awards expected by Q1 2027.",
+      "effectiveDate": "2026-07-27",
+      "policyRef": "DEPT.-2026-936"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $8B Infrastructure Plan for Public Health Access",
+      "details": "The Dept. of Defense unveiled a new program aimed at funding new research initiatives across 15 states. Applications open 2025-02-25, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-10-25",
+      "policyRef": "DEPT.-2027-299"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $2B Grant Program for Grid Modernization",
+      "details": "The Treasury Department unveiled a new program aimed at reducing emissions across 26 states. Applications open 2025-01-29, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-10-16",
+      "policyRef": "TREASURY-2026-654"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $2B Regulatory Initiative for School Funding",
+      "details": "The EPA unveiled a new program aimed at upgrading aging infrastructure across 24 states. Applications open 2025-07-12, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-07-26",
+      "policyRef": "EPA-2026-346"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $2B Grant Program for School Funding",
+      "details": "The Treasury Department unveiled a new program aimed at funding new research initiatives across 7 states. Applications open 2025-02-19, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-04-06",
+      "policyRef": "TREASURY-2027-108"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "FTC",
+      "headline": "FTC Announces $5B Subsidy Program for School Funding",
+      "details": "The FTC unveiled a new program aimed at expanding access in underserved regions across 25 states. Applications open 2026-02-05, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-12-31",
+      "policyRef": "FTC-2026-819"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $6B Subsidy Program for School Funding",
+      "details": "The EPA unveiled a new program aimed at upgrading aging infrastructure across 37 states. Applications open 2025-06-03, with awards expected by Q1 2027.",
+      "effectiveDate": "2026-08-25",
+      "policyRef": "EPA-2027-588"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $5B Regulatory Initiative for Clean Transportation",
+      "details": "The Dept. of Energy unveiled a new program aimed at funding new research initiatives across 10 states. Applications open 2026-10-03, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-08-26",
+      "policyRef": "DEPT.-2026-926"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Transportation",
+      "headline": "Dept. of Transportation Announces $3B Infrastructure Plan for Public Health Access",
+      "details": "The Dept. of Transportation unveiled a new program aimed at expanding access in underserved regions across 26 states. Applications open 2025-10-25, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-10-01",
+      "policyRef": "DEPT.-2027-140"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Education",
+      "headline": "Dept. of Education Announces $4B Regulatory Initiative for School Funding",
+      "details": "The Dept. of Education unveiled a new program aimed at upgrading aging infrastructure across 14 states. Applications open 2026-08-04, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-05-25",
+      "policyRef": "DEPT.-2026-924"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $3B Infrastructure Plan for School Funding",
+      "details": "The Dept. of Energy unveiled a new program aimed at upgrading aging infrastructure across 36 states. Applications open 2025-04-07, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-11-18",
+      "policyRef": "DEPT.-2026-402"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Transportation",
+      "headline": "Dept. of Transportation Announces $2B Infrastructure Plan for School Funding",
+      "details": "The Dept. of Transportation unveiled a new program aimed at reducing emissions across 27 states. Applications open 2025-04-02, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-07-03",
+      "policyRef": "DEPT.-2027-364"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $5B Subsidy Program for Clean Transportation",
+      "details": "The Dept. of Defense unveiled a new program aimed at upgrading aging infrastructure across 36 states. Applications open 2025-02-10, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-10-21",
+      "policyRef": "DEPT.-2027-518"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Transportation",
+      "headline": "Dept. of Transportation Announces $8B Infrastructure Plan for School Funding",
+      "details": "The Dept. of Transportation unveiled a new program aimed at reducing emissions across 28 states. Applications open 2025-03-27, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-02-28",
+      "policyRef": "DEPT.-2027-369"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $10B Grant Program for Clean Transportation",
+      "details": "The Dept. of Energy unveiled a new program aimed at upgrading aging infrastructure across 14 states. Applications open 2025-04-18, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-01-20",
+      "policyRef": "DEPT.-2026-683"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Education",
+      "headline": "Dept. of Education Announces $2B Regulatory Initiative for Public Health Access",
+      "details": "The Dept. of Education unveiled a new program aimed at funding new research initiatives across 10 states. Applications open 2025-12-24, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-04-25",
+      "policyRef": "DEPT.-2027-211"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $3B Grant Program for Public Health Access",
+      "details": "The EPA unveiled a new program aimed at funding new research initiatives across 17 states. Applications open 2026-02-16, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-03-08",
+      "policyRef": "EPA-2027-450"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $4B Subsidy Program for Grid Modernization",
+      "details": "The Dept. of Defense unveiled a new program aimed at reducing emissions across 34 states. Applications open 2025-02-09, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-06-09",
+      "policyRef": "DEPT.-2027-249"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Health",
+      "headline": "Dept. of Health Announces $6B Grant Program for School Funding",
+      "details": "The Dept. of Health unveiled a new program aimed at funding new research initiatives across 8 states. Applications open 2026-01-06, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-04-30",
+      "policyRef": "DEPT.-2026-155"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Health",
+      "headline": "Dept. of Health Announces $1B Subsidy Program for Rural Broadband",
+      "details": "The Dept. of Health unveiled a new program aimed at reducing emissions across 16 states. Applications open 2025-03-27, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-03-12",
+      "policyRef": "DEPT.-2027-514"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $5B Subsidy Program for Public Health Access",
+      "details": "The EPA unveiled a new program aimed at expanding access in underserved regions across 21 states. Applications open 2025-07-08, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-04-05",
+      "policyRef": "EPA-2027-450"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $3B Regulatory Initiative for Rural Broadband",
+      "details": "The Treasury Department unveiled a new program aimed at funding new research initiatives across 35 states. Applications open 2026-05-02, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-12-07",
+      "policyRef": "TREASURY-2026-813"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Education",
+      "headline": "Dept. of Education Announces $6B Subsidy Program for Grid Modernization",
+      "details": "The Dept. of Education unveiled a new program aimed at expanding access in underserved regions across 9 states. Applications open 2026-11-15, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-09-24",
+      "policyRef": "DEPT.-2026-431"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "FTC",
+      "headline": "FTC Announces $1B Regulatory Initiative for Public Health Access",
+      "details": "The FTC unveiled a new program aimed at expanding access in underserved regions across 36 states. Applications open 2025-11-21, with awards expected by Q1 2027.",
+      "effectiveDate": "2026-11-22",
+      "policyRef": "FTC-2027-369"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $8B Regulatory Initiative for Public Health Access",
+      "details": "The Dept. of Energy unveiled a new program aimed at upgrading aging infrastructure across 7 states. Applications open 2025-08-12, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-07-12",
+      "policyRef": "DEPT.-2027-813"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Transportation",
+      "headline": "Dept. of Transportation Announces $10B Subsidy Program for Clean Transportation",
+      "details": "The Dept. of Transportation unveiled a new program aimed at reducing emissions across 18 states. Applications open 2025-07-15, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-08-14",
+      "policyRef": "DEPT.-2026-479"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "FTC",
+      "headline": "FTC Announces $1B Infrastructure Plan for Rural Broadband",
+      "details": "The FTC unveiled a new program aimed at upgrading aging infrastructure across 36 states. Applications open 2026-10-27, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-02-28",
+      "policyRef": "FTC-2027-460"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "FTC",
+      "headline": "FTC Announces $9B Subsidy Program for School Funding",
+      "details": "The FTC unveiled a new program aimed at reducing emissions across 12 states. Applications open 2025-06-30, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-03-15",
+      "policyRef": "FTC-2027-281"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Transportation",
+      "headline": "Dept. of Transportation Announces $9B Subsidy Program for Public Health Access",
+      "details": "The Dept. of Transportation unveiled a new program aimed at reducing emissions across 32 states. Applications open 2026-10-12, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-12-20",
+      "policyRef": "DEPT.-2026-189"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $2B Grant Program for School Funding",
+      "details": "The EPA unveiled a new program aimed at funding new research initiatives across 11 states. Applications open 2026-05-24, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-10-01",
+      "policyRef": "EPA-2026-748"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $9B Grant Program for Rural Broadband",
+      "details": "The Dept. of Defense unveiled a new program aimed at funding new research initiatives across 18 states. Applications open 2025-08-17, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-07-19",
+      "policyRef": "DEPT.-2027-217"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Health",
+      "headline": "Dept. of Health Announces $8B Grant Program for Rural Broadband",
+      "details": "The Dept. of Health unveiled a new program aimed at funding new research initiatives across 31 states. Applications open 2026-10-23, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-02-10",
+      "policyRef": "DEPT.-2026-483"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Health",
+      "headline": "Dept. of Health Announces $9B Infrastructure Plan for Rural Broadband",
+      "details": "The Dept. of Health unveiled a new program aimed at reducing emissions across 24 states. Applications open 2026-03-01, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-09-05",
+      "policyRef": "DEPT.-2026-524"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $1B Grant Program for Clean Transportation",
+      "details": "The Dept. of Energy unveiled a new program aimed at reducing emissions across 38 states. Applications open 2026-09-07, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-12-10",
+      "policyRef": "DEPT.-2026-685"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Education",
+      "headline": "Dept. of Education Announces $4B Subsidy Program for Clean Transportation",
+      "details": "The Dept. of Education unveiled a new program aimed at funding new research initiatives across 8 states. Applications open 2026-08-15, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-05-12",
+      "policyRef": "DEPT.-2027-845"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Transportation",
+      "headline": "Dept. of Transportation Announces $7B Infrastructure Plan for School Funding",
+      "details": "The Dept. of Transportation unveiled a new program aimed at expanding access in underserved regions across 32 states. Applications open 2025-08-25, with awards expected by Q1 2027.",
+      "effectiveDate": "2026-12-29",
+      "policyRef": "DEPT.-2026-616"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $10B Subsidy Program for Rural Broadband",
+      "details": "The EPA unveiled a new program aimed at expanding access in underserved regions across 25 states. Applications open 2025-07-28, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-04-06",
+      "policyRef": "EPA-2026-547"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $10B Regulatory Initiative for Grid Modernization",
+      "details": "The Dept. of Energy unveiled a new program aimed at upgrading aging infrastructure across 29 states. Applications open 2025-01-26, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-05-14",
+      "policyRef": "DEPT.-2027-749"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "FTC",
+      "headline": "FTC Announces $3B Regulatory Initiative for Clean Transportation",
+      "details": "The FTC unveiled a new program aimed at reducing emissions across 17 states. Applications open 2026-07-03, with awards expected by Q1 2027.",
+      "effectiveDate": "2026-01-23",
+      "policyRef": "FTC-2027-775"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $5B Grant Program for Clean Transportation",
+      "details": "The Dept. of Energy unveiled a new program aimed at upgrading aging infrastructure across 11 states. Applications open 2025-04-24, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-09-03",
+      "policyRef": "DEPT.-2026-209"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Transportation",
+      "headline": "Dept. of Transportation Announces $5B Infrastructure Plan for Clean Transportation",
+      "details": "The Dept. of Transportation unveiled a new program aimed at upgrading aging infrastructure across 9 states. Applications open 2026-05-22, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-08-01",
+      "policyRef": "DEPT.-2027-203"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $1B Subsidy Program for Grid Modernization",
+      "details": "The Dept. of Defense unveiled a new program aimed at funding new research initiatives across 9 states. Applications open 2025-08-04, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-03-06",
+      "policyRef": "DEPT.-2027-421"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $3B Regulatory Initiative for Rural Broadband",
+      "details": "The Dept. of Defense unveiled a new program aimed at upgrading aging infrastructure across 16 states. Applications open 2026-11-07, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-10-09",
+      "policyRef": "DEPT.-2026-220"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "FTC",
+      "headline": "FTC Announces $6B Subsidy Program for School Funding",
+      "details": "The FTC unveiled a new program aimed at upgrading aging infrastructure across 15 states. Applications open 2026-06-19, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-09-18",
+      "policyRef": "FTC-2026-297"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $9B Grant Program for School Funding",
+      "details": "The Dept. of Energy unveiled a new program aimed at expanding access in underserved regions across 18 states. Applications open 2026-01-09, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-08-11",
+      "policyRef": "DEPT.-2026-435"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Transportation",
+      "headline": "Dept. of Transportation Announces $4B Grant Program for Clean Transportation",
+      "details": "The Dept. of Transportation unveiled a new program aimed at reducing emissions across 22 states. Applications open 2026-05-09, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-04-05",
+      "policyRef": "DEPT.-2027-825"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $8B Subsidy Program for Public Health Access",
+      "details": "The Treasury Department unveiled a new program aimed at funding new research initiatives across 17 states. Applications open 2025-09-14, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-07-22",
+      "policyRef": "TREASURY-2027-502"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $10B Infrastructure Plan for Clean Transportation",
+      "details": "The EPA unveiled a new program aimed at expanding access in underserved regions across 36 states. Applications open 2026-03-20, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-03-10",
+      "policyRef": "EPA-2027-935"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "FTC",
+      "headline": "FTC Announces $10B Grant Program for School Funding",
+      "details": "The FTC unveiled a new program aimed at funding new research initiatives across 32 states. Applications open 2025-07-24, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-12-28",
+      "policyRef": "FTC-2027-747"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $8B Regulatory Initiative for Grid Modernization",
+      "details": "The EPA unveiled a new program aimed at reducing emissions across 31 states. Applications open 2025-10-28, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-10-23",
+      "policyRef": "EPA-2027-507"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $2B Regulatory Initiative for Rural Broadband",
+      "details": "The Dept. of Energy unveiled a new program aimed at funding new research initiatives across 16 states. Applications open 2026-01-02, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-03-16",
+      "policyRef": "DEPT.-2026-772"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "FTC",
+      "headline": "FTC Announces $6B Regulatory Initiative for Rural Broadband",
+      "details": "The FTC unveiled a new program aimed at upgrading aging infrastructure across 5 states. Applications open 2025-11-23, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-01-12",
+      "policyRef": "FTC-2027-318"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $10B Infrastructure Plan for Clean Transportation",
+      "details": "The Dept. of Defense unveiled a new program aimed at upgrading aging infrastructure across 29 states. Applications open 2025-10-18, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-08-06",
+      "policyRef": "DEPT.-2026-205"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $10B Grant Program for School Funding",
+      "details": "The Treasury Department unveiled a new program aimed at funding new research initiatives across 32 states. Applications open 2025-11-22, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-07-22",
+      "policyRef": "TREASURY-2026-150"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $8B Grant Program for Rural Broadband",
+      "details": "The Dept. of Defense unveiled a new program aimed at funding new research initiatives across 12 states. Applications open 2025-05-08, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-06-25",
+      "policyRef": "DEPT.-2027-705"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Education",
+      "headline": "Dept. of Education Announces $4B Grant Program for Rural Broadband",
+      "details": "The Dept. of Education unveiled a new program aimed at upgrading aging infrastructure across 5 states. Applications open 2026-04-18, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-05-15",
+      "policyRef": "DEPT.-2027-137"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $6B Grant Program for Grid Modernization",
+      "details": "The Dept. of Energy unveiled a new program aimed at funding new research initiatives across 11 states. Applications open 2026-03-02, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-11-05",
+      "policyRef": "DEPT.-2027-424"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "FTC",
+      "headline": "FTC Announces $7B Grant Program for School Funding",
+      "details": "The FTC unveiled a new program aimed at reducing emissions across 36 states. Applications open 2026-09-20, with awards expected by Q1 2027.",
+      "effectiveDate": "2026-02-07",
+      "policyRef": "FTC-2027-813"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $8B Grant Program for Rural Broadband",
+      "details": "The Dept. of Defense unveiled a new program aimed at upgrading aging infrastructure across 6 states. Applications open 2025-08-18, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-01-11",
+      "policyRef": "DEPT.-2026-207"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "FTC",
+      "headline": "FTC Announces $7B Regulatory Initiative for Clean Transportation",
+      "details": "The FTC unveiled a new program aimed at upgrading aging infrastructure across 17 states. Applications open 2026-01-13, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-01-06",
+      "policyRef": "FTC-2026-365"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $2B Grant Program for Rural Broadband",
+      "details": "The Dept. of Energy unveiled a new program aimed at upgrading aging infrastructure across 21 states. Applications open 2025-12-04, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-09-20",
+      "policyRef": "DEPT.-2027-376"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Transportation",
+      "headline": "Dept. of Transportation Announces $3B Subsidy Program for Grid Modernization",
+      "details": "The Dept. of Transportation unveiled a new program aimed at expanding access in underserved regions across 25 states. Applications open 2025-06-01, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-02-28",
+      "policyRef": "DEPT.-2027-784"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $9B Regulatory Initiative for School Funding",
+      "details": "The EPA unveiled a new program aimed at funding new research initiatives across 36 states. Applications open 2025-10-15, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-05-10",
+      "policyRef": "EPA-2026-194"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $5B Grant Program for Rural Broadband",
+      "details": "The Treasury Department unveiled a new program aimed at expanding access in underserved regions across 18 states. Applications open 2026-12-13, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-03-18",
+      "policyRef": "TREASURY-2027-161"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Health",
+      "headline": "Dept. of Health Announces $1B Regulatory Initiative for Public Health Access",
+      "details": "The Dept. of Health unveiled a new program aimed at funding new research initiatives across 17 states. Applications open 2026-05-15, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-12-15",
+      "policyRef": "DEPT.-2026-933"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "FTC",
+      "headline": "FTC Announces $5B Subsidy Program for Clean Transportation",
+      "details": "The FTC unveiled a new program aimed at upgrading aging infrastructure across 13 states. Applications open 2025-08-13, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-01-30",
+      "policyRef": "FTC-2027-988"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Health",
+      "headline": "Dept. of Health Announces $7B Regulatory Initiative for Grid Modernization",
+      "details": "The Dept. of Health unveiled a new program aimed at reducing emissions across 32 states. Applications open 2025-06-18, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-11-11",
+      "policyRef": "DEPT.-2026-250"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $2B Grant Program for Clean Transportation",
+      "details": "The Dept. of Defense unveiled a new program aimed at upgrading aging infrastructure across 34 states. Applications open 2025-07-11, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-01-30",
+      "policyRef": "DEPT.-2027-777"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $6B Infrastructure Plan for Grid Modernization",
+      "details": "The Dept. of Defense unveiled a new program aimed at upgrading aging infrastructure across 27 states. Applications open 2026-03-18, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-06-04",
+      "policyRef": "DEPT.-2027-614"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Education",
+      "headline": "Dept. of Education Announces $9B Infrastructure Plan for Grid Modernization",
+      "details": "The Dept. of Education unveiled a new program aimed at funding new research initiatives across 22 states. Applications open 2026-01-14, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-02-20",
+      "policyRef": "DEPT.-2027-849"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Education",
+      "headline": "Dept. of Education Announces $4B Infrastructure Plan for Clean Transportation",
+      "details": "The Dept. of Education unveiled a new program aimed at funding new research initiatives across 16 states. Applications open 2026-09-01, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-06-27",
+      "policyRef": "DEPT.-2027-631"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Education",
+      "headline": "Dept. of Education Announces $2B Grant Program for Clean Transportation",
+      "details": "The Dept. of Education unveiled a new program aimed at upgrading aging infrastructure across 19 states. Applications open 2025-04-28, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-02-06",
+      "policyRef": "DEPT.-2027-344"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $9B Grant Program for Rural Broadband",
+      "details": "The EPA unveiled a new program aimed at expanding access in underserved regions across 30 states. Applications open 2026-02-06, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-04-14",
+      "policyRef": "EPA-2026-851"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $8B Regulatory Initiative for Clean Transportation",
+      "details": "The Treasury Department unveiled a new program aimed at expanding access in underserved regions across 27 states. Applications open 2026-10-15, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-12-24",
+      "policyRef": "TREASURY-2027-851"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $2B Regulatory Initiative for School Funding",
+      "details": "The Dept. of Energy unveiled a new program aimed at funding new research initiatives across 24 states. Applications open 2026-12-06, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-06-24",
+      "policyRef": "DEPT.-2027-797"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $3B Regulatory Initiative for Rural Broadband",
+      "details": "The EPA unveiled a new program aimed at funding new research initiatives across 14 states. Applications open 2025-01-14, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-05-01",
+      "policyRef": "EPA-2027-442"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $3B Infrastructure Plan for Grid Modernization",
+      "details": "The Dept. of Energy unveiled a new program aimed at expanding access in underserved regions across 5 states. Applications open 2026-09-01, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-05-01",
+      "policyRef": "DEPT.-2026-600"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Health",
+      "headline": "Dept. of Health Announces $8B Grant Program for Grid Modernization",
+      "details": "The Dept. of Health unveiled a new program aimed at upgrading aging infrastructure across 23 states. Applications open 2025-08-22, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-05-31",
+      "policyRef": "DEPT.-2026-873"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Transportation",
+      "headline": "Dept. of Transportation Announces $2B Grant Program for Rural Broadband",
+      "details": "The Dept. of Transportation unveiled a new program aimed at reducing emissions across 33 states. Applications open 2026-05-18, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-12-26",
+      "policyRef": "DEPT.-2027-779"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $5B Infrastructure Plan for Public Health Access",
+      "details": "The Dept. of Defense unveiled a new program aimed at upgrading aging infrastructure across 27 states. Applications open 2025-11-05, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-12-08",
+      "policyRef": "DEPT.-2027-215"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $9B Grant Program for Clean Transportation",
+      "details": "The Treasury Department unveiled a new program aimed at funding new research initiatives across 19 states. Applications open 2026-11-07, with awards expected by Q1 2027.",
+      "effectiveDate": "2026-01-01",
+      "policyRef": "TREASURY-2027-131"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Health",
+      "headline": "Dept. of Health Announces $10B Subsidy Program for Rural Broadband",
+      "details": "The Dept. of Health unveiled a new program aimed at expanding access in underserved regions across 10 states. Applications open 2025-07-18, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-10-17",
+      "policyRef": "DEPT.-2026-380"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $9B Regulatory Initiative for Rural Broadband",
+      "details": "The Dept. of Defense unveiled a new program aimed at reducing emissions across 26 states. Applications open 2026-02-05, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-03-04",
+      "policyRef": "DEPT.-2027-416"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Health",
+      "headline": "Dept. of Health Announces $1B Infrastructure Plan for School Funding",
+      "details": "The Dept. of Health unveiled a new program aimed at upgrading aging infrastructure across 32 states. Applications open 2026-04-11, with awards expected by Q4 2027.",
+      "effectiveDate": "2025-12-22",
+      "policyRef": "DEPT.-2027-212"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $8B Regulatory Initiative for Public Health Access",
+      "details": "The Dept. of Energy unveiled a new program aimed at expanding access in underserved regions across 38 states. Applications open 2025-10-24, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-07-26",
+      "policyRef": "DEPT.-2026-410"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $5B Grant Program for Rural Broadband",
+      "details": "The Dept. of Defense unveiled a new program aimed at upgrading aging infrastructure across 34 states. Applications open 2025-02-11, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-10-17",
+      "policyRef": "DEPT.-2026-154"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $5B Grant Program for Public Health Access",
+      "details": "The Dept. of Defense unveiled a new program aimed at reducing emissions across 5 states. Applications open 2025-02-21, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-05-22",
+      "policyRef": "DEPT.-2027-999"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $9B Regulatory Initiative for Grid Modernization",
+      "details": "The Treasury Department unveiled a new program aimed at reducing emissions across 14 states. Applications open 2025-07-21, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-08-23",
+      "policyRef": "TREASURY-2026-397"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Health",
+      "headline": "Dept. of Health Announces $1B Subsidy Program for Rural Broadband",
+      "details": "The Dept. of Health unveiled a new program aimed at expanding access in underserved regions across 29 states. Applications open 2026-03-09, with awards expected by Q3 2026.",
+      "effectiveDate": "2025-04-11",
+      "policyRef": "DEPT.-2027-409"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $3B Subsidy Program for Rural Broadband",
+      "details": "The Treasury Department unveiled a new program aimed at expanding access in underserved regions across 17 states. Applications open 2025-09-14, with awards expected by Q1 2027.",
+      "effectiveDate": "2026-03-03",
+      "policyRef": "TREASURY-2026-408"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $2B Infrastructure Plan for School Funding",
+      "details": "The Treasury Department unveiled a new program aimed at funding new research initiatives across 39 states. Applications open 2025-07-07, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-03-24",
+      "policyRef": "TREASURY-2026-241"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Defense",
+      "headline": "Dept. of Defense Announces $6B Infrastructure Plan for Public Health Access",
+      "details": "The Dept. of Defense unveiled a new program aimed at reducing emissions across 32 states. Applications open 2026-04-23, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-02-25",
+      "policyRef": "DEPT.-2027-128"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $7B Grant Program for Clean Transportation",
+      "details": "The Dept. of Energy unveiled a new program aimed at reducing emissions across 20 states. Applications open 2026-08-18, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-01-18",
+      "policyRef": "DEPT.-2026-735"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $1B Subsidy Program for Clean Transportation",
+      "details": "The Treasury Department unveiled a new program aimed at funding new research initiatives across 5 states. Applications open 2026-04-19, with awards expected by Q4 2027.",
+      "effectiveDate": "2026-04-17",
+      "policyRef": "TREASURY-2026-186"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $5B Grant Program for Rural Broadband",
+      "details": "The Dept. of Energy unveiled a new program aimed at upgrading aging infrastructure across 23 states. Applications open 2026-08-03, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-12-09",
+      "policyRef": "DEPT.-2027-985"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Dept. of Energy",
+      "headline": "Dept. of Energy Announces $2B Grant Program for Clean Transportation",
+      "details": "The Dept. of Energy unveiled a new program aimed at expanding access in underserved regions across 40 states. Applications open 2026-05-23, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-08-17",
+      "policyRef": "DEPT.-2026-408"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "Treasury Department",
+      "headline": "Treasury Department Announces $1B Subsidy Program for School Funding",
+      "details": "The Treasury Department unveiled a new program aimed at expanding access in underserved regions across 12 states. Applications open 2025-03-10, with awards expected by Q1 2027.",
+      "effectiveDate": "2025-06-06",
+      "policyRef": "TREASURY-2026-632"
+    }
+  },
+  {
+    "announcement": {
+      "agency": "EPA",
+      "headline": "EPA Announces $4B Regulatory Initiative for Grid Modernization",
+      "details": "The EPA unveiled a new program aimed at funding new research initiatives across 6 states. Applications open 2026-06-02, with awards expected by Q3 2026.",
+      "effectiveDate": "2026-02-05",
+      "policyRef": "EPA-2026-224"
+    }
+  }
+]

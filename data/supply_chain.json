@@ -1,0 +1,1201 @@
+[
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-682430",
+      "description": "A flood at a major automotive parts plant in Mumbai, India has disrupted shipments of raw materials to at least 2 major OEMs. Recovery timeline estimated at 2 weeks.",
+      "affectedSuppliers": [
+        "Orbital Dynamics",
+        "Solace Health",
+        "RouteSense"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "06/22/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-893701",
+      "description": "A labor strike at a major chemical processing plant in Mumbai, India has disrupted shipments of finished goods to at least 5 major OEMs. Recovery timeline estimated at 10 weeks.",
+      "affectedSuppliers": [
+        "Innotech Semiconductor",
+        "Orbital Dynamics"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "04/03/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-992423",
+      "description": "A flood at a major automotive parts plant in Denver, CO has disrupted shipments of raw materials to at least 3 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Lumina Pharma",
+        "Orbital Dynamics",
+        "Vantix Corp"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "01/14/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-734896",
+      "description": "A power outage at a major chemical processing plant in Mumbai, India has disrupted shipments of finished goods to at least 2 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "Marlow & Co.",
+        "Nexora Inc."
+      ],
+      "impactLevel": "high",
+      "reportedOn": "12/17/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-968253",
+      "description": "A fire at a major textile manufacturing hub in Cairo, Egypt has disrupted shipments of automotive components to at least 4 major OEMs. Recovery timeline estimated at 2 weeks.",
+      "affectedSuppliers": [
+        "TechGiant Corp",
+        "Stratos Logistics"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "01/20/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-852014",
+      "description": "A flood at a major semiconductor packaging facility in Lagos, Nigeria has disrupted shipments of memory chips to at least 11 major OEMs. Recovery timeline estimated at 4 weeks.",
+      "affectedSuppliers": [
+        "Solace Health"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "07/06/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-749264",
+      "description": "A flood at a major automotive parts plant in Mumbai, India has disrupted shipments of raw materials to at least 15 major OEMs. Recovery timeline estimated at 8 weeks.",
+      "affectedSuppliers": [
+        "Brightline Corp"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "01/27/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-993573",
+      "description": "A fire at a major semiconductor packaging facility in Cairo, Egypt has disrupted shipments of memory chips to at least 10 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "Crestview Properties",
+        "GlobalBank"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "11/25/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-519403",
+      "description": "A labor strike at a major chemical processing plant in Singapore has disrupted shipments of finished goods to at least 15 major OEMs. Recovery timeline estimated at 1 weeks.",
+      "affectedSuppliers": [
+        "Tidewater Shipping",
+        "Brandt Automotive AG"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "02/05/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-395048",
+      "description": "A flood at a major textile manufacturing hub in Austin, TX has disrupted shipments of memory chips to at least 11 major OEMs. Recovery timeline estimated at 6 weeks.",
+      "affectedSuppliers": [
+        "Falcon Robotics"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "07/24/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-384559",
+      "description": "A power outage at a major semiconductor packaging facility in Sao Paulo, Brazil has disrupted shipments of finished goods to at least 12 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "GlobalBank"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "07/30/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-307856",
+      "description": "A power outage at a major semiconductor packaging facility in Austin, TX has disrupted shipments of raw materials to at least 6 major OEMs. Recovery timeline estimated at 12 weeks.",
+      "affectedSuppliers": [
+        "Tidewater Shipping"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "05/21/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-309767",
+      "description": "A fire at a major chemical processing plant in Dubai, UAE has disrupted shipments of raw materials to at least 15 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Oceanic Carriers Ltd."
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "04/16/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-287356",
+      "description": "A power outage at a major chemical processing plant in Manchester, UK has disrupted shipments of raw materials to at least 9 major OEMs. Recovery timeline estimated at 7 weeks.",
+      "affectedSuppliers": [
+        "Tidewater Shipping"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "09/15/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-733764",
+      "description": "A labor strike at a major automotive parts plant in Lisbon, Portugal has disrupted shipments of memory chips to at least 15 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Helios Grid",
+        "Brightline Corp"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "12/02/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-456705",
+      "description": "A fire at a major chemical processing plant in Austin, TX has disrupted shipments of memory chips to at least 15 major OEMs. Recovery timeline estimated at 8 weeks.",
+      "affectedSuppliers": [
+        "Vantix Corp",
+        "Lumina Pharma",
+        "Cedarwood Group"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "11/03/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-831206",
+      "description": "A flood at a major semiconductor packaging facility in Mumbai, India has disrupted shipments of raw materials to at least 10 major OEMs. Recovery timeline estimated at 4 weeks.",
+      "affectedSuppliers": [
+        "Stratos Logistics",
+        "Aurora Biotech"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "03/21/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-905917",
+      "description": "A power outage at a major automotive parts plant in Denver, CO has disrupted shipments of raw materials to at least 7 major OEMs. Recovery timeline estimated at 7 weeks.",
+      "affectedSuppliers": [
+        "Helios Grid",
+        "Cedarwood Group"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "08/10/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-367940",
+      "description": "A power outage at a major semiconductor packaging facility in Mumbai, India has disrupted shipments of raw materials to at least 15 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Solace Health",
+        "RouteSense",
+        "Pinnacle Mutual"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "05/21/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-538327",
+      "description": "A cyberattack at a major semiconductor packaging facility in Lafayette, LA has disrupted shipments of finished goods to at least 4 major OEMs. Recovery timeline estimated at 4 weeks.",
+      "affectedSuppliers": [
+        "Tidewater Shipping",
+        "RouteSense",
+        "Apex Pharmaceuticals"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "03/06/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-784549",
+      "description": "A fire at a major semiconductor packaging facility in Lisbon, Portugal has disrupted shipments of raw materials to at least 5 major OEMs. Recovery timeline estimated at 9 weeks.",
+      "affectedSuppliers": [
+        "Meridian Financial",
+        "Innotech Semiconductor"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "05/09/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-877957",
+      "description": "A labor strike at a major automotive parts plant in Rotterdam, NL has disrupted shipments of finished goods to at least 13 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Granite Capital"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "02/03/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-709800",
+      "description": "A flood at a major chemical processing plant in Nairobi, Kenya has disrupted shipments of memory chips to at least 6 major OEMs. Recovery timeline estimated at 11 weeks.",
+      "affectedSuppliers": [
+        "Vertex Holdings",
+        "Stratos Logistics"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "10/26/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-765941",
+      "description": "A power outage at a major semiconductor packaging facility in Stuttgart, Germany has disrupted shipments of automotive components to at least 9 major OEMs. Recovery timeline estimated at 9 weeks.",
+      "affectedSuppliers": [
+        "Aurora Biotech",
+        "Cedarwood Group",
+        "Falcon Robotics"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "02/10/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-863092",
+      "description": "A power outage at a major semiconductor packaging facility in Nairobi, Kenya has disrupted shipments of finished goods to at least 15 major OEMs. Recovery timeline estimated at 11 weeks.",
+      "affectedSuppliers": [
+        "Innotech Semiconductor",
+        "Tidewater Shipping"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "03/01/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-990324",
+      "description": "A power outage at a major automotive parts plant in Manchester, UK has disrupted shipments of automotive components to at least 8 major OEMs. Recovery timeline estimated at 9 weeks.",
+      "affectedSuppliers": [
+        "Solace Health"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "12/12/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-191360",
+      "description": "A cyberattack at a major textile manufacturing hub in Sydney, Australia has disrupted shipments of memory chips to at least 2 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "Crestview Properties",
+        "Oceanic Carriers Ltd."
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "08/14/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-984078",
+      "description": "A fire at a major semiconductor packaging facility in Sydney, Australia has disrupted shipments of raw materials to at least 7 major OEMs. Recovery timeline estimated at 1 weeks.",
+      "affectedSuppliers": [
+        "Falcon Robotics",
+        "Meridian Financial",
+        "TechGiant Corp"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "01/21/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-404145",
+      "description": "A flood at a major textile manufacturing hub in Cairo, Egypt has disrupted shipments of finished goods to at least 2 major OEMs. Recovery timeline estimated at 6 weeks.",
+      "affectedSuppliers": [
+        "Pinnacle Mutual"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "03/31/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-379979",
+      "description": "A power outage at a major automotive parts plant in Tokyo, Japan has disrupted shipments of memory chips to at least 8 major OEMs. Recovery timeline estimated at 8 weeks.",
+      "affectedSuppliers": [
+        "Falcon Robotics",
+        "GlobalBank",
+        "Cedarwood Group"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "02/19/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-593882",
+      "description": "A fire at a major automotive parts plant in Mumbai, India has disrupted shipments of automotive components to at least 8 major OEMs. Recovery timeline estimated at 7 weeks.",
+      "affectedSuppliers": [
+        "Oceanic Carriers Ltd.",
+        "Lumina Pharma"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "03/25/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-744149",
+      "description": "A fire at a major chemical processing plant in Sydney, Australia has disrupted shipments of finished goods to at least 7 major OEMs. Recovery timeline estimated at 4 weeks.",
+      "affectedSuppliers": [
+        "NeuroLeap",
+        "Granite Capital",
+        "GlobalBank"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "02/01/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-593594",
+      "description": "A flood at a major chemical processing plant in Tokyo, Japan has disrupted shipments of raw materials to at least 12 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "Northgate Retail",
+        "Apex Pharmaceuticals",
+        "Vantix Corp"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "02/14/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-125239",
+      "description": "A labor strike at a major textile manufacturing hub in Austin, TX has disrupted shipments of raw materials to at least 11 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "TechGiant Corp"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "12/13/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-577533",
+      "description": "A fire at a major textile manufacturing hub in Nairobi, Kenya has disrupted shipments of finished goods to at least 14 major OEMs. Recovery timeline estimated at 12 weeks.",
+      "affectedSuppliers": [
+        "Ironclad Defense"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "12/01/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-858422",
+      "description": "A power outage at a major semiconductor packaging facility in Cairo, Egypt has disrupted shipments of finished goods to at least 5 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "NeuroLeap"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "02/16/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-900069",
+      "description": "A flood at a major semiconductor packaging facility in Toronto, Canada has disrupted shipments of automotive components to at least 14 major OEMs. Recovery timeline estimated at 10 weeks.",
+      "affectedSuppliers": [
+        "Orbital Dynamics",
+        "NeuroLeap",
+        "TechGiant Corp"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "11/21/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-694175",
+      "description": "A cyberattack at a major automotive parts plant in Toronto, Canada has disrupted shipments of memory chips to at least 10 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "Apex Pharmaceuticals",
+        "Granite Capital"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "08/27/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-586172",
+      "description": "A fire at a major chemical processing plant in Austin, TX has disrupted shipments of finished goods to at least 15 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Aurora Biotech",
+        "Orbital Dynamics",
+        "Marlow & Co."
+      ],
+      "impactLevel": "high",
+      "reportedOn": "06/11/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-131674",
+      "description": "A flood at a major automotive parts plant in Rotterdam, NL has disrupted shipments of automotive components to at least 7 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Meridian Financial",
+        "Vantix Corp",
+        "Apex Pharmaceuticals"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "04/26/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-395988",
+      "description": "A labor strike at a major chemical processing plant in Sao Paulo, Brazil has disrupted shipments of memory chips to at least 8 major OEMs. Recovery timeline estimated at 10 weeks.",
+      "affectedSuppliers": [
+        "Brightline Corp"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "07/06/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-560523",
+      "description": "A flood at a major semiconductor packaging facility in Dubai, UAE has disrupted shipments of raw materials to at least 11 major OEMs. Recovery timeline estimated at 9 weeks.",
+      "affectedSuppliers": [
+        "Aurora Biotech"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "07/29/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-637531",
+      "description": "A labor strike at a major automotive parts plant in Lagos, Nigeria has disrupted shipments of automotive components to at least 14 major OEMs. Recovery timeline estimated at 12 weeks.",
+      "affectedSuppliers": [
+        "TechGiant Corp",
+        "RouteSense",
+        "Brightline Corp"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "07/06/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-217069",
+      "description": "A power outage at a major chemical processing plant in Sydney, Australia has disrupted shipments of memory chips to at least 8 major OEMs. Recovery timeline estimated at 11 weeks.",
+      "affectedSuppliers": [
+        "Meridian Financial",
+        "Aurora Biotech"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "11/26/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-219430",
+      "description": "A labor strike at a major semiconductor packaging facility in Singapore has disrupted shipments of finished goods to at least 12 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Oceanic Carriers Ltd.",
+        "RouteSense",
+        "GlobalBank"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "11/01/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-635824",
+      "description": "A fire at a major textile manufacturing hub in Austin, TX has disrupted shipments of automotive components to at least 9 major OEMs. Recovery timeline estimated at 1 weeks.",
+      "affectedSuppliers": [
+        "Crestview Properties"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "09/06/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-263657",
+      "description": "A power outage at a major textile manufacturing hub in Lagos, Nigeria has disrupted shipments of finished goods to at least 2 major OEMs. Recovery timeline estimated at 4 weeks.",
+      "affectedSuppliers": [
+        "Northgate Retail"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "06/15/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-771740",
+      "description": "A fire at a major chemical processing plant in Mumbai, India has disrupted shipments of finished goods to at least 4 major OEMs. Recovery timeline estimated at 9 weeks.",
+      "affectedSuppliers": [
+        "Vantix Corp"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "07/18/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-282298",
+      "description": "A labor strike at a major textile manufacturing hub in Sydney, Australia has disrupted shipments of raw materials to at least 14 major OEMs. Recovery timeline estimated at 1 weeks.",
+      "affectedSuppliers": [
+        "Brandt Automotive AG",
+        "Nexora Inc.",
+        "Falcon Robotics"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "06/13/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-632301",
+      "description": "A cyberattack at a major textile manufacturing hub in Seoul, South Korea has disrupted shipments of automotive components to at least 12 major OEMs. Recovery timeline estimated at 11 weeks.",
+      "affectedSuppliers": [
+        "Meridian Financial",
+        "Aurora Biotech"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "03/19/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-539299",
+      "description": "A cyberattack at a major semiconductor packaging facility in Cairo, Egypt has disrupted shipments of memory chips to at least 13 major OEMs. Recovery timeline estimated at 10 weeks.",
+      "affectedSuppliers": [
+        "Brandt Automotive AG",
+        "Quantix Systems"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "04/29/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-525873",
+      "description": "A power outage at a major automotive parts plant in Austin, TX has disrupted shipments of memory chips to at least 10 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "Pinnacle Mutual"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "04/13/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-159578",
+      "description": "A flood at a major chemical processing plant in Tokyo, Japan has disrupted shipments of raw materials to at least 6 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Granite Capital"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "10/08/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-782581",
+      "description": "A flood at a major textile manufacturing hub in Shanghai, CN has disrupted shipments of finished goods to at least 2 major OEMs. Recovery timeline estimated at 2 weeks.",
+      "affectedSuppliers": [
+        "Nexora Inc."
+      ],
+      "impactLevel": "high",
+      "reportedOn": "11/09/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-789700",
+      "description": "A flood at a major textile manufacturing hub in Mumbai, India has disrupted shipments of raw materials to at least 5 major OEMs. Recovery timeline estimated at 7 weeks.",
+      "affectedSuppliers": [
+        "Nexora Inc.",
+        "Lumina Pharma",
+        "Brightline Corp"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "08/17/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-580802",
+      "description": "A labor strike at a major automotive parts plant in Austin, TX has disrupted shipments of automotive components to at least 10 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Falcon Robotics",
+        "Marlow & Co.",
+        "TechGiant Corp"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "09/13/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-739678",
+      "description": "A power outage at a major chemical processing plant in Austin, TX has disrupted shipments of automotive components to at least 14 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Marlow & Co."
+      ],
+      "impactLevel": "high",
+      "reportedOn": "05/17/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-985482",
+      "description": "A labor strike at a major semiconductor packaging facility in Dubai, UAE has disrupted shipments of raw materials to at least 5 major OEMs. Recovery timeline estimated at 12 weeks.",
+      "affectedSuppliers": [
+        "Aurora Biotech",
+        "Northgate Retail"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "12/18/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-658669",
+      "description": "A power outage at a major textile manufacturing hub in Lafayette, LA has disrupted shipments of memory chips to at least 5 major OEMs. Recovery timeline estimated at 7 weeks.",
+      "affectedSuppliers": [
+        "Aurora Biotech",
+        "TechGiant Corp",
+        "Innotech Semiconductor"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "05/02/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-469390",
+      "description": "A cyberattack at a major chemical processing plant in Toronto, Canada has disrupted shipments of automotive components to at least 10 major OEMs. Recovery timeline estimated at 6 weeks.",
+      "affectedSuppliers": [
+        "Apex Pharmaceuticals",
+        "Marlow & Co."
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "06/05/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-307183",
+      "description": "A flood at a major automotive parts plant in Cairo, Egypt has disrupted shipments of memory chips to at least 8 major OEMs. Recovery timeline estimated at 7 weeks.",
+      "affectedSuppliers": [
+        "Vantix Corp",
+        "NeuroLeap"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "10/18/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-713739",
+      "description": "A fire at a major automotive parts plant in Dubai, UAE has disrupted shipments of raw materials to at least 11 major OEMs. Recovery timeline estimated at 8 weeks.",
+      "affectedSuppliers": [
+        "Innotech Semiconductor",
+        "Orbital Dynamics",
+        "Helios Energy"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "09/20/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-295030",
+      "description": "A cyberattack at a major chemical processing plant in Mumbai, India has disrupted shipments of automotive components to at least 8 major OEMs. Recovery timeline estimated at 10 weeks.",
+      "affectedSuppliers": [
+        "Helios Energy",
+        "Nexora Inc.",
+        "Marlow & Co."
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "02/12/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-176201",
+      "description": "A power outage at a major chemical processing plant in Mumbai, India has disrupted shipments of automotive components to at least 7 major OEMs. Recovery timeline estimated at 7 weeks.",
+      "affectedSuppliers": [
+        "Lumina Pharma",
+        "Oceanic Carriers Ltd.",
+        "Innotech Semiconductor"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "08/26/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-873048",
+      "description": "A cyberattack at a major automotive parts plant in Tokyo, Japan has disrupted shipments of raw materials to at least 14 major OEMs. Recovery timeline estimated at 9 weeks.",
+      "affectedSuppliers": [
+        "Crestview Properties",
+        "Brandt Automotive AG",
+        "Marlow & Co."
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "12/29/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-619498",
+      "description": "A power outage at a major automotive parts plant in Dubai, UAE has disrupted shipments of finished goods to at least 2 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Pinnacle Mutual"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "06/22/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-281054",
+      "description": "A fire at a major textile manufacturing hub in Lisbon, Portugal has disrupted shipments of automotive components to at least 3 major OEMs. Recovery timeline estimated at 6 weeks.",
+      "affectedSuppliers": [
+        "Vantix Corp"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "09/06/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-188749",
+      "description": "A flood at a major automotive parts plant in Manchester, UK has disrupted shipments of memory chips to at least 2 major OEMs. Recovery timeline estimated at 1 weeks.",
+      "affectedSuppliers": [
+        "Stratos Logistics"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "02/20/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-784061",
+      "description": "A power outage at a major chemical processing plant in Barcelona, Spain has disrupted shipments of memory chips to at least 14 major OEMs. Recovery timeline estimated at 5 weeks.",
+      "affectedSuppliers": [
+        "Meridian Financial",
+        "GlobalBank",
+        "Pinnacle Mutual"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "10/19/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-866602",
+      "description": "A cyberattack at a major semiconductor packaging facility in Tokyo, Japan has disrupted shipments of raw materials to at least 3 major OEMs. Recovery timeline estimated at 1 weeks.",
+      "affectedSuppliers": [
+        "Northgate Retail"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "11/26/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-259704",
+      "description": "A cyberattack at a major chemical processing plant in Barcelona, Spain has disrupted shipments of memory chips to at least 11 major OEMs. Recovery timeline estimated at 10 weeks.",
+      "affectedSuppliers": [
+        "Tidewater Shipping",
+        "Meridian Financial",
+        "Granite Capital"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "11/01/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-267529",
+      "description": "A flood at a major textile manufacturing hub in Austin, TX has disrupted shipments of raw materials to at least 11 major OEMs. Recovery timeline estimated at 12 weeks.",
+      "affectedSuppliers": [
+        "Helios Energy",
+        "Vertex Holdings",
+        "Northgate Retail"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "08/28/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-453195",
+      "description": "A flood at a major semiconductor packaging facility in Seoul, South Korea has disrupted shipments of finished goods to at least 8 major OEMs. Recovery timeline estimated at 7 weeks.",
+      "affectedSuppliers": [
+        "Helios Grid",
+        "Quantix Systems",
+        "Vantix Corp"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "07/27/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-750579",
+      "description": "A power outage at a major automotive parts plant in Seoul, South Korea has disrupted shipments of memory chips to at least 12 major OEMs. Recovery timeline estimated at 6 weeks.",
+      "affectedSuppliers": [
+        "Ironclad Defense",
+        "Helios Energy"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "03/29/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-596876",
+      "description": "A labor strike at a major automotive parts plant in Austin, TX has disrupted shipments of finished goods to at least 11 major OEMs. Recovery timeline estimated at 7 weeks.",
+      "affectedSuppliers": [
+        "Quantix Systems",
+        "Oceanic Carriers Ltd."
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "08/09/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-449391",
+      "description": "A power outage at a major automotive parts plant in Stuttgart, Germany has disrupted shipments of memory chips to at least 6 major OEMs. Recovery timeline estimated at 4 weeks.",
+      "affectedSuppliers": [
+        "Crestview Properties",
+        "Aurora Biotech"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "12/29/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-271302",
+      "description": "A labor strike at a major automotive parts plant in Rotterdam, NL has disrupted shipments of automotive components to at least 9 major OEMs. Recovery timeline estimated at 11 weeks.",
+      "affectedSuppliers": [
+        "Granite Capital",
+        "Brandt Automotive AG",
+        "Marlow & Co."
+      ],
+      "impactLevel": "low",
+      "reportedOn": "01/14/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-154347",
+      "description": "A power outage at a major chemical processing plant in Toronto, Canada has disrupted shipments of automotive components to at least 12 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "Crestview Properties"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "03/05/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-336722",
+      "description": "A power outage at a major semiconductor packaging facility in Seoul, South Korea has disrupted shipments of automotive components to at least 2 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "Granite Capital",
+        "TechGiant Corp",
+        "Vantix Corp"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "08/28/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-307907",
+      "description": "A cyberattack at a major chemical processing plant in Tokyo, Japan has disrupted shipments of automotive components to at least 9 major OEMs. Recovery timeline estimated at 1 weeks.",
+      "affectedSuppliers": [
+        "Stratos Logistics"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "10/28/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-993160",
+      "description": "A labor strike at a major textile manufacturing hub in Sao Paulo, Brazil has disrupted shipments of raw materials to at least 10 major OEMs. Recovery timeline estimated at 10 weeks.",
+      "affectedSuppliers": [
+        "NeuroLeap"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "05/21/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-552200",
+      "description": "A fire at a major chemical processing plant in Nairobi, Kenya has disrupted shipments of finished goods to at least 15 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "Granite Capital"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "01/06/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-825434",
+      "description": "A power outage at a major chemical processing plant in Shanghai, CN has disrupted shipments of memory chips to at least 14 major OEMs. Recovery timeline estimated at 10 weeks.",
+      "affectedSuppliers": [
+        "Helios Grid"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "10/07/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-135773",
+      "description": "A cyberattack at a major textile manufacturing hub in Rotterdam, NL has disrupted shipments of finished goods to at least 13 major OEMs. Recovery timeline estimated at 4 weeks.",
+      "affectedSuppliers": [
+        "Orbital Dynamics",
+        "Brandt Automotive AG",
+        "Ironclad Defense"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "03/22/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-381002",
+      "description": "A labor strike at a major chemical processing plant in Tokyo, Japan has disrupted shipments of raw materials to at least 2 major OEMs. Recovery timeline estimated at 10 weeks.",
+      "affectedSuppliers": [
+        "Ironclad Defense"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "06/06/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-101526",
+      "description": "A labor strike at a major textile manufacturing hub in Nairobi, Kenya has disrupted shipments of memory chips to at least 13 major OEMs. Recovery timeline estimated at 12 weeks.",
+      "affectedSuppliers": [
+        "Granite Capital"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "09/24/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-384424",
+      "description": "A cyberattack at a major chemical processing plant in Dubai, UAE has disrupted shipments of automotive components to at least 11 major OEMs. Recovery timeline estimated at 11 weeks.",
+      "affectedSuppliers": [
+        "Oceanic Carriers Ltd."
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "02/18/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-778022",
+      "description": "A power outage at a major chemical processing plant in Austin, TX has disrupted shipments of memory chips to at least 6 major OEMs. Recovery timeline estimated at 1 weeks.",
+      "affectedSuppliers": [
+        "Pinnacle Mutual",
+        "Innotech Semiconductor",
+        "TechGiant Corp"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "11/15/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-434425",
+      "description": "A labor strike at a major semiconductor packaging facility in Nairobi, Kenya has disrupted shipments of raw materials to at least 2 major OEMs. Recovery timeline estimated at 4 weeks.",
+      "affectedSuppliers": [
+        "Oceanic Carriers Ltd.",
+        "Helios Grid",
+        "Apex Pharmaceuticals"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "07/02/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-185390",
+      "description": "A cyberattack at a major semiconductor packaging facility in Tokyo, Japan has disrupted shipments of finished goods to at least 8 major OEMs. Recovery timeline estimated at 3 weeks.",
+      "affectedSuppliers": [
+        "RouteSense",
+        "Vertex Holdings",
+        "Pinnacle Mutual"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "07/12/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-681627",
+      "description": "A power outage at a major textile manufacturing hub in Austin, TX has disrupted shipments of finished goods to at least 10 major OEMs. Recovery timeline estimated at 9 weeks.",
+      "affectedSuppliers": [
+        "Helios Energy"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "11/26/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-265096",
+      "description": "A cyberattack at a major textile manufacturing hub in Rotterdam, NL has disrupted shipments of finished goods to at least 6 major OEMs. Recovery timeline estimated at 12 weeks.",
+      "affectedSuppliers": [
+        "Apex Pharmaceuticals",
+        "Vantix Corp"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "07/28/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-857464",
+      "description": "A flood at a major textile manufacturing hub in Cairo, Egypt has disrupted shipments of automotive components to at least 5 major OEMs. Recovery timeline estimated at 1 weeks.",
+      "affectedSuppliers": [
+        "Vantix Corp"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "11/04/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-376454",
+      "description": "A fire at a major semiconductor packaging facility in Cairo, Egypt has disrupted shipments of finished goods to at least 2 major OEMs. Recovery timeline estimated at 9 weeks.",
+      "affectedSuppliers": [
+        "Vantix Corp",
+        "Ironclad Defense",
+        "Crestview Properties"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "09/03/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-276357",
+      "description": "A fire at a major semiconductor packaging facility in Lisbon, Portugal has disrupted shipments of memory chips to at least 10 major OEMs. Recovery timeline estimated at 12 weeks.",
+      "affectedSuppliers": [
+        "Meridian Financial",
+        "Innotech Semiconductor",
+        "Stratos Logistics"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "03/22/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-196338",
+      "description": "A flood at a major automotive parts plant in Manchester, UK has disrupted shipments of finished goods to at least 3 major OEMs. Recovery timeline estimated at 2 weeks.",
+      "affectedSuppliers": [
+        "Ironclad Defense",
+        "Aurora Biotech"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "07/29/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-149330",
+      "description": "A labor strike at a major automotive parts plant in Manchester, UK has disrupted shipments of automotive components to at least 4 major OEMs. Recovery timeline estimated at 11 weeks.",
+      "affectedSuppliers": [
+        "Quantix Systems"
+      ],
+      "impactLevel": "critical",
+      "reportedOn": "02/03/2025"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-409611",
+      "description": "A power outage at a major automotive parts plant in Barcelona, Spain has disrupted shipments of memory chips to at least 7 major OEMs. Recovery timeline estimated at 4 weeks.",
+      "affectedSuppliers": [
+        "Innotech Semiconductor",
+        "Crestview Properties",
+        "GlobalBank"
+      ],
+      "impactLevel": "low",
+      "reportedOn": "05/03/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-600597",
+      "description": "A labor strike at a major textile manufacturing hub in Lafayette, LA has disrupted shipments of raw materials to at least 9 major OEMs. Recovery timeline estimated at 12 weeks.",
+      "affectedSuppliers": [
+        "Helios Grid",
+        "Vertex Holdings",
+        "Brandt Automotive AG"
+      ],
+      "impactLevel": "medium",
+      "reportedOn": "10/18/2026"
+    }
+  },
+  {
+    "supplyChainAlert": {
+      "id": "SC-ALERT-306240",
+      "description": "A fire at a major chemical processing plant in Rotterdam, NL has disrupted shipments of raw materials to at least 8 major OEMs. Recovery timeline estimated at 12 weeks.",
+      "affectedSuppliers": [
+        "TechGiant Corp"
+      ],
+      "impactLevel": "high",
+      "reportedOn": "09/07/2025"
+    }
+  }
+]

@@ -1,0 +1,996 @@
+[
+  {
+    "newsItem": "Maple Grove School District announced a partnership with EduTech Partners to provide tutoring programs to underserved communities starting next semester. The program will be funded through a $3.0M federal grant.",
+    "id": "EDU-30",
+    "date": "2025-12-19",
+    "tags": [
+      "partnership",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Public Schools announced a partnership with EduTech Partners to provide mental health resources to underserved communities starting spring 2027. The program will be funded through a $4.3M state education grant.",
+    "id": "EDU-59",
+    "date": "2025-05-12",
+    "tags": [
+      "technology",
+      "STEM",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Unified District announced a partnership with BrightPath Foundation to provide mental health resources to underserved communities starting fall 2026. The program will be funded through a $3.7M private donation.",
+    "id": "EDU-85",
+    "date": "2025-01-28",
+    "tags": [
+      "funding",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Riverside Unified District announced a partnership with LearnLab to provide STEM scholarships to underserved communities starting fall 2026. The program will be funded through a $5.9M federal grant.",
+    "id": "EDU-19",
+    "date": "2026-10-24",
+    "tags": [
+      "STEM",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Riverside School District announced a partnership with EduTech Partners to provide STEM scholarships to elementary students starting fall 2026. The program will be funded through a $3.6M private donation.",
+    "id": "EDU-33",
+    "date": "2026-03-12",
+    "tags": [
+      "grant",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Public Schools announced a partnership with BrightPath Foundation to provide free coding bootcamps to elementary students starting spring 2027. The program will be funded through a $2.2M federal grant.",
+    "id": "EDU-97",
+    "date": "2026-06-14",
+    "tags": [
+      "partnership",
+      "education"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Public Schools announced a partnership with Code4Future to provide mental health resources to all high school juniors starting fall 2026. The program will be funded through a $3.2M private donation.",
+    "id": "EDU-74",
+    "date": "2026-01-29",
+    "tags": [
+      "partnership",
+      "education",
+      "technology",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove School District announced a partnership with LearnLab to provide mental health resources to elementary students starting next semester. The program will be funded through a $1.9M federal grant.",
+    "id": "EDU-74",
+    "date": "2026-01-17",
+    "tags": [
+      "equity",
+      "grant",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Oakdale School District announced a partnership with EduTech Partners to provide mental health resources to underserved communities starting spring 2027. The program will be funded through a $1.2M state education grant.",
+    "id": "EDU-53",
+    "date": "2026-12-26",
+    "tags": [
+      "grant",
+      "STEM",
+      "funding",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove School District announced a partnership with BrightPath Foundation to provide STEM scholarships to all high school juniors starting fall 2026. The program will be funded through a $4.7M federal grant.",
+    "id": "EDU-16",
+    "date": "2026-09-06",
+    "tags": [
+      "grant",
+      "technology",
+      "partnership",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Oakdale School District announced a partnership with LearnLab to provide tutoring programs to elementary students starting spring 2027. The program will be funded through a $4.0M federal grant.",
+    "id": "EDU-51",
+    "date": "2025-11-01",
+    "tags": [
+      "education",
+      "funding",
+      "technology",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights Public Schools announced a partnership with BrightPath Foundation to provide tutoring programs to all high school juniors starting fall 2026. The program will be funded through a $5.1M state education grant.",
+    "id": "EDU-28",
+    "date": "2026-10-11",
+    "tags": [
+      "partnership",
+      "grant",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Public Schools announced a partnership with EduTech Partners to provide mental health resources to all high school juniors starting fall 2026. The program will be funded through a $3.5M state education grant.",
+    "id": "EDU-28",
+    "date": "2026-09-16",
+    "tags": [
+      "equity",
+      "education",
+      "partnership",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Public Schools announced a partnership with LearnLab to provide mental health resources to elementary students starting fall 2026. The program will be funded through a $2.4M private donation.",
+    "id": "EDU-93",
+    "date": "2025-03-23",
+    "tags": [
+      "education",
+      "STEM",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Unified District announced a partnership with EduTech Partners to provide free coding bootcamps to elementary students starting next semester. The program will be funded through a $4.3M federal grant.",
+    "id": "EDU-45",
+    "date": "2026-12-07",
+    "tags": [
+      "grant",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights Public Schools announced a partnership with BrightPath Foundation to provide tutoring programs to underserved communities starting spring 2027. The program will be funded through a $3.0M federal grant.",
+    "id": "EDU-36",
+    "date": "2025-01-20",
+    "tags": [
+      "equity",
+      "STEM",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Unified District announced a partnership with LearnLab to provide free coding bootcamps to all high school juniors starting fall 2026. The program will be funded through a $1.5M state education grant.",
+    "id": "EDU-18",
+    "date": "2026-09-19",
+    "tags": [
+      "equity",
+      "technology",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Public Schools announced a partnership with BrightPath Foundation to provide STEM scholarships to underserved communities starting spring 2027. The program will be funded through a $4.8M state education grant.",
+    "id": "EDU-53",
+    "date": "2025-12-15",
+    "tags": [
+      "grant",
+      "partnership",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Public Schools announced a partnership with BrightPath Foundation to provide tutoring programs to underserved communities starting next semester. The program will be funded through a $2.6M federal grant.",
+    "id": "EDU-61",
+    "date": "2025-02-03",
+    "tags": [
+      "technology",
+      "funding",
+      "education",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with Code4Future to provide tutoring programs to underserved communities starting next semester. The program will be funded through a $3.4M federal grant.",
+    "id": "EDU-50",
+    "date": "2026-04-08",
+    "tags": [
+      "partnership",
+      "education",
+      "STEM",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with BrightPath Foundation to provide mental health resources to all high school juniors starting spring 2027. The program will be funded through a $5.7M state education grant.",
+    "id": "EDU-58",
+    "date": "2026-07-05",
+    "tags": [
+      "partnership",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights School District announced a partnership with BrightPath Foundation to provide tutoring programs to all high school juniors starting fall 2026. The program will be funded through a $5.4M state education grant.",
+    "id": "EDU-30",
+    "date": "2026-02-15",
+    "tags": [
+      "partnership",
+      "grant",
+      "STEM",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with LearnLab to provide STEM scholarships to underserved communities starting fall 2026. The program will be funded through a $3.8M private donation.",
+    "id": "EDU-78",
+    "date": "2026-02-06",
+    "tags": [
+      "technology",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Unified District announced a partnership with LearnLab to provide mental health resources to all high school juniors starting fall 2026. The program will be funded through a $4.4M state education grant.",
+    "id": "EDU-78",
+    "date": "2025-12-09",
+    "tags": [
+      "equity",
+      "STEM",
+      "education"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Public Schools announced a partnership with BrightPath Foundation to provide mental health resources to elementary students starting fall 2026. The program will be funded through a $1.9M state education grant.",
+    "id": "EDU-27",
+    "date": "2026-09-17",
+    "tags": [
+      "funding",
+      "education",
+      "technology",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights Unified District announced a partnership with EduTech Partners to provide tutoring programs to underserved communities starting next semester. The program will be funded through a $4.1M federal grant.",
+    "id": "EDU-12",
+    "date": "2026-09-08",
+    "tags": [
+      "partnership",
+      "funding",
+      "equity",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Riverside Unified District announced a partnership with LearnLab to provide tutoring programs to all high school juniors starting spring 2027. The program will be funded through a $2.5M state education grant.",
+    "id": "EDU-47",
+    "date": "2025-03-08",
+    "tags": [
+      "STEM",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Unified District announced a partnership with EduTech Partners to provide mental health resources to all high school juniors starting fall 2026. The program will be funded through a $4.8M private donation.",
+    "id": "EDU-24",
+    "date": "2026-09-11",
+    "tags": [
+      "technology",
+      "STEM",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Public Schools announced a partnership with Code4Future to provide free coding bootcamps to underserved communities starting fall 2026. The program will be funded through a $4.8M federal grant.",
+    "id": "EDU-59",
+    "date": "2025-03-14",
+    "tags": [
+      "grant",
+      "equity",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights Public Schools announced a partnership with Code4Future to provide mental health resources to elementary students starting next semester. The program will be funded through a $1.4M federal grant.",
+    "id": "EDU-15",
+    "date": "2026-01-08",
+    "tags": [
+      "equity",
+      "funding",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove School District announced a partnership with Code4Future to provide tutoring programs to elementary students starting next semester. The program will be funded through a $1.2M federal grant.",
+    "id": "EDU-62",
+    "date": "2026-11-04",
+    "tags": [
+      "STEM",
+      "technology",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Riverside Unified District announced a partnership with Code4Future to provide STEM scholarships to underserved communities starting next semester. The program will be funded through a $1.7M private donation.",
+    "id": "EDU-72",
+    "date": "2025-09-08",
+    "tags": [
+      "grant",
+      "technology",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Unified District announced a partnership with LearnLab to provide STEM scholarships to underserved communities starting fall 2026. The program will be funded through a $2.2M private donation.",
+    "id": "EDU-46",
+    "date": "2025-01-27",
+    "tags": [
+      "grant",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Public Schools announced a partnership with LearnLab to provide STEM scholarships to underserved communities starting fall 2026. The program will be funded through a $5.4M federal grant.",
+    "id": "EDU-66",
+    "date": "2026-11-21",
+    "tags": [
+      "STEM",
+      "equity",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Riverside Public Schools announced a partnership with LearnLab to provide mental health resources to elementary students starting next semester. The program will be funded through a $2.0M state education grant.",
+    "id": "EDU-84",
+    "date": "2025-11-07",
+    "tags": [
+      "funding",
+      "education"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Unified District announced a partnership with BrightPath Foundation to provide mental health resources to underserved communities starting fall 2026. The program will be funded through a $3.2M private donation.",
+    "id": "EDU-74",
+    "date": "2025-11-18",
+    "tags": [
+      "grant",
+      "partnership",
+      "equity",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with EduTech Partners to provide mental health resources to elementary students starting fall 2026. The program will be funded through a $1.5M state education grant.",
+    "id": "EDU-49",
+    "date": "2025-07-31",
+    "tags": [
+      "STEM",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Westfield Public Schools announced a partnership with Code4Future to provide tutoring programs to elementary students starting spring 2027. The program will be funded through a $4.9M private donation.",
+    "id": "EDU-11",
+    "date": "2026-06-21",
+    "tags": [
+      "equity",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Public Schools announced a partnership with Code4Future to provide mental health resources to underserved communities starting fall 2026. The program will be funded through a $3.8M state education grant.",
+    "id": "EDU-44",
+    "date": "2026-07-21",
+    "tags": [
+      "technology",
+      "equity",
+      "funding",
+      "education"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights Unified District announced a partnership with EduTech Partners to provide tutoring programs to elementary students starting next semester. The program will be funded through a $2.3M state education grant.",
+    "id": "EDU-98",
+    "date": "2026-04-13",
+    "tags": [
+      "education",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Public Schools announced a partnership with LearnLab to provide free coding bootcamps to underserved communities starting fall 2026. The program will be funded through a $1.2M private donation.",
+    "id": "EDU-48",
+    "date": "2025-03-04",
+    "tags": [
+      "STEM",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Westfield Public Schools announced a partnership with BrightPath Foundation to provide mental health resources to all high school juniors starting next semester. The program will be funded through a $1.5M private donation.",
+    "id": "EDU-19",
+    "date": "2025-07-21",
+    "tags": [
+      "education",
+      "partnership",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove School District announced a partnership with Code4Future to provide tutoring programs to underserved communities starting spring 2027. The program will be funded through a $3.9M state education grant.",
+    "id": "EDU-84",
+    "date": "2026-03-17",
+    "tags": [
+      "equity",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Riverside Public Schools announced a partnership with BrightPath Foundation to provide free coding bootcamps to elementary students starting spring 2027. The program will be funded through a $5.4M federal grant.",
+    "id": "EDU-90",
+    "date": "2025-06-30",
+    "tags": [
+      "funding",
+      "partnership",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Public Schools announced a partnership with LearnLab to provide STEM scholarships to underserved communities starting fall 2026. The program will be funded through a $3.4M private donation.",
+    "id": "EDU-81",
+    "date": "2026-05-31",
+    "tags": [
+      "equity",
+      "partnership",
+      "education"
+    ]
+  },
+  {
+    "newsItem": "Riverside Unified District announced a partnership with Code4Future to provide STEM scholarships to underserved communities starting spring 2027. The program will be funded through a $4.2M state education grant.",
+    "id": "EDU-18",
+    "date": "2026-03-19",
+    "tags": [
+      "grant",
+      "education",
+      "partnership",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Westfield School District announced a partnership with EduTech Partners to provide free coding bootcamps to all high school juniors starting fall 2026. The program will be funded through a $3.8M federal grant.",
+    "id": "EDU-50",
+    "date": "2026-06-28",
+    "tags": [
+      "education",
+      "equity",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Westfield School District announced a partnership with EduTech Partners to provide STEM scholarships to all high school juniors starting fall 2026. The program will be funded through a $4.2M state education grant.",
+    "id": "EDU-88",
+    "date": "2026-11-10",
+    "tags": [
+      "grant",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Public Schools announced a partnership with BrightPath Foundation to provide STEM scholarships to all high school juniors starting spring 2027. The program will be funded through a $4.4M federal grant.",
+    "id": "EDU-28",
+    "date": "2025-11-10",
+    "tags": [
+      "equity",
+      "grant",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Unified District announced a partnership with BrightPath Foundation to provide mental health resources to elementary students starting fall 2026. The program will be funded through a $4.0M federal grant.",
+    "id": "EDU-55",
+    "date": "2026-10-24",
+    "tags": [
+      "partnership",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights Public Schools announced a partnership with EduTech Partners to provide tutoring programs to underserved communities starting next semester. The program will be funded through a $3.4M federal grant.",
+    "id": "EDU-13",
+    "date": "2025-11-26",
+    "tags": [
+      "technology",
+      "partnership",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Westfield Public Schools announced a partnership with EduTech Partners to provide tutoring programs to underserved communities starting next semester. The program will be funded through a $4.4M state education grant.",
+    "id": "EDU-19",
+    "date": "2025-09-06",
+    "tags": [
+      "grant",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Public Schools announced a partnership with BrightPath Foundation to provide free coding bootcamps to underserved communities starting spring 2027. The program will be funded through a $4.3M federal grant.",
+    "id": "EDU-87",
+    "date": "2026-08-24",
+    "tags": [
+      "education",
+      "technology",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Unified District announced a partnership with LearnLab to provide mental health resources to elementary students starting fall 2026. The program will be funded through a $4.2M private donation.",
+    "id": "EDU-19",
+    "date": "2025-11-29",
+    "tags": [
+      "partnership",
+      "STEM",
+      "equity",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Westfield School District announced a partnership with Code4Future to provide mental health resources to all high school juniors starting spring 2027. The program will be funded through a $5.8M private donation.",
+    "id": "EDU-43",
+    "date": "2026-07-25",
+    "tags": [
+      "technology",
+      "grant",
+      "education",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights Public Schools announced a partnership with LearnLab to provide STEM scholarships to elementary students starting next semester. The program will be funded through a $2.2M federal grant.",
+    "id": "EDU-69",
+    "date": "2025-08-22",
+    "tags": [
+      "grant",
+      "technology",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Unified District announced a partnership with Code4Future to provide tutoring programs to all high school juniors starting next semester. The program will be funded through a $4.6M federal grant.",
+    "id": "EDU-72",
+    "date": "2025-02-19",
+    "tags": [
+      "education",
+      "funding",
+      "grant",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with Code4Future to provide STEM scholarships to underserved communities starting spring 2027. The program will be funded through a $3.9M federal grant.",
+    "id": "EDU-91",
+    "date": "2025-03-10",
+    "tags": [
+      "education",
+      "funding",
+      "technology",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Westfield School District announced a partnership with Code4Future to provide mental health resources to underserved communities starting next semester. The program will be funded through a $2.1M private donation.",
+    "id": "EDU-65",
+    "date": "2025-10-11",
+    "tags": [
+      "partnership",
+      "equity",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Oakdale School District announced a partnership with EduTech Partners to provide STEM scholarships to elementary students starting next semester. The program will be funded through a $4.0M federal grant.",
+    "id": "EDU-83",
+    "date": "2025-10-28",
+    "tags": [
+      "funding",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights School District announced a partnership with EduTech Partners to provide STEM scholarships to elementary students starting fall 2026. The program will be funded through a $3.3M private donation.",
+    "id": "EDU-96",
+    "date": "2025-12-01",
+    "tags": [
+      "partnership",
+      "equity",
+      "STEM",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Westfield School District announced a partnership with EduTech Partners to provide tutoring programs to all high school juniors starting spring 2027. The program will be funded through a $2.1M state education grant.",
+    "id": "EDU-78",
+    "date": "2026-09-09",
+    "tags": [
+      "technology",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with Code4Future to provide STEM scholarships to elementary students starting fall 2026. The program will be funded through a $2.3M federal grant.",
+    "id": "EDU-30",
+    "date": "2026-03-11",
+    "tags": [
+      "STEM",
+      "technology",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights School District announced a partnership with BrightPath Foundation to provide free coding bootcamps to elementary students starting fall 2026. The program will be funded through a $4.3M federal grant.",
+    "id": "EDU-16",
+    "date": "2026-04-03",
+    "tags": [
+      "partnership",
+      "STEM",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Public Schools announced a partnership with Code4Future to provide free coding bootcamps to all high school juniors starting next semester. The program will be funded through a $5.8M state education grant.",
+    "id": "EDU-30",
+    "date": "2025-08-03",
+    "tags": [
+      "partnership",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with LearnLab to provide mental health resources to all high school juniors starting fall 2026. The program will be funded through a $1.8M federal grant.",
+    "id": "EDU-71",
+    "date": "2025-09-19",
+    "tags": [
+      "education",
+      "partnership",
+      "technology",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Unified District announced a partnership with BrightPath Foundation to provide free coding bootcamps to elementary students starting spring 2027. The program will be funded through a $3.1M federal grant.",
+    "id": "EDU-93",
+    "date": "2025-11-04",
+    "tags": [
+      "equity",
+      "education"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Unified District announced a partnership with Code4Future to provide STEM scholarships to underserved communities starting next semester. The program will be funded through a $3.0M state education grant.",
+    "id": "EDU-41",
+    "date": "2025-07-01",
+    "tags": [
+      "education",
+      "STEM",
+      "funding",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Riverside Public Schools announced a partnership with BrightPath Foundation to provide free coding bootcamps to all high school juniors starting next semester. The program will be funded through a $2.4M federal grant.",
+    "id": "EDU-89",
+    "date": "2026-03-01",
+    "tags": [
+      "partnership",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Riverside Public Schools announced a partnership with EduTech Partners to provide tutoring programs to elementary students starting fall 2026. The program will be funded through a $2.0M federal grant.",
+    "id": "EDU-36",
+    "date": "2025-11-10",
+    "tags": [
+      "equity",
+      "grant",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with Code4Future to provide free coding bootcamps to elementary students starting fall 2026. The program will be funded through a $4.0M private donation.",
+    "id": "EDU-28",
+    "date": "2026-02-22",
+    "tags": [
+      "funding",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Westfield Public Schools announced a partnership with EduTech Partners to provide tutoring programs to all high school juniors starting fall 2026. The program will be funded through a $3.3M state education grant.",
+    "id": "EDU-63",
+    "date": "2025-03-09",
+    "tags": [
+      "partnership",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove Public Schools announced a partnership with BrightPath Foundation to provide tutoring programs to underserved communities starting next semester. The program will be funded through a $1.4M federal grant.",
+    "id": "EDU-70",
+    "date": "2025-09-21",
+    "tags": [
+      "grant",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with Code4Future to provide mental health resources to elementary students starting next semester. The program will be funded through a $5.3M state education grant.",
+    "id": "EDU-38",
+    "date": "2026-06-12",
+    "tags": [
+      "technology",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Riverside Public Schools announced a partnership with Code4Future to provide free coding bootcamps to underserved communities starting spring 2027. The program will be funded through a $3.9M state education grant.",
+    "id": "EDU-41",
+    "date": "2025-08-20",
+    "tags": [
+      "STEM",
+      "equity",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Public Schools announced a partnership with BrightPath Foundation to provide STEM scholarships to all high school juniors starting spring 2027. The program will be funded through a $4.5M private donation.",
+    "id": "EDU-28",
+    "date": "2026-08-17",
+    "tags": [
+      "technology",
+      "education",
+      "partnership",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Riverside School District announced a partnership with Code4Future to provide tutoring programs to underserved communities starting fall 2026. The program will be funded through a $2.2M federal grant.",
+    "id": "EDU-51",
+    "date": "2025-01-12",
+    "tags": [
+      "partnership",
+      "technology",
+      "grant",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with BrightPath Foundation to provide tutoring programs to elementary students starting next semester. The program will be funded through a $3.8M federal grant.",
+    "id": "EDU-25",
+    "date": "2025-10-14",
+    "tags": [
+      "technology",
+      "funding",
+      "grant",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Riverside Unified District announced a partnership with LearnLab to provide mental health resources to underserved communities starting spring 2027. The program will be funded through a $1.5M private donation.",
+    "id": "EDU-43",
+    "date": "2025-03-06",
+    "tags": [
+      "partnership",
+      "equity",
+      "education"
+    ]
+  },
+  {
+    "newsItem": "Westfield School District announced a partnership with Code4Future to provide tutoring programs to elementary students starting fall 2026. The program will be funded through a $1.8M private donation.",
+    "id": "EDU-47",
+    "date": "2025-05-10",
+    "tags": [
+      "grant",
+      "partnership",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Westfield School District announced a partnership with EduTech Partners to provide mental health resources to underserved communities starting fall 2026. The program will be funded through a $2.3M state education grant.",
+    "id": "EDU-35",
+    "date": "2025-12-29",
+    "tags": [
+      "funding",
+      "STEM",
+      "technology",
+      "education"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with EduTech Partners to provide tutoring programs to elementary students starting fall 2026. The program will be funded through a $1.2M private donation.",
+    "id": "EDU-91",
+    "date": "2026-09-26",
+    "tags": [
+      "technology",
+      "equity"
+    ]
+  },
+  {
+    "newsItem": "Riverside Public Schools announced a partnership with BrightPath Foundation to provide tutoring programs to elementary students starting fall 2026. The program will be funded through a $4.4M federal grant.",
+    "id": "EDU-76",
+    "date": "2026-03-08",
+    "tags": [
+      "partnership",
+      "grant",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Oakdale School District announced a partnership with Code4Future to provide STEM scholarships to underserved communities starting next semester. The program will be funded through a $3.3M private donation.",
+    "id": "EDU-88",
+    "date": "2026-09-01",
+    "tags": [
+      "education",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Riverside School District announced a partnership with BrightPath Foundation to provide tutoring programs to all high school juniors starting spring 2027. The program will be funded through a $2.6M federal grant.",
+    "id": "EDU-85",
+    "date": "2025-07-18",
+    "tags": [
+      "technology",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights School District announced a partnership with LearnLab to provide tutoring programs to elementary students starting fall 2026. The program will be funded through a $5.2M state education grant.",
+    "id": "EDU-66",
+    "date": "2025-05-26",
+    "tags": [
+      "grant",
+      "technology",
+      "education",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with Code4Future to provide mental health resources to all high school juniors starting next semester. The program will be funded through a $4.4M state education grant.",
+    "id": "EDU-79",
+    "date": "2026-09-17",
+    "tags": [
+      "STEM",
+      "education",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Oakdale School District announced a partnership with BrightPath Foundation to provide STEM scholarships to all high school juniors starting next semester. The program will be funded through a $4.6M private donation.",
+    "id": "EDU-31",
+    "date": "2026-12-28",
+    "tags": [
+      "technology",
+      "partnership",
+      "grant",
+      "STEM"
+    ]
+  },
+  {
+    "newsItem": "Westfield School District announced a partnership with Code4Future to provide STEM scholarships to all high school juniors starting next semester. The program will be funded through a $4.6M federal grant.",
+    "id": "EDU-17",
+    "date": "2026-10-16",
+    "tags": [
+      "technology",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Unified District announced a partnership with LearnLab to provide mental health resources to underserved communities starting spring 2027. The program will be funded through a $3.1M state education grant.",
+    "id": "EDU-22",
+    "date": "2026-05-13",
+    "tags": [
+      "funding",
+      "partnership"
+    ]
+  },
+  {
+    "newsItem": "Riverside Public Schools announced a partnership with BrightPath Foundation to provide STEM scholarships to all high school juniors starting next semester. The program will be funded through a $4.8M private donation.",
+    "id": "EDU-82",
+    "date": "2026-01-20",
+    "tags": [
+      "funding",
+      "equity",
+      "partnership",
+      "education"
+    ]
+  },
+  {
+    "newsItem": "Westfield School District announced a partnership with Code4Future to provide free coding bootcamps to all high school juniors starting fall 2026. The program will be funded through a $3.9M private donation.",
+    "id": "EDU-87",
+    "date": "2026-03-08",
+    "tags": [
+      "equity",
+      "technology",
+      "education"
+    ]
+  },
+  {
+    "newsItem": "Oakdale Public Schools announced a partnership with BrightPath Foundation to provide mental health resources to underserved communities starting next semester. The program will be funded through a $1.6M private donation.",
+    "id": "EDU-65",
+    "date": "2026-11-17",
+    "tags": [
+      "STEM",
+      "funding"
+    ]
+  },
+  {
+    "newsItem": "Riverside School District announced a partnership with LearnLab to provide free coding bootcamps to elementary students starting spring 2027. The program will be funded through a $1.7M federal grant.",
+    "id": "EDU-55",
+    "date": "2026-12-01",
+    "tags": [
+      "grant",
+      "STEM",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Maple Grove School District announced a partnership with LearnLab to provide mental health resources to underserved communities starting next semester. The program will be funded through a $3.2M state education grant.",
+    "id": "EDU-81",
+    "date": "2026-07-15",
+    "tags": [
+      "grant",
+      "equity",
+      "partnership",
+      "technology"
+    ]
+  },
+  {
+    "newsItem": "Riverside Unified District announced a partnership with Code4Future to provide STEM scholarships to elementary students starting next semester. The program will be funded through a $5.3M federal grant.",
+    "id": "EDU-49",
+    "date": "2025-04-14",
+    "tags": [
+      "education",
+      "equity",
+      "partnership",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Westfield Unified District announced a partnership with EduTech Partners to provide mental health resources to all high school juniors starting spring 2027. The program will be funded through a $4.5M federal grant.",
+    "id": "EDU-66",
+    "date": "2026-01-06",
+    "tags": [
+      "STEM",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Lincoln Heights School District announced a partnership with EduTech Partners to provide STEM scholarships to underserved communities starting next semester. The program will be funded through a $5.4M private donation.",
+    "id": "EDU-78",
+    "date": "2025-07-02",
+    "tags": [
+      "funding",
+      "equity",
+      "education"
+    ]
+  },
+  {
+    "newsItem": "Riverside School District announced a partnership with Code4Future to provide mental health resources to elementary students starting fall 2026. The program will be funded through a $3.8M federal grant.",
+    "id": "EDU-60",
+    "date": "2025-05-17",
+    "tags": [
+      "education",
+      "equity",
+      "grant"
+    ]
+  },
+  {
+    "newsItem": "Westfield Public Schools announced a partnership with Code4Future to provide STEM scholarships to all high school juniors starting spring 2027. The program will be funded through a $1.3M private donation.",
+    "id": "EDU-29",
+    "date": "2026-11-15",
+    "tags": [
+      "education",
+      "partnership",
+      "STEM"
+    ]
+  }
+]

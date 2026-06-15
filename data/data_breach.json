@@ -1,0 +1,1202 @@
+[
+  {
+    "breachReport": {
+      "org": "Crestview Properties",
+      "details": {
+        "description": "Crestview Properties disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted internal file servers across 9 clinics. The attackers demanded $1M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 5246950,
+      "dateDetected": "2025-06-12T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Ironclad Defense",
+      "details": {
+        "description": "Ironclad Defense disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted customer databases across 27 clinics. The attackers demanded $8M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 6216653,
+      "dateDetected": "May 18, 2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Oceanic Carriers Ltd.",
+      "details": {
+        "description": "Oceanic Carriers Ltd. disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted internal file servers across 22 data centers. The attackers demanded $10M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 7629333,
+      "dateDetected": 1777228200
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Vertex Holdings",
+      "details": {
+        "description": "Vertex Holdings disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted internal file servers across 30 offices. The attackers demanded $8M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 8529972,
+      "dateDetected": 1793125800
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Orbital Dynamics",
+      "details": {
+        "description": "Orbital Dynamics disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 3 clinics. The attackers demanded $4M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 2225451,
+      "dateDetected": "Mon, 20 Jan 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "GlobalBank",
+      "details": {
+        "description": "GlobalBank disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted internal file servers across 29 offices. The attackers demanded $3M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 6782524,
+      "dateDetected": "2025-10-11T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Tidewater Shipping",
+      "details": {
+        "description": "Tidewater Shipping disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted customer databases across 30 clinics. The attackers demanded $7M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 3984361,
+      "dateDetected": "05/13/2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "NeuroLeap",
+      "details": {
+        "description": "NeuroLeap disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted internal file servers across 19 offices. The attackers demanded $3M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 3839702,
+      "dateDetected": "June 08, 2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Cedarwood Group",
+      "details": {
+        "description": "Cedarwood Group disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted internal file servers across 8 data centers. The attackers demanded $3M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 1358054,
+      "dateDetected": "Tue, 05 May 2026 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Oceanic Carriers Ltd.",
+      "details": {
+        "description": "Oceanic Carriers Ltd. disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted customer databases across 7 data centers. The attackers demanded $4M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 2326628,
+      "dateDetected": "June 18, 2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Vantix Corp",
+      "details": {
+        "description": "Vantix Corp disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 9 clinics. The attackers demanded $2M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 4138788,
+      "dateDetected": "2026-11-22T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Meridian Financial",
+      "details": {
+        "description": "Meridian Financial disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted customer databases across 9 offices. The attackers demanded $8M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 1114698,
+      "dateDetected": "Sun, 26 Apr 2026 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Nexora Inc.",
+      "details": {
+        "description": "Nexora Inc. disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted customer databases across 13 clinics. The attackers demanded $9M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 5740446,
+      "dateDetected": "November 06, 2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Vantix Corp",
+      "details": {
+        "description": "Vantix Corp disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted customer databases across 8 offices. The attackers demanded $8M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 3101275,
+      "dateDetected": "2025-03-14T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Ironclad Defense",
+      "details": {
+        "description": "Ironclad Defense disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted customer databases across 20 offices. The attackers demanded $2M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 5688789,
+      "dateDetected": 1767378600
+    }
+  },
+  {
+    "breachReport": {
+      "org": "RouteSense",
+      "details": {
+        "description": "RouteSense disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 30 offices. The attackers demanded $10M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 4290758,
+      "dateDetected": "Sun, 13 Jul 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Vertex Holdings",
+      "details": {
+        "description": "Vertex Holdings disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 4 offices. The attackers demanded $5M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 6945631,
+      "dateDetected": "Wed, 23 Apr 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Apex Pharmaceuticals",
+      "details": {
+        "description": "Apex Pharmaceuticals disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted scheduling systems across 21 offices. The attackers demanded $8M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 4865344,
+      "dateDetected": "2026-03-16T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Marlow & Co.",
+      "details": {
+        "description": "Marlow & Co. disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 21 clinics. The attackers demanded $6M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 2088598,
+      "dateDetected": "2026-05-19T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Crestview Properties",
+      "details": {
+        "description": "Crestview Properties disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 9 offices. The attackers demanded $3M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 8820227,
+      "dateDetected": "Mon, 10 Feb 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Cedarwood Group",
+      "details": {
+        "description": "Cedarwood Group disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 22 data centers. The attackers demanded $2M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 2059116,
+      "dateDetected": "June 23, 2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Meridian Financial",
+      "details": {
+        "description": "Meridian Financial disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted scheduling systems across 13 offices. The attackers demanded $8M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 3013353,
+      "dateDetected": "2025-03-14T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Falcon Robotics",
+      "details": {
+        "description": "Falcon Robotics disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 15 clinics. The attackers demanded $8M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 6130694,
+      "dateDetected": "2026-09-13T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Pinnacle Mutual",
+      "details": {
+        "description": "Pinnacle Mutual disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted scheduling systems across 19 data centers. The attackers demanded $7M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 8247501,
+      "dateDetected": "December 09, 2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Innotech Semiconductor",
+      "details": {
+        "description": "Innotech Semiconductor disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 28 clinics. The attackers demanded $1M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 1313942,
+      "dateDetected": "Sun, 07 Sep 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Tidewater Shipping",
+      "details": {
+        "description": "Tidewater Shipping disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 13 data centers. The attackers demanded $2M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 3164079,
+      "dateDetected": "March 11, 2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Helios Energy",
+      "details": {
+        "description": "Helios Energy disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted scheduling systems across 24 offices. The attackers demanded $1M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 1764054,
+      "dateDetected": "May 18, 2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Aurora Biotech",
+      "details": {
+        "description": "Aurora Biotech disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted scheduling systems across 15 data centers. The attackers demanded $9M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 4082255,
+      "dateDetected": 1741285800
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Lumina Pharma",
+      "details": {
+        "description": "Lumina Pharma disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted internal file servers across 17 clinics. The attackers demanded $4M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 5699370,
+      "dateDetected": "Sat, 12 Jul 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Stratos Logistics",
+      "details": {
+        "description": "Stratos Logistics disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted customer databases across 8 data centers. The attackers demanded $4M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 2752774,
+      "dateDetected": "02/14/2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Solace Health",
+      "details": {
+        "description": "Solace Health disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted scheduling systems across 27 clinics. The attackers demanded $5M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 1201107,
+      "dateDetected": 1791311400
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Quantix Systems",
+      "details": {
+        "description": "Quantix Systems disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 9 offices. The attackers demanded $6M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 6091238,
+      "dateDetected": "2025-05-17T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "RouteSense",
+      "details": {
+        "description": "RouteSense disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted scheduling systems across 23 data centers. The attackers demanded $3M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 6995182,
+      "dateDetected": "Tue, 10 Mar 2026 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Falcon Robotics",
+      "details": {
+        "description": "Falcon Robotics disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted internal file servers across 4 offices. The attackers demanded $7M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 8616105,
+      "dateDetected": "05/18/2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Crestview Properties",
+      "details": {
+        "description": "Crestview Properties disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted customer databases across 29 clinics. The attackers demanded $4M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 2282728,
+      "dateDetected": "2025-05-12T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Vantix Corp",
+      "details": {
+        "description": "Vantix Corp disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted scheduling systems across 19 data centers. The attackers demanded $4M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 1699941,
+      "dateDetected": "October 12, 2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Crestview Properties",
+      "details": {
+        "description": "Crestview Properties disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 10 offices. The attackers demanded $2M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 6730804,
+      "dateDetected": "05/29/2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Oceanic Carriers Ltd.",
+      "details": {
+        "description": "Oceanic Carriers Ltd. disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted scheduling systems across 22 data centers. The attackers demanded $8M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 2903697,
+      "dateDetected": "July 06, 2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Innotech Semiconductor",
+      "details": {
+        "description": "Innotech Semiconductor disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted customer databases across 20 data centers. The attackers demanded $7M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 2794212,
+      "dateDetected": "12/23/2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Helios Grid",
+      "details": {
+        "description": "Helios Grid disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 12 data centers. The attackers demanded $4M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 6457449,
+      "dateDetected": "Tue, 02 Sep 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Marlow & Co.",
+      "details": {
+        "description": "Marlow & Co. disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 13 offices. The attackers demanded $5M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 4065201,
+      "dateDetected": "2026-04-04T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "GlobalBank",
+      "details": {
+        "description": "GlobalBank disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted customer databases across 10 clinics. The attackers demanded $7M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 8651863,
+      "dateDetected": "2025-01-09T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Vertex Holdings",
+      "details": {
+        "description": "Vertex Holdings disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted internal file servers across 4 offices. The attackers demanded $4M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 1925595,
+      "dateDetected": 1796409000
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Solace Health",
+      "details": {
+        "description": "Solace Health disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 12 clinics. The attackers demanded $6M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 8552693,
+      "dateDetected": "Sat, 13 Jun 2026 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Lumina Pharma",
+      "details": {
+        "description": "Lumina Pharma disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted customer databases across 16 data centers. The attackers demanded $9M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 2775920,
+      "dateDetected": "Sun, 02 Feb 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Vertex Holdings",
+      "details": {
+        "description": "Vertex Holdings disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted scheduling systems across 23 data centers. The attackers demanded $1M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 6206904,
+      "dateDetected": "2026-05-22T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Quantix Systems",
+      "details": {
+        "description": "Quantix Systems disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted customer databases across 14 clinics. The attackers demanded $8M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 1262129,
+      "dateDetected": "2025-10-14T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Innotech Semiconductor",
+      "details": {
+        "description": "Innotech Semiconductor disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted internal file servers across 11 data centers. The attackers demanded $7M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 9754630,
+      "dateDetected": 1772649000
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Aurora Biotech",
+      "details": {
+        "description": "Aurora Biotech disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted customer databases across 6 offices. The attackers demanded $5M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 7952949,
+      "dateDetected": "2026-04-27T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Quantix Systems",
+      "details": {
+        "description": "Quantix Systems disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted scheduling systems across 18 offices. The attackers demanded $8M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 3634529,
+      "dateDetected": "12/01/2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "NeuroLeap",
+      "details": {
+        "description": "NeuroLeap disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted internal file servers across 11 data centers. The attackers demanded $5M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 5098236,
+      "dateDetected": 1747506600
+    }
+  },
+  {
+    "breachReport": {
+      "org": "TechGiant Corp",
+      "details": {
+        "description": "TechGiant Corp disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted internal file servers across 15 data centers. The attackers demanded $10M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 2003980,
+      "dateDetected": "Thu, 07 Aug 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "NeuroLeap",
+      "details": {
+        "description": "NeuroLeap disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted customer databases across 27 clinics. The attackers demanded $9M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 9392150,
+      "dateDetected": "August 28, 2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Helios Energy",
+      "details": {
+        "description": "Helios Energy disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted customer databases across 28 data centers. The attackers demanded $3M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 5739729,
+      "dateDetected": "2026-06-25T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Quantix Systems",
+      "details": {
+        "description": "Quantix Systems disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 4 data centers. The attackers demanded $7M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 5151698,
+      "dateDetected": 1743013800
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Oceanic Carriers Ltd.",
+      "details": {
+        "description": "Oceanic Carriers Ltd. disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 14 offices. The attackers demanded $2M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 8779870,
+      "dateDetected": "January 12, 2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Brightline Corp",
+      "details": {
+        "description": "Brightline Corp disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted scheduling systems across 2 clinics. The attackers demanded $5M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 4318708,
+      "dateDetected": 1749321000
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Innotech Semiconductor",
+      "details": {
+        "description": "Innotech Semiconductor disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted internal file servers across 17 offices. The attackers demanded $1M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 7374377,
+      "dateDetected": 1747852200
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Brightline Corp",
+      "details": {
+        "description": "Brightline Corp disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 5 clinics. The attackers demanded $6M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 2904929,
+      "dateDetected": "2026-08-30T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Meridian Financial",
+      "details": {
+        "description": "Meridian Financial disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 14 clinics. The attackers demanded $8M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 4420921,
+      "dateDetected": "2025-02-24T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Solace Health",
+      "details": {
+        "description": "Solace Health disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 4 data centers. The attackers demanded $5M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 8344039,
+      "dateDetected": "2026-11-01T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "RouteSense",
+      "details": {
+        "description": "RouteSense disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted scheduling systems across 19 offices. The attackers demanded $3M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 3075233,
+      "dateDetected": "2026-02-24T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "GlobalBank",
+      "details": {
+        "description": "GlobalBank disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 26 data centers. The attackers demanded $10M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 3376812,
+      "dateDetected": "Sat, 28 Feb 2026 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Brightline Corp",
+      "details": {
+        "description": "Brightline Corp disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted customer databases across 29 offices. The attackers demanded $6M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 9981097,
+      "dateDetected": "06/07/2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Northgate Retail",
+      "details": {
+        "description": "Northgate Retail disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted internal file servers across 22 data centers. The attackers demanded $6M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 6216787,
+      "dateDetected": "2025-02-02T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Helios Grid",
+      "details": {
+        "description": "Helios Grid disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 8 offices. The attackers demanded $9M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 9576111,
+      "dateDetected": "Thu, 27 Feb 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Cedarwood Group",
+      "details": {
+        "description": "Cedarwood Group disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 7 data centers. The attackers demanded $9M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 9318770,
+      "dateDetected": "2025-11-20T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Brandt Automotive AG",
+      "details": {
+        "description": "Brandt Automotive AG disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted internal file servers across 23 data centers. The attackers demanded $2M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 7051746,
+      "dateDetected": 1758565800
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Oceanic Carriers Ltd.",
+      "details": {
+        "description": "Oceanic Carriers Ltd. disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted customer databases across 7 offices. The attackers demanded $8M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 5246514,
+      "dateDetected": 1760898600
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Lumina Pharma",
+      "details": {
+        "description": "Lumina Pharma disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted customer databases across 27 data centers. The attackers demanded $4M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 5736404,
+      "dateDetected": "2025-02-24T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Tidewater Shipping",
+      "details": {
+        "description": "Tidewater Shipping disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted customer databases across 20 data centers. The attackers demanded $9M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 8287859,
+      "dateDetected": "Fri, 09 May 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "GlobalBank",
+      "details": {
+        "description": "GlobalBank disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted customer databases across 27 offices. The attackers demanded $4M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 4823023,
+      "dateDetected": 1785349800
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Innotech Semiconductor",
+      "details": {
+        "description": "Innotech Semiconductor disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 27 offices. The attackers demanded $1M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 3034798,
+      "dateDetected": 1737570600
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Nexora Inc.",
+      "details": {
+        "description": "Nexora Inc. disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted scheduling systems across 29 offices. The attackers demanded $5M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 8299160,
+      "dateDetected": "2025-02-14T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "NeuroLeap",
+      "details": {
+        "description": "NeuroLeap disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted scheduling systems across 20 data centers. The attackers demanded $4M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 1521470,
+      "dateDetected": "March 27, 2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Helios Energy",
+      "details": {
+        "description": "Helios Energy disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted scheduling systems across 13 data centers. The attackers demanded $2M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 4377116,
+      "dateDetected": "Thu, 08 May 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Marlow & Co.",
+      "details": {
+        "description": "Marlow & Co. disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted scheduling systems across 6 offices. The attackers demanded $1M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 5985298,
+      "dateDetected": "Wed, 10 Sep 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Meridian Financial",
+      "details": {
+        "description": "Meridian Financial disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted internal file servers across 18 offices. The attackers demanded $5M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 6997646,
+      "dateDetected": "Mon, 09 Jun 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Oceanic Carriers Ltd.",
+      "details": {
+        "description": "Oceanic Carriers Ltd. disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted customer databases across 4 offices. The attackers demanded $10M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 6639212,
+      "dateDetected": "November 10, 2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Apex Pharmaceuticals",
+      "details": {
+        "description": "Apex Pharmaceuticals disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 21 offices. The attackers demanded $8M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 8526684,
+      "dateDetected": "Thu, 17 Jul 2025 00:00:00 GMT"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Quantix Systems",
+      "details": {
+        "description": "Quantix Systems disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted internal file servers across 29 offices. The attackers demanded $3M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 4834965,
+      "dateDetected": "2025-05-16T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Oceanic Carriers Ltd.",
+      "details": {
+        "description": "Oceanic Carriers Ltd. disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted scheduling systems across 7 clinics. The attackers demanded $10M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 8982549,
+      "dateDetected": "2026-02-01T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Falcon Robotics",
+      "details": {
+        "description": "Falcon Robotics disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted customer databases across 24 clinics. The attackers demanded $5M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 6643124,
+      "dateDetected": 1794335400
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Quantix Systems",
+      "details": {
+        "description": "Quantix Systems disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted scheduling systems across 19 offices. The attackers demanded $4M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 1266895,
+      "dateDetected": "2025-12-25T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Helios Energy",
+      "details": {
+        "description": "Helios Energy disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted internal file servers across 24 data centers. The attackers demanded $3M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 6679255,
+      "dateDetected": 1787596200
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Orbital Dynamics",
+      "details": {
+        "description": "Orbital Dynamics disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted internal file servers across 6 offices. The attackers demanded $7M in cryptocurrency. The company says an investigation into data exfiltration is ongoing.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 4062855,
+      "dateDetected": "July 31, 2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Cedarwood Group",
+      "details": {
+        "description": "Cedarwood Group disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted internal file servers across 10 clinics. The attackers demanded $4M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 3234621,
+      "dateDetected": "March 28, 2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Cedarwood Group",
+      "details": {
+        "description": "Cedarwood Group disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted customer databases across 26 data centers. The attackers demanded $10M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 3008127,
+      "dateDetected": "2025-02-12T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Helios Energy",
+      "details": {
+        "description": "Helios Energy disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted scheduling systems across 17 offices. The attackers demanded $3M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "DarkHydra",
+      "ransomDemandUSD": 5217473,
+      "dateDetected": "December 15, 2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Marlow & Co.",
+      "details": {
+        "description": "Marlow & Co. disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted internal file servers across 27 offices. The attackers demanded $6M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 7059799,
+      "dateDetected": "01/01/2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Pinnacle Mutual",
+      "details": {
+        "description": "Pinnacle Mutual disclosed a ransomware attack attributed to the 'ShadowLynx' group, which encrypted scheduling systems across 13 clinics. The attackers demanded $1M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 8603031,
+      "dateDetected": "2025-08-16T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "GlobalBank",
+      "details": {
+        "description": "GlobalBank disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted customer databases across 3 offices. The attackers demanded $10M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 8537871,
+      "dateDetected": "2025-08-22T00:00:00"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Helios Energy",
+      "details": {
+        "description": "Helios Energy disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted customer databases across 8 offices. The attackers demanded $2M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 6702332,
+      "dateDetected": "2025-02-22T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "GlobalBank",
+      "details": {
+        "description": "GlobalBank disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted internal file servers across 13 data centers. The attackers demanded $1M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 1311004,
+      "dateDetected": "January 01, 2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Vertex Holdings",
+      "details": {
+        "description": "Vertex Holdings disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted scheduling systems across 7 clinics. The attackers demanded $9M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 3627682,
+      "dateDetected": "May 05, 2025"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Lumina Pharma",
+      "details": {
+        "description": "Lumina Pharma disclosed a ransomware attack attributed to the 'CrimsonFox' group, which encrypted customer databases across 7 clinics. The attackers demanded $10M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_paid"
+      },
+      "ransomGroup": "BlackOrchid",
+      "ransomDemandUSD": 7937827,
+      "dateDetected": "2025-02-08T00:00:00Z"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Pinnacle Mutual",
+      "details": {
+        "description": "Pinnacle Mutual disclosed a ransomware attack attributed to the 'DarkHydra' group, which encrypted scheduling systems across 28 offices. The attackers demanded $10M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 2929175,
+      "dateDetected": 1776364200
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Falcon Robotics",
+      "details": {
+        "description": "Falcon Robotics disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted scheduling systems across 8 clinics. The attackers demanded $4M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "ongoing_investigation"
+      },
+      "ransomGroup": "NightWraith",
+      "ransomDemandUSD": 1050754,
+      "dateDetected": 1789151400
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Brightline Corp",
+      "details": {
+        "description": "Brightline Corp disclosed a ransomware attack attributed to the 'NightWraith' group, which encrypted customer databases across 2 clinics. The attackers demanded $5M in cryptocurrency. The company says no data was exfiltrated.",
+        "outcome": "resolved"
+      },
+      "ransomGroup": "ShadowLynx",
+      "ransomDemandUSD": 1789860,
+      "dateDetected": "March 31, 2026"
+    }
+  },
+  {
+    "breachReport": {
+      "org": "Meridian Financial",
+      "details": {
+        "description": "Meridian Financial disclosed a ransomware attack attributed to the 'BlackOrchid' group, which encrypted customer databases across 17 data centers. The attackers demanded $6M in cryptocurrency. The company says some customer data may have been accessed.",
+        "outcome": "ransom_refused"
+      },
+      "ransomGroup": "CrimsonFox",
+      "ransomDemandUSD": 6715580,
+      "dateDetected": "December 01, 2026"
+    }
+  }
+]

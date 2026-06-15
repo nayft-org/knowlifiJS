@@ -1,0 +1,802 @@
+[
+  {
+    "fundingNews": "Climate tech startup DataForge has raised $49M in a Series C round led by Khosla Ventures, with participation from Accel and Founders Fund. The company plans to double its engineering headcount.",
+    "company": "DataForge",
+    "amountUSD": 48751756,
+    "leadInvestor": "Tiger Global",
+    "date": "2026-06-07",
+    "id": "VC-915915"
+  },
+  {
+    "fundingNews": "Climate tech startup BioSync has raised $33M in a Series A round led by Founders Fund, with participation from Founders Fund and ARCH Venture Partners. The company plans to accelerate R&D.",
+    "company": "BioSync",
+    "amountUSD": 32529841,
+    "leadInvestor": "Founders Fund",
+    "date": "2026-03-22",
+    "id": "VC-748865"
+  },
+  {
+    "fundingNews": "Fintech startup NeuroLeap has raised $32M in a Series A round led by ARCH Venture Partners, with participation from ARCH Venture Partners and Khosla Ventures. The company plans to accelerate R&D.",
+    "company": "NeuroLeap",
+    "amountUSD": 32485294,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2025-05-17",
+    "id": "VC-606077"
+  },
+  {
+    "fundingNews": "Biotech startup Helios Grid has raised $145M in a Series A round led by Tiger Global, with participation from Founders Fund and Sequoia Capital. The company plans to expand into European markets.",
+    "company": "Helios Grid",
+    "amountUSD": 145086482,
+    "leadInvestor": "Khosla Ventures",
+    "date": "2025-09-01",
+    "id": "VC-788692"
+  },
+  {
+    "fundingNews": "Biotech startup RouteSense has raised $148M in a Series C round led by ARCH Venture Partners, with participation from ARCH Venture Partners and Khosla Ventures. The company plans to expand into European markets.",
+    "company": "RouteSense",
+    "amountUSD": 148382146,
+    "leadInvestor": "Accel",
+    "date": "2025-07-29",
+    "id": "VC-275878"
+  },
+  {
+    "fundingNews": "AI logistics startup NeuroLeap has raised $104M in a Series A round led by Founders Fund, with participation from Tiger Global and Khosla Ventures. The company plans to double its engineering headcount.",
+    "company": "NeuroLeap",
+    "amountUSD": 104123461,
+    "leadInvestor": "Accel",
+    "date": "2025-09-29",
+    "id": "VC-831794"
+  },
+  {
+    "fundingNews": "Biotech startup NeuroLeap has raised $149M in a Series B round led by ARCH Venture Partners, with participation from ARCH Venture Partners and Tiger Global. The company plans to launch its first commercial product.",
+    "company": "NeuroLeap",
+    "amountUSD": 148668962,
+    "leadInvestor": "Accel",
+    "date": "2026-12-30",
+    "id": "VC-572769"
+  },
+  {
+    "fundingNews": "Climate tech startup QuantumLeap AI has raised $45M in a Series B round led by ARCH Venture Partners, with participation from Tiger Global and Sequoia Capital. The company plans to double its engineering headcount.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 44997272,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2025-08-14",
+    "id": "VC-217129"
+  },
+  {
+    "fundingNews": "Fintech startup NeuroLeap has raised $119M in a Series C round led by ARCH Venture Partners, with participation from Founders Fund and Accel. The company plans to double its engineering headcount.",
+    "company": "NeuroLeap",
+    "amountUSD": 119213136,
+    "leadInvestor": "Accel",
+    "date": "2026-01-31",
+    "id": "VC-618109"
+  },
+  {
+    "fundingNews": "AI logistics startup RouteSense has raised $29M in a Seed round led by Andreessen Horowitz, with participation from Khosla Ventures and Sequoia Capital. The company plans to expand into European markets.",
+    "company": "RouteSense",
+    "amountUSD": 29249943,
+    "leadInvestor": "Tiger Global",
+    "date": "2026-03-20",
+    "id": "VC-591028"
+  },
+  {
+    "fundingNews": "Biotech startup QuantumLeap AI has raised $200M in a Series A round led by Accel, with participation from Founders Fund and Sequoia Capital. The company plans to launch its first commercial product.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 199797975,
+    "leadInvestor": "Accel",
+    "date": "2026-06-04",
+    "id": "VC-516260"
+  },
+  {
+    "fundingNews": "Fintech startup CarbonLoop has raised $47M in a Seed round led by Accel, with participation from Tiger Global and Sequoia Capital. The company plans to double its engineering headcount.",
+    "company": "CarbonLoop",
+    "amountUSD": 47442106,
+    "leadInvestor": "Accel",
+    "date": "2025-02-11",
+    "id": "VC-744655"
+  },
+  {
+    "fundingNews": "Fintech startup CarbonLoop has raised $24M in a Series C round led by Accel, with participation from ARCH Venture Partners and Tiger Global. The company plans to expand into European markets.",
+    "company": "CarbonLoop",
+    "amountUSD": 24459823,
+    "leadInvestor": "Founders Fund",
+    "date": "2026-11-21",
+    "id": "VC-112504"
+  },
+  {
+    "fundingNews": "AI logistics startup PixelMint has raised $55M in a Series C round led by Tiger Global, with participation from Sequoia Capital and Sequoia Capital. The company plans to launch its first commercial product.",
+    "company": "PixelMint",
+    "amountUSD": 54985493,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2026-04-04",
+    "id": "VC-438010"
+  },
+  {
+    "fundingNews": "Cybersecurity startup PixelMint has raised $3M in a Series C round led by Khosla Ventures, with participation from Founders Fund and Accel. The company plans to launch its first commercial product.",
+    "company": "PixelMint",
+    "amountUSD": 2705661,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2026-05-17",
+    "id": "VC-568274"
+  },
+  {
+    "fundingNews": "Fintech startup RouteSense has raised $64M in a Series C round led by Andreessen Horowitz, with participation from Andreessen Horowitz and Khosla Ventures. The company plans to accelerate R&D.",
+    "company": "RouteSense",
+    "amountUSD": 64460870,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2025-01-08",
+    "id": "VC-686292"
+  },
+  {
+    "fundingNews": "Fintech startup DataForge has raised $8M in a Seed round led by Founders Fund, with participation from ARCH Venture Partners and Founders Fund. The company plans to expand into European markets.",
+    "company": "DataForge",
+    "amountUSD": 8360970,
+    "leadInvestor": "Founders Fund",
+    "date": "2026-06-07",
+    "id": "VC-343576"
+  },
+  {
+    "fundingNews": "AI logistics startup PixelMint has raised $90M in a Series A round led by Andreessen Horowitz, with participation from Accel and Andreessen Horowitz. The company plans to double its engineering headcount.",
+    "company": "PixelMint",
+    "amountUSD": 89959073,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2026-10-19",
+    "id": "VC-723842"
+  },
+  {
+    "fundingNews": "Biotech startup BioSync has raised $67M in a Series B round led by Khosla Ventures, with participation from Sequoia Capital and Sequoia Capital. The company plans to double its engineering headcount.",
+    "company": "BioSync",
+    "amountUSD": 67061944,
+    "leadInvestor": "Accel",
+    "date": "2025-01-12",
+    "id": "VC-478542"
+  },
+  {
+    "fundingNews": "Biotech startup NeuroLeap has raised $26M in a Series A round led by Tiger Global, with participation from Accel and Founders Fund. The company plans to expand into European markets.",
+    "company": "NeuroLeap",
+    "amountUSD": 26156748,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2025-07-20",
+    "id": "VC-991113"
+  },
+  {
+    "fundingNews": "AI logistics startup QuantumLeap AI has raised $145M in a Series A round led by Khosla Ventures, with participation from Khosla Ventures and Sequoia Capital. The company plans to launch its first commercial product.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 145388419,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2025-07-03",
+    "id": "VC-417560"
+  },
+  {
+    "fundingNews": "Climate tech startup RouteSense has raised $110M in a Series A round led by Sequoia Capital, with participation from ARCH Venture Partners and Andreessen Horowitz. The company plans to launch its first commercial product.",
+    "company": "RouteSense",
+    "amountUSD": 109704291,
+    "leadInvestor": "Tiger Global",
+    "date": "2026-05-02",
+    "id": "VC-940928"
+  },
+  {
+    "fundingNews": "AI logistics startup NeuroLeap has raised $195M in a Seed round led by Sequoia Capital, with participation from ARCH Venture Partners and Andreessen Horowitz. The company plans to launch its first commercial product.",
+    "company": "NeuroLeap",
+    "amountUSD": 195009181,
+    "leadInvestor": "Khosla Ventures",
+    "date": "2025-12-27",
+    "id": "VC-951440"
+  },
+  {
+    "fundingNews": "Fintech startup BioSync has raised $154M in a Seed round led by Accel, with participation from ARCH Venture Partners and ARCH Venture Partners. The company plans to expand into European markets.",
+    "company": "BioSync",
+    "amountUSD": 154133199,
+    "leadInvestor": "Accel",
+    "date": "2025-09-18",
+    "id": "VC-969750"
+  },
+  {
+    "fundingNews": "Cybersecurity startup RouteSense has raised $122M in a Series A round led by Founders Fund, with participation from ARCH Venture Partners and Founders Fund. The company plans to expand into European markets.",
+    "company": "RouteSense",
+    "amountUSD": 122213717,
+    "leadInvestor": "Accel",
+    "date": "2026-07-10",
+    "id": "VC-789589"
+  },
+  {
+    "fundingNews": "AI logistics startup NeuroLeap has raised $157M in a Series A round led by Sequoia Capital, with participation from Tiger Global and Tiger Global. The company plans to launch its first commercial product.",
+    "company": "NeuroLeap",
+    "amountUSD": 157034696,
+    "leadInvestor": "Tiger Global",
+    "date": "2025-12-10",
+    "id": "VC-832641"
+  },
+  {
+    "fundingNews": "Fintech startup QuantumLeap AI has raised $136M in a Seed round led by Andreessen Horowitz, with participation from Andreessen Horowitz and Sequoia Capital. The company plans to launch its first commercial product.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 136176807,
+    "leadInvestor": "Accel",
+    "date": "2025-10-02",
+    "id": "VC-691915"
+  },
+  {
+    "fundingNews": "AI logistics startup QuantumLeap AI has raised $10M in a Seed round led by Sequoia Capital, with participation from Khosla Ventures and Accel. The company plans to expand into European markets.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 9781255,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2026-03-09",
+    "id": "VC-421308"
+  },
+  {
+    "fundingNews": "Fintech startup PixelMint has raised $22M in a Seed round led by Tiger Global, with participation from Tiger Global and Sequoia Capital. The company plans to double its engineering headcount.",
+    "company": "PixelMint",
+    "amountUSD": 22159882,
+    "leadInvestor": "Accel",
+    "date": "2026-11-13",
+    "id": "VC-315624"
+  },
+  {
+    "fundingNews": "Climate tech startup RouteSense has raised $70M in a Series B round led by Founders Fund, with participation from Andreessen Horowitz and Khosla Ventures. The company plans to double its engineering headcount.",
+    "company": "RouteSense",
+    "amountUSD": 69533678,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2026-04-17",
+    "id": "VC-789038"
+  },
+  {
+    "fundingNews": "Biotech startup Helios Grid has raised $89M in a Series B round led by Sequoia Capital, with participation from Khosla Ventures and Founders Fund. The company plans to double its engineering headcount.",
+    "company": "Helios Grid",
+    "amountUSD": 88596019,
+    "leadInvestor": "Khosla Ventures",
+    "date": "2025-10-02",
+    "id": "VC-649594"
+  },
+  {
+    "fundingNews": "Climate tech startup BioSync has raised $65M in a Seed round led by Accel, with participation from Andreessen Horowitz and Accel. The company plans to double its engineering headcount.",
+    "company": "BioSync",
+    "amountUSD": 65275719,
+    "leadInvestor": "Accel",
+    "date": "2026-10-06",
+    "id": "VC-859959"
+  },
+  {
+    "fundingNews": "Fintech startup PixelMint has raised $190M in a Series A round led by Accel, with participation from ARCH Venture Partners and Founders Fund. The company plans to expand into European markets.",
+    "company": "PixelMint",
+    "amountUSD": 190062479,
+    "leadInvestor": "Tiger Global",
+    "date": "2026-09-20",
+    "id": "VC-354466"
+  },
+  {
+    "fundingNews": "Fintech startup QuantumLeap AI has raised $181M in a Series B round led by ARCH Venture Partners, with participation from Khosla Ventures and Tiger Global. The company plans to launch its first commercial product.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 180772163,
+    "leadInvestor": "Tiger Global",
+    "date": "2026-01-29",
+    "id": "VC-400083"
+  },
+  {
+    "fundingNews": "Biotech startup CarbonLoop has raised $74M in a Seed round led by Accel, with participation from Khosla Ventures and Khosla Ventures. The company plans to double its engineering headcount.",
+    "company": "CarbonLoop",
+    "amountUSD": 73556070,
+    "leadInvestor": "Founders Fund",
+    "date": "2026-02-07",
+    "id": "VC-934733"
+  },
+  {
+    "fundingNews": "Biotech startup PixelMint has raised $37M in a Series A round led by Khosla Ventures, with participation from ARCH Venture Partners and Khosla Ventures. The company plans to accelerate R&D.",
+    "company": "PixelMint",
+    "amountUSD": 37130351,
+    "leadInvestor": "ARCH Venture Partners",
+    "date": "2026-04-10",
+    "id": "VC-524947"
+  },
+  {
+    "fundingNews": "Fintech startup Helios Grid has raised $44M in a Series B round led by Founders Fund, with participation from Tiger Global and Accel. The company plans to double its engineering headcount.",
+    "company": "Helios Grid",
+    "amountUSD": 43747323,
+    "leadInvestor": "Tiger Global",
+    "date": "2025-11-16",
+    "id": "VC-103117"
+  },
+  {
+    "fundingNews": "Biotech startup QuantumLeap AI has raised $171M in a Series A round led by Tiger Global, with participation from Sequoia Capital and Andreessen Horowitz. The company plans to accelerate R&D.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 171320688,
+    "leadInvestor": "Accel",
+    "date": "2025-09-09",
+    "id": "VC-383293"
+  },
+  {
+    "fundingNews": "Climate tech startup RouteSense has raised $33M in a Series B round led by Sequoia Capital, with participation from Founders Fund and Andreessen Horowitz. The company plans to double its engineering headcount.",
+    "company": "RouteSense",
+    "amountUSD": 33323977,
+    "leadInvestor": "Founders Fund",
+    "date": "2026-12-07",
+    "id": "VC-460048"
+  },
+  {
+    "fundingNews": "Biotech startup Helios Grid has raised $114M in a Seed round led by Accel, with participation from Tiger Global and Tiger Global. The company plans to accelerate R&D.",
+    "company": "Helios Grid",
+    "amountUSD": 113562405,
+    "leadInvestor": "Accel",
+    "date": "2025-08-11",
+    "id": "VC-304428"
+  },
+  {
+    "fundingNews": "AI logistics startup PixelMint has raised $125M in a Series C round led by Founders Fund, with participation from Founders Fund and Founders Fund. The company plans to launch its first commercial product.",
+    "company": "PixelMint",
+    "amountUSD": 125311218,
+    "leadInvestor": "Tiger Global",
+    "date": "2025-05-01",
+    "id": "VC-876152"
+  },
+  {
+    "fundingNews": "Climate tech startup CarbonLoop has raised $57M in a Series C round led by Accel, with participation from Sequoia Capital and Sequoia Capital. The company plans to expand into European markets.",
+    "company": "CarbonLoop",
+    "amountUSD": 56595952,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2025-12-14",
+    "id": "VC-378017"
+  },
+  {
+    "fundingNews": "Cybersecurity startup CarbonLoop has raised $81M in a Series C round led by Andreessen Horowitz, with participation from ARCH Venture Partners and Founders Fund. The company plans to double its engineering headcount.",
+    "company": "CarbonLoop",
+    "amountUSD": 80659053,
+    "leadInvestor": "Tiger Global",
+    "date": "2025-03-24",
+    "id": "VC-762465"
+  },
+  {
+    "fundingNews": "Climate tech startup CarbonLoop has raised $50M in a Seed round led by Accel, with participation from Khosla Ventures and Sequoia Capital. The company plans to launch its first commercial product.",
+    "company": "CarbonLoop",
+    "amountUSD": 50219551,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2025-06-15",
+    "id": "VC-754353"
+  },
+  {
+    "fundingNews": "Fintech startup NeuroLeap has raised $35M in a Series C round led by Tiger Global, with participation from Andreessen Horowitz and ARCH Venture Partners. The company plans to double its engineering headcount.",
+    "company": "NeuroLeap",
+    "amountUSD": 35021961,
+    "leadInvestor": "Founders Fund",
+    "date": "2026-11-08",
+    "id": "VC-506213"
+  },
+  {
+    "fundingNews": "Cybersecurity startup CarbonLoop has raised $50M in a Seed round led by Accel, with participation from Founders Fund and Andreessen Horowitz. The company plans to double its engineering headcount.",
+    "company": "CarbonLoop",
+    "amountUSD": 49790480,
+    "leadInvestor": "Founders Fund",
+    "date": "2025-08-08",
+    "id": "VC-783476"
+  },
+  {
+    "fundingNews": "Cybersecurity startup BioSync has raised $103M in a Series A round led by Founders Fund, with participation from Accel and Tiger Global. The company plans to expand into European markets.",
+    "company": "BioSync",
+    "amountUSD": 102571272,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2026-04-21",
+    "id": "VC-431438"
+  },
+  {
+    "fundingNews": "Climate tech startup NeuroLeap has raised $72M in a Series A round led by Tiger Global, with participation from Khosla Ventures and Accel. The company plans to launch its first commercial product.",
+    "company": "NeuroLeap",
+    "amountUSD": 72085966,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2026-08-06",
+    "id": "VC-286040"
+  },
+  {
+    "fundingNews": "Climate tech startup DataForge has raised $15M in a Seed round led by Tiger Global, with participation from Khosla Ventures and Accel. The company plans to launch its first commercial product.",
+    "company": "DataForge",
+    "amountUSD": 15077280,
+    "leadInvestor": "Founders Fund",
+    "date": "2025-07-21",
+    "id": "VC-179922"
+  },
+  {
+    "fundingNews": "Cybersecurity startup RouteSense has raised $196M in a Series A round led by Accel, with participation from Founders Fund and Andreessen Horowitz. The company plans to launch its first commercial product.",
+    "company": "RouteSense",
+    "amountUSD": 196405815,
+    "leadInvestor": "Accel",
+    "date": "2026-05-05",
+    "id": "VC-661064"
+  },
+  {
+    "fundingNews": "Climate tech startup QuantumLeap AI has raised $47M in a Series B round led by ARCH Venture Partners, with participation from Sequoia Capital and Tiger Global. The company plans to expand into European markets.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 47094772,
+    "leadInvestor": "Founders Fund",
+    "date": "2026-10-10",
+    "id": "VC-535958"
+  },
+  {
+    "fundingNews": "Fintech startup RouteSense has raised $116M in a Seed round led by Sequoia Capital, with participation from ARCH Venture Partners and Sequoia Capital. The company plans to accelerate R&D.",
+    "company": "RouteSense",
+    "amountUSD": 116292763,
+    "leadInvestor": "Tiger Global",
+    "date": "2026-09-02",
+    "id": "VC-757095"
+  },
+  {
+    "fundingNews": "Fintech startup QuantumLeap AI has raised $67M in a Series C round led by Khosla Ventures, with participation from Sequoia Capital and Tiger Global. The company plans to double its engineering headcount.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 67054143,
+    "leadInvestor": "Tiger Global",
+    "date": "2025-03-07",
+    "id": "VC-644077"
+  },
+  {
+    "fundingNews": "AI logistics startup BioSync has raised $162M in a Seed round led by Founders Fund, with participation from Sequoia Capital and Andreessen Horowitz. The company plans to expand into European markets.",
+    "company": "BioSync",
+    "amountUSD": 162449584,
+    "leadInvestor": "Tiger Global",
+    "date": "2025-09-30",
+    "id": "VC-559035"
+  },
+  {
+    "fundingNews": "Cybersecurity startup NeuroLeap has raised $96M in a Series A round led by Sequoia Capital, with participation from Sequoia Capital and Accel. The company plans to launch its first commercial product.",
+    "company": "NeuroLeap",
+    "amountUSD": 95951408,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2025-05-23",
+    "id": "VC-862469"
+  },
+  {
+    "fundingNews": "Fintech startup DataForge has raised $24M in a Series A round led by Sequoia Capital, with participation from Founders Fund and Tiger Global. The company plans to expand into European markets.",
+    "company": "DataForge",
+    "amountUSD": 23849746,
+    "leadInvestor": "Accel",
+    "date": "2026-05-08",
+    "id": "VC-273075"
+  },
+  {
+    "fundingNews": "Biotech startup QuantumLeap AI has raised $139M in a Series B round led by Sequoia Capital, with participation from Accel and Sequoia Capital. The company plans to accelerate R&D.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 139287942,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2025-09-28",
+    "id": "VC-883844"
+  },
+  {
+    "fundingNews": "Climate tech startup CarbonLoop has raised $40M in a Series A round led by Tiger Global, with participation from Andreessen Horowitz and Khosla Ventures. The company plans to accelerate R&D.",
+    "company": "CarbonLoop",
+    "amountUSD": 39852063,
+    "leadInvestor": "Tiger Global",
+    "date": "2026-01-25",
+    "id": "VC-747900"
+  },
+  {
+    "fundingNews": "Climate tech startup BioSync has raised $138M in a Series B round led by Sequoia Capital, with participation from Sequoia Capital and ARCH Venture Partners. The company plans to expand into European markets.",
+    "company": "BioSync",
+    "amountUSD": 137628344,
+    "leadInvestor": "Founders Fund",
+    "date": "2025-03-28",
+    "id": "VC-391781"
+  },
+  {
+    "fundingNews": "Climate tech startup CarbonLoop has raised $39M in a Seed round led by Sequoia Capital, with participation from ARCH Venture Partners and Andreessen Horowitz. The company plans to double its engineering headcount.",
+    "company": "CarbonLoop",
+    "amountUSD": 38618608,
+    "leadInvestor": "Tiger Global",
+    "date": "2026-05-16",
+    "id": "VC-277817"
+  },
+  {
+    "fundingNews": "Cybersecurity startup DataForge has raised $191M in a Seed round led by Sequoia Capital, with participation from ARCH Venture Partners and Founders Fund. The company plans to launch its first commercial product.",
+    "company": "DataForge",
+    "amountUSD": 191396401,
+    "leadInvestor": "Accel",
+    "date": "2026-06-16",
+    "id": "VC-838858"
+  },
+  {
+    "fundingNews": "Cybersecurity startup PixelMint has raised $163M in a Series C round led by Andreessen Horowitz, with participation from Founders Fund and ARCH Venture Partners. The company plans to accelerate R&D.",
+    "company": "PixelMint",
+    "amountUSD": 162785940,
+    "leadInvestor": "ARCH Venture Partners",
+    "date": "2026-03-24",
+    "id": "VC-323703"
+  },
+  {
+    "fundingNews": "Cybersecurity startup BioSync has raised $191M in a Series B round led by Khosla Ventures, with participation from Accel and Sequoia Capital. The company plans to launch its first commercial product.",
+    "company": "BioSync",
+    "amountUSD": 190529639,
+    "leadInvestor": "Founders Fund",
+    "date": "2026-05-26",
+    "id": "VC-601072"
+  },
+  {
+    "fundingNews": "Cybersecurity startup BioSync has raised $179M in a Series B round led by Andreessen Horowitz, with participation from Andreessen Horowitz and Andreessen Horowitz. The company plans to expand into European markets.",
+    "company": "BioSync",
+    "amountUSD": 179188180,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2025-11-16",
+    "id": "VC-854860"
+  },
+  {
+    "fundingNews": "Climate tech startup NeuroLeap has raised $13M in a Series B round led by Khosla Ventures, with participation from Founders Fund and ARCH Venture Partners. The company plans to expand into European markets.",
+    "company": "NeuroLeap",
+    "amountUSD": 12834374,
+    "leadInvestor": "Founders Fund",
+    "date": "2025-01-05",
+    "id": "VC-909375"
+  },
+  {
+    "fundingNews": "Cybersecurity startup CarbonLoop has raised $64M in a Series A round led by Accel, with participation from Founders Fund and Tiger Global. The company plans to accelerate R&D.",
+    "company": "CarbonLoop",
+    "amountUSD": 63709404,
+    "leadInvestor": "ARCH Venture Partners",
+    "date": "2025-01-27",
+    "id": "VC-239846"
+  },
+  {
+    "fundingNews": "Fintech startup PixelMint has raised $150M in a Seed round led by Andreessen Horowitz, with participation from ARCH Venture Partners and Sequoia Capital. The company plans to accelerate R&D.",
+    "company": "PixelMint",
+    "amountUSD": 150052532,
+    "leadInvestor": "Accel",
+    "date": "2026-01-01",
+    "id": "VC-422179"
+  },
+  {
+    "fundingNews": "AI logistics startup BioSync has raised $107M in a Seed round led by Founders Fund, with participation from Tiger Global and Sequoia Capital. The company plans to double its engineering headcount.",
+    "company": "BioSync",
+    "amountUSD": 107440321,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2025-02-28",
+    "id": "VC-192906"
+  },
+  {
+    "fundingNews": "Fintech startup CarbonLoop has raised $37M in a Series B round led by ARCH Venture Partners, with participation from Accel and Andreessen Horowitz. The company plans to launch its first commercial product.",
+    "company": "CarbonLoop",
+    "amountUSD": 36770608,
+    "leadInvestor": "Tiger Global",
+    "date": "2026-11-03",
+    "id": "VC-399591"
+  },
+  {
+    "fundingNews": "AI logistics startup NeuroLeap has raised $143M in a Series B round led by Tiger Global, with participation from Founders Fund and Founders Fund. The company plans to launch its first commercial product.",
+    "company": "NeuroLeap",
+    "amountUSD": 143303610,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2026-05-29",
+    "id": "VC-465994"
+  },
+  {
+    "fundingNews": "Fintech startup DataForge has raised $88M in a Series C round led by Accel, with participation from Founders Fund and Accel. The company plans to launch its first commercial product.",
+    "company": "DataForge",
+    "amountUSD": 88342351,
+    "leadInvestor": "ARCH Venture Partners",
+    "date": "2025-09-08",
+    "id": "VC-593490"
+  },
+  {
+    "fundingNews": "Cybersecurity startup BioSync has raised $198M in a Series C round led by Sequoia Capital, with participation from Tiger Global and Andreessen Horowitz. The company plans to accelerate R&D.",
+    "company": "BioSync",
+    "amountUSD": 197929996,
+    "leadInvestor": "ARCH Venture Partners",
+    "date": "2026-01-07",
+    "id": "VC-911011"
+  },
+  {
+    "fundingNews": "Biotech startup PixelMint has raised $125M in a Seed round led by Tiger Global, with participation from Founders Fund and Khosla Ventures. The company plans to launch its first commercial product.",
+    "company": "PixelMint",
+    "amountUSD": 125144066,
+    "leadInvestor": "ARCH Venture Partners",
+    "date": "2025-06-08",
+    "id": "VC-446300"
+  },
+  {
+    "fundingNews": "Biotech startup NeuroLeap has raised $48M in a Series C round led by Tiger Global, with participation from ARCH Venture Partners and Khosla Ventures. The company plans to launch its first commercial product.",
+    "company": "NeuroLeap",
+    "amountUSD": 47758415,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2026-04-14",
+    "id": "VC-931635"
+  },
+  {
+    "fundingNews": "Fintech startup RouteSense has raised $24M in a Series C round led by Tiger Global, with participation from Accel and Tiger Global. The company plans to double its engineering headcount.",
+    "company": "RouteSense",
+    "amountUSD": 24089822,
+    "leadInvestor": "Tiger Global",
+    "date": "2026-05-07",
+    "id": "VC-717599"
+  },
+  {
+    "fundingNews": "Climate tech startup Helios Grid has raised $169M in a Seed round led by Founders Fund, with participation from Accel and Accel. The company plans to accelerate R&D.",
+    "company": "Helios Grid",
+    "amountUSD": 168742862,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2025-09-18",
+    "id": "VC-811609"
+  },
+  {
+    "fundingNews": "AI logistics startup RouteSense has raised $40M in a Series B round led by ARCH Venture Partners, with participation from Khosla Ventures and Founders Fund. The company plans to launch its first commercial product.",
+    "company": "RouteSense",
+    "amountUSD": 40173976,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2026-03-25",
+    "id": "VC-100966"
+  },
+  {
+    "fundingNews": "Climate tech startup RouteSense has raised $152M in a Series A round led by Founders Fund, with participation from Khosla Ventures and ARCH Venture Partners. The company plans to expand into European markets.",
+    "company": "RouteSense",
+    "amountUSD": 152396506,
+    "leadInvestor": "Accel",
+    "date": "2025-10-17",
+    "id": "VC-250472"
+  },
+  {
+    "fundingNews": "Climate tech startup QuantumLeap AI has raised $153M in a Seed round led by Founders Fund, with participation from Accel and Tiger Global. The company plans to launch its first commercial product.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 153459840,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2026-12-26",
+    "id": "VC-311514"
+  },
+  {
+    "fundingNews": "Biotech startup BioSync has raised $103M in a Series C round led by Accel, with participation from Khosla Ventures and Founders Fund. The company plans to accelerate R&D.",
+    "company": "BioSync",
+    "amountUSD": 102694451,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2025-11-16",
+    "id": "VC-237196"
+  },
+  {
+    "fundingNews": "AI logistics startup QuantumLeap AI has raised $47M in a Series C round led by Sequoia Capital, with participation from Khosla Ventures and Founders Fund. The company plans to double its engineering headcount.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 46984138,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2026-02-12",
+    "id": "VC-929007"
+  },
+  {
+    "fundingNews": "Climate tech startup DataForge has raised $57M in a Seed round led by Sequoia Capital, with participation from Sequoia Capital and Khosla Ventures. The company plans to accelerate R&D.",
+    "company": "DataForge",
+    "amountUSD": 56893203,
+    "leadInvestor": "Khosla Ventures",
+    "date": "2026-05-23",
+    "id": "VC-298029"
+  },
+  {
+    "fundingNews": "Cybersecurity startup BioSync has raised $41M in a Series B round led by ARCH Venture Partners, with participation from Andreessen Horowitz and Founders Fund. The company plans to double its engineering headcount.",
+    "company": "BioSync",
+    "amountUSD": 40634043,
+    "leadInvestor": "ARCH Venture Partners",
+    "date": "2025-08-12",
+    "id": "VC-825135"
+  },
+  {
+    "fundingNews": "AI logistics startup RouteSense has raised $79M in a Series A round led by Andreessen Horowitz, with participation from Sequoia Capital and Tiger Global. The company plans to accelerate R&D.",
+    "company": "RouteSense",
+    "amountUSD": 79002161,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2025-09-09",
+    "id": "VC-312160"
+  },
+  {
+    "fundingNews": "Cybersecurity startup DataForge has raised $18M in a Series C round led by Founders Fund, with participation from Founders Fund and Sequoia Capital. The company plans to launch its first commercial product.",
+    "company": "DataForge",
+    "amountUSD": 18416255,
+    "leadInvestor": "Accel",
+    "date": "2026-03-06",
+    "id": "VC-784396"
+  },
+  {
+    "fundingNews": "Biotech startup QuantumLeap AI has raised $17M in a Series A round led by ARCH Venture Partners, with participation from Khosla Ventures and Accel. The company plans to expand into European markets.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 16554983,
+    "leadInvestor": "Accel",
+    "date": "2026-04-28",
+    "id": "VC-680203"
+  },
+  {
+    "fundingNews": "Biotech startup RouteSense has raised $198M in a Series A round led by Sequoia Capital, with participation from Khosla Ventures and Accel. The company plans to accelerate R&D.",
+    "company": "RouteSense",
+    "amountUSD": 198269601,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2026-02-28",
+    "id": "VC-622894"
+  },
+  {
+    "fundingNews": "Fintech startup BioSync has raised $126M in a Series B round led by Tiger Global, with participation from Andreessen Horowitz and Founders Fund. The company plans to accelerate R&D.",
+    "company": "BioSync",
+    "amountUSD": 126494263,
+    "leadInvestor": "Andreessen Horowitz",
+    "date": "2025-11-15",
+    "id": "VC-474426"
+  },
+  {
+    "fundingNews": "Climate tech startup PixelMint has raised $82M in a Series A round led by Accel, with participation from Founders Fund and Khosla Ventures. The company plans to expand into European markets.",
+    "company": "PixelMint",
+    "amountUSD": 82207224,
+    "leadInvestor": "Khosla Ventures",
+    "date": "2025-12-05",
+    "id": "VC-945071"
+  },
+  {
+    "fundingNews": "Climate tech startup CarbonLoop has raised $56M in a Series A round led by Sequoia Capital, with participation from Sequoia Capital and Accel. The company plans to accelerate R&D.",
+    "company": "CarbonLoop",
+    "amountUSD": 56235332,
+    "leadInvestor": "Khosla Ventures",
+    "date": "2025-07-29",
+    "id": "VC-702090"
+  },
+  {
+    "fundingNews": "Biotech startup PixelMint has raised $102M in a Series B round led by Tiger Global, with participation from Sequoia Capital and Khosla Ventures. The company plans to double its engineering headcount.",
+    "company": "PixelMint",
+    "amountUSD": 101714058,
+    "leadInvestor": "Accel",
+    "date": "2026-12-09",
+    "id": "VC-361608"
+  },
+  {
+    "fundingNews": "AI logistics startup DataForge has raised $177M in a Series B round led by Founders Fund, with participation from ARCH Venture Partners and ARCH Venture Partners. The company plans to expand into European markets.",
+    "company": "DataForge",
+    "amountUSD": 177234970,
+    "leadInvestor": "Founders Fund",
+    "date": "2026-11-02",
+    "id": "VC-645282"
+  },
+  {
+    "fundingNews": "AI logistics startup PixelMint has raised $92M in a Seed round led by Sequoia Capital, with participation from Accel and Andreessen Horowitz. The company plans to launch its first commercial product.",
+    "company": "PixelMint",
+    "amountUSD": 92291264,
+    "leadInvestor": "Sequoia Capital",
+    "date": "2026-03-19",
+    "id": "VC-245347"
+  },
+  {
+    "fundingNews": "Fintech startup QuantumLeap AI has raised $6M in a Seed round led by Founders Fund, with participation from ARCH Venture Partners and Sequoia Capital. The company plans to launch its first commercial product.",
+    "company": "QuantumLeap AI",
+    "amountUSD": 5813325,
+    "leadInvestor": "ARCH Venture Partners",
+    "date": "2025-05-07",
+    "id": "VC-882604"
+  },
+  {
+    "fundingNews": "Cybersecurity startup CarbonLoop has raised $84M in a Seed round led by Andreessen Horowitz, with participation from Accel and Sequoia Capital. The company plans to accelerate R&D.",
+    "company": "CarbonLoop",
+    "amountUSD": 84063310,
+    "leadInvestor": "Founders Fund",
+    "date": "2026-07-30",
+    "id": "VC-356569"
+  },
+  {
+    "fundingNews": "Biotech startup CarbonLoop has raised $179M in a Seed round led by ARCH Venture Partners, with participation from Tiger Global and Khosla Ventures. The company plans to accelerate R&D.",
+    "company": "CarbonLoop",
+    "amountUSD": 179409674,
+    "leadInvestor": "Accel",
+    "date": "2025-02-25",
+    "id": "VC-282729"
+  },
+  {
+    "fundingNews": "Fintech startup CarbonLoop has raised $16M in a Series C round led by Tiger Global, with participation from Andreessen Horowitz and Accel. The company plans to launch its first commercial product.",
+    "company": "CarbonLoop",
+    "amountUSD": 16409641,
+    "leadInvestor": "Accel",
+    "date": "2026-11-14",
+    "id": "VC-135208"
+  },
+  {
+    "fundingNews": "Climate tech startup Helios Grid has raised $63M in a Series B round led by Andreessen Horowitz, with participation from Andreessen Horowitz and Tiger Global. The company plans to expand into European markets.",
+    "company": "Helios Grid",
+    "amountUSD": 63442138,
+    "leadInvestor": "Accel",
+    "date": "2026-01-19",
+    "id": "VC-672730"
+  },
+  {
+    "fundingNews": "Climate tech startup Helios Grid has raised $146M in a Series A round led by Khosla Ventures, with participation from ARCH Venture Partners and Tiger Global. The company plans to launch its first commercial product.",
+    "company": "Helios Grid",
+    "amountUSD": 146153314,
+    "leadInvestor": "Tiger Global",
+    "date": "2026-09-10",
+    "id": "VC-475638"
+  },
+  {
+    "fundingNews": "Climate tech startup NeuroLeap has raised $105M in a Series A round led by ARCH Venture Partners, with participation from ARCH Venture Partners and ARCH Venture Partners. The company plans to launch its first commercial product.",
+    "company": "NeuroLeap",
+    "amountUSD": 105104196,
+    "leadInvestor": "Founders Fund",
+    "date": "2026-02-08",
+    "id": "VC-788716"
+  }
+]

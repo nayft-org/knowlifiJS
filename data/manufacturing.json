@@ -1,0 +1,1088 @@
+[
+  {
+    "factoryUpdate": {
+      "site": "TechGiant Corp Plant 12, Dubai",
+      "manufacturer": "TechGiant Corp",
+      "summary": "The plant paused operations due to a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 5,
+      "resumedOn": "2026-08-12",
+      "affectedLines": [
+        "A1",
+        "A3",
+        "C1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Tidewater Shipping Plant 9, Manchester",
+      "manufacturer": "Tidewater Shipping",
+      "summary": "The plant paused operations due to quality control upgrades. The facility will create 622 new jobs.",
+      "downtimeDays": 18,
+      "resumedOn": "2026-06-11",
+      "affectedLines": [
+        "B1",
+        "A2",
+        "B2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Vertex Holdings Plant 1, Sydney",
+      "manufacturer": "Vertex Holdings",
+      "summary": "The plant paused operations due to a supply shortage. The facility will create 1034 new jobs.",
+      "resumedOn": "2025-08-25"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Lumina Pharma Plant 2, Seoul",
+      "manufacturer": "Lumina Pharma",
+      "summary": "The plant resumed full production after a shutdown caused by quality control upgrades. Investigations are ongoing.",
+      "resumedOn": "2025-03-29",
+      "affectedLines": [
+        "A3",
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Lumina Pharma Plant 12, Sydney",
+      "manufacturer": "Lumina Pharma",
+      "summary": "The plant opened a new production line for quality control upgrades. Investigations are ongoing.",
+      "downtimeDays": 21,
+      "resumedOn": "2025-07-22",
+      "affectedLines": [
+        "A2",
+        "A3"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Northgate Retail Plant 7, Lafayette",
+      "manufacturer": "Northgate Retail",
+      "summary": "The plant received certification for a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 4,
+      "resumedOn": "2026-06-25",
+      "affectedLines": [
+        "A3",
+        "C1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Helios Energy Plant 12, Austin",
+      "manufacturer": "Helios Energy",
+      "summary": "The plant opened a new production line for a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2026-12-04"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Nexora Inc. Plant 4, Tokyo",
+      "manufacturer": "Nexora Inc.",
+      "summary": "The plant resumed full production after a shutdown caused by a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2025-09-12",
+      "affectedLines": [
+        "C1",
+        "B1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Lumina Pharma Plant 2, Lisbon",
+      "manufacturer": "Lumina Pharma",
+      "summary": "The plant resumed full production after a shutdown caused by a robotics software malfunction. Investigations are ongoing.",
+      "resumedOn": "2026-08-05",
+      "affectedLines": [
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Marlow & Co. Plant 1, Austin",
+      "manufacturer": "Marlow & Co.",
+      "summary": "The plant resumed full production after a shutdown caused by quality control upgrades. Investigations are ongoing.",
+      "downtimeDays": 21,
+      "resumedOn": "2025-08-29",
+      "affectedLines": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Oceanic Carriers Ltd. Plant 8, Seoul",
+      "manufacturer": "Oceanic Carriers Ltd.",
+      "summary": "The plant received certification for a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2025-12-11"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Brandt Automotive AG Plant 9, Cairo",
+      "manufacturer": "Brandt Automotive AG",
+      "summary": "The plant received certification for a supply shortage. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 2,
+      "resumedOn": "2026-09-04",
+      "affectedLines": [
+        "B2",
+        "A3",
+        "A2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Quantix Systems Plant 2, Denver",
+      "manufacturer": "Quantix Systems",
+      "summary": "The plant received certification for a robotics software malfunction. Investigations are ongoing.",
+      "downtimeDays": 29,
+      "resumedOn": "2025-04-05"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Granite Capital Plant 9, Barcelona",
+      "manufacturer": "Granite Capital",
+      "summary": "The plant paused operations due to a new robotics product line. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 21,
+      "resumedOn": "2026-11-12",
+      "affectedLines": [
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Granite Capital Plant 4, Lafayette",
+      "manufacturer": "Granite Capital",
+      "summary": "The plant received certification for quality control upgrades. The facility will create 161 new jobs.",
+      "downtimeDays": 11,
+      "resumedOn": "2026-08-12",
+      "affectedLines": [
+        "B2",
+        "A3",
+        "C1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Apex Pharmaceuticals Plant 5, Manchester",
+      "manufacturer": "Apex Pharmaceuticals",
+      "summary": "The plant received certification for quality control upgrades. Investigations are ongoing.",
+      "downtimeDays": 2,
+      "resumedOn": "2026-07-18"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "RouteSense Plant 1, Barcelona",
+      "manufacturer": "RouteSense",
+      "summary": "The plant resumed full production after a shutdown caused by a new robotics product line. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 21,
+      "resumedOn": "2026-04-03"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Marlow & Co. Plant 3, Lagos",
+      "manufacturer": "Marlow & Co.",
+      "summary": "The plant paused operations due to a robotics software malfunction. The facility will create 1117 new jobs.",
+      "downtimeDays": 23,
+      "resumedOn": "2025-05-20"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Cedarwood Group Plant 7, Stuttgart",
+      "manufacturer": "Cedarwood Group",
+      "summary": "The plant opened a new production line for a new robotics product line. The facility will create 805 new jobs.",
+      "downtimeDays": 1,
+      "resumedOn": "2025-03-31",
+      "affectedLines": [
+        "B2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "NeuroLeap Plant 9, Barcelona",
+      "manufacturer": "NeuroLeap",
+      "summary": "The plant paused operations due to a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 22,
+      "resumedOn": "2025-03-13",
+      "affectedLines": [
+        "A2",
+        "A3",
+        "B2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Stratos Logistics Plant 11, Manchester",
+      "manufacturer": "Stratos Logistics",
+      "summary": "The plant resumed full production after a shutdown caused by a robotics software malfunction. The facility will create 224 new jobs.",
+      "downtimeDays": 20,
+      "resumedOn": "2025-02-26",
+      "affectedLines": [
+        "B1",
+        "C1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Brightline Corp Plant 3, Nairobi",
+      "manufacturer": "Brightline Corp",
+      "summary": "The plant opened a new production line for a new robotics product line. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 1,
+      "resumedOn": "2025-06-29",
+      "affectedLines": [
+        "A2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Oceanic Carriers Ltd. Plant 11, Cairo",
+      "manufacturer": "Oceanic Carriers Ltd.",
+      "summary": "The plant resumed full production after a shutdown caused by a supply shortage. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2025-09-28",
+      "affectedLines": [
+        "C1",
+        "A3",
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Tidewater Shipping Plant 7, Shanghai",
+      "manufacturer": "Tidewater Shipping",
+      "summary": "The plant opened a new production line for a supply shortage. The facility will create 739 new jobs.",
+      "downtimeDays": 24,
+      "resumedOn": "2025-11-09",
+      "affectedLines": [
+        "A2",
+        "C1",
+        "B1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Pinnacle Mutual Plant 11, Stuttgart",
+      "manufacturer": "Pinnacle Mutual",
+      "summary": "The plant received certification for a robotics software malfunction. Investigations are ongoing.",
+      "downtimeDays": 3,
+      "resumedOn": "2025-01-08"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Stratos Logistics Plant 8, Barcelona",
+      "manufacturer": "Stratos Logistics",
+      "summary": "The plant paused operations due to a new robotics product line. Investigations are ongoing.",
+      "downtimeDays": 14,
+      "resumedOn": "2026-02-24"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "RouteSense Plant 11, Barcelona",
+      "manufacturer": "RouteSense",
+      "summary": "The plant received certification for a new robotics product line. The facility will create 907 new jobs.",
+      "resumedOn": "2026-03-05"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Brandt Automotive AG Plant 3, Lafayette",
+      "manufacturer": "Brandt Automotive AG",
+      "summary": "The plant resumed full production after a shutdown caused by quality control upgrades. The facility will create 1910 new jobs.",
+      "resumedOn": "2026-06-07",
+      "affectedLines": [
+        "B2",
+        "A3"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "TechGiant Corp Plant 2, Mumbai",
+      "manufacturer": "TechGiant Corp",
+      "summary": "The plant resumed full production after a shutdown caused by a new robotics product line. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 2,
+      "resumedOn": "2025-04-22"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Helios Energy Plant 3, Denver",
+      "manufacturer": "Helios Energy",
+      "summary": "The plant paused operations due to a supply shortage. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 10,
+      "resumedOn": "2026-03-06"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Helios Energy Plant 2, Shanghai",
+      "manufacturer": "Helios Energy",
+      "summary": "The plant received certification for a supply shortage. Investigations are ongoing.",
+      "downtimeDays": 25,
+      "resumedOn": "2026-01-01",
+      "affectedLines": [
+        "B2",
+        "A2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Marlow & Co. Plant 11, Lafayette",
+      "manufacturer": "Marlow & Co.",
+      "summary": "The plant paused operations due to a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2026-09-20",
+      "affectedLines": [
+        "A2",
+        "B2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Northgate Retail Plant 3, Sao Paulo",
+      "manufacturer": "Northgate Retail",
+      "summary": "The plant opened a new production line for a robotics software malfunction. Investigations are ongoing.",
+      "downtimeDays": 14,
+      "resumedOn": "2025-08-19"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Northgate Retail Plant 9, Mumbai",
+      "manufacturer": "Northgate Retail",
+      "summary": "The plant resumed full production after a shutdown caused by a supply shortage. The facility will create 1301 new jobs.",
+      "downtimeDays": 18,
+      "resumedOn": "2026-02-19",
+      "affectedLines": [
+        "A3",
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Quantix Systems Plant 2, Lagos",
+      "manufacturer": "Quantix Systems",
+      "summary": "The plant opened a new production line for a robotics software malfunction. The facility will create 429 new jobs.",
+      "downtimeDays": 10,
+      "resumedOn": "2025-10-13",
+      "affectedLines": [
+        "C1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Brandt Automotive AG Plant 1, Singapore",
+      "manufacturer": "Brandt Automotive AG",
+      "summary": "The plant received certification for a robotics software malfunction. Investigations are ongoing.",
+      "resumedOn": "2026-03-11",
+      "affectedLines": [
+        "A2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Quantix Systems Plant 12, Sydney",
+      "manufacturer": "Quantix Systems",
+      "summary": "The plant received certification for a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 6,
+      "resumedOn": "2026-12-17",
+      "affectedLines": [
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Ironclad Defense Plant 10, Lisbon",
+      "manufacturer": "Ironclad Defense",
+      "summary": "The plant resumed full production after a shutdown caused by a robotics software malfunction. The facility will create 283 new jobs.",
+      "resumedOn": "2025-08-03",
+      "affectedLines": [
+        "B1",
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "NeuroLeap Plant 12, Toronto",
+      "manufacturer": "NeuroLeap",
+      "summary": "The plant resumed full production after a shutdown caused by quality control upgrades. Investigations are ongoing.",
+      "downtimeDays": 18,
+      "resumedOn": "2025-04-18"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Vantix Corp Plant 1, Sydney",
+      "manufacturer": "Vantix Corp",
+      "summary": "The plant paused operations due to a robotics software malfunction. Investigations are ongoing.",
+      "resumedOn": "2026-10-14"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Oceanic Carriers Ltd. Plant 1, Singapore",
+      "manufacturer": "Oceanic Carriers Ltd.",
+      "summary": "The plant resumed full production after a shutdown caused by a new robotics product line. The facility will create 996 new jobs.",
+      "downtimeDays": 8,
+      "resumedOn": "2025-06-19"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Ironclad Defense Plant 9, Sao Paulo",
+      "manufacturer": "Ironclad Defense",
+      "summary": "The plant resumed full production after a shutdown caused by quality control upgrades. The facility will create 381 new jobs.",
+      "resumedOn": "2025-08-21",
+      "affectedLines": [
+        "A1",
+        "B1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Nexora Inc. Plant 9, Sydney",
+      "manufacturer": "Nexora Inc.",
+      "summary": "The plant resumed full production after a shutdown caused by quality control upgrades. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2026-11-25",
+      "affectedLines": [
+        "B2",
+        "B1",
+        "A3"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "NeuroLeap Plant 2, Nairobi",
+      "manufacturer": "NeuroLeap",
+      "summary": "The plant opened a new production line for quality control upgrades. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 2,
+      "resumedOn": "2026-03-06"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Ironclad Defense Plant 1, Nairobi",
+      "manufacturer": "Ironclad Defense",
+      "summary": "The plant paused operations due to a supply shortage. Investigations are ongoing.",
+      "downtimeDays": 2,
+      "resumedOn": "2026-10-29",
+      "affectedLines": [
+        "C1",
+        "A3"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "NeuroLeap Plant 3, Tokyo",
+      "manufacturer": "NeuroLeap",
+      "summary": "The plant received certification for a new robotics product line. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2026-01-29"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Aurora Biotech Plant 7, Toronto",
+      "manufacturer": "Aurora Biotech",
+      "summary": "The plant resumed full production after a shutdown caused by quality control upgrades. The facility will create 1740 new jobs.",
+      "resumedOn": "2025-03-09",
+      "affectedLines": [
+        "B2",
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Brandt Automotive AG Plant 6, Barcelona",
+      "manufacturer": "Brandt Automotive AG",
+      "summary": "The plant resumed full production after a shutdown caused by a supply shortage. Investigations are ongoing.",
+      "resumedOn": "2025-11-02",
+      "affectedLines": [
+        "B1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Crestview Properties Plant 1, Tokyo",
+      "manufacturer": "Crestview Properties",
+      "summary": "The plant opened a new production line for a supply shortage. Investigations are ongoing.",
+      "resumedOn": "2025-06-10"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Brandt Automotive AG Plant 4, Seoul",
+      "manufacturer": "Brandt Automotive AG",
+      "summary": "The plant opened a new production line for a supply shortage. The facility will create 1209 new jobs.",
+      "downtimeDays": 17,
+      "resumedOn": "2025-01-25"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "RouteSense Plant 7, Lisbon",
+      "manufacturer": "RouteSense",
+      "summary": "The plant resumed full production after a shutdown caused by a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 2,
+      "resumedOn": "2026-01-13",
+      "affectedLines": [
+        "B1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Solace Health Plant 12, Nairobi",
+      "manufacturer": "Solace Health",
+      "summary": "The plant received certification for a supply shortage. Investigations are ongoing.",
+      "downtimeDays": 26,
+      "resumedOn": "2026-11-15",
+      "affectedLines": [
+        "A3",
+        "A2",
+        "C1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Brightline Corp Plant 1, Shanghai",
+      "manufacturer": "Brightline Corp",
+      "summary": "The plant resumed full production after a shutdown caused by a robotics software malfunction. The facility will create 1903 new jobs.",
+      "downtimeDays": 30,
+      "resumedOn": "2025-09-23",
+      "affectedLines": [
+        "B1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Helios Grid Plant 10, Cairo",
+      "manufacturer": "Helios Grid",
+      "summary": "The plant resumed full production after a shutdown caused by a supply shortage. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 18,
+      "resumedOn": "2025-04-24"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Innotech Semiconductor Plant 8, Toronto",
+      "manufacturer": "Innotech Semiconductor",
+      "summary": "The plant paused operations due to a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 19,
+      "resumedOn": "2026-07-31",
+      "affectedLines": [
+        "B2",
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Aurora Biotech Plant 3, Manchester",
+      "manufacturer": "Aurora Biotech",
+      "summary": "The plant resumed full production after a shutdown caused by quality control upgrades. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 24,
+      "resumedOn": "2025-06-07"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "TechGiant Corp Plant 6, Lafayette",
+      "manufacturer": "TechGiant Corp",
+      "summary": "The plant received certification for quality control upgrades. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 2,
+      "resumedOn": "2026-03-29",
+      "affectedLines": [
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Vertex Holdings Plant 9, Sao Paulo",
+      "manufacturer": "Vertex Holdings",
+      "summary": "The plant resumed full production after a shutdown caused by a supply shortage. The facility will create 886 new jobs.",
+      "resumedOn": "2026-06-29",
+      "affectedLines": [
+        "A2",
+        "B1",
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Crestview Properties Plant 6, Stuttgart",
+      "manufacturer": "Crestview Properties",
+      "summary": "The plant opened a new production line for a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 29,
+      "resumedOn": "2025-03-16"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "GlobalBank Plant 3, Manchester",
+      "manufacturer": "GlobalBank",
+      "summary": "The plant resumed full production after a shutdown caused by a new robotics product line. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 11,
+      "resumedOn": "2026-02-08"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Orbital Dynamics Plant 9, Sydney",
+      "manufacturer": "Orbital Dynamics",
+      "summary": "The plant paused operations due to a robotics software malfunction. The facility will create 1018 new jobs.",
+      "downtimeDays": 14,
+      "resumedOn": "2025-01-11"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Helios Energy Plant 8, Rotterdam",
+      "manufacturer": "Helios Energy",
+      "summary": "The plant opened a new production line for a supply shortage. Investigations are ongoing.",
+      "resumedOn": "2026-02-15",
+      "affectedLines": [
+        "B1",
+        "A2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Helios Energy Plant 4, Sydney",
+      "manufacturer": "Helios Energy",
+      "summary": "The plant received certification for quality control upgrades. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2026-12-12",
+      "affectedLines": [
+        "A3"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Oceanic Carriers Ltd. Plant 9, Manchester",
+      "manufacturer": "Oceanic Carriers Ltd.",
+      "summary": "The plant opened a new production line for a new robotics product line. Investigations are ongoing.",
+      "resumedOn": "2025-08-29"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "GlobalBank Plant 9, Lisbon",
+      "manufacturer": "GlobalBank",
+      "summary": "The plant opened a new production line for quality control upgrades. Investigations are ongoing.",
+      "resumedOn": "2025-12-02"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Granite Capital Plant 4, Shanghai",
+      "manufacturer": "Granite Capital",
+      "summary": "The plant received certification for quality control upgrades. Investigations are ongoing.",
+      "resumedOn": "2026-04-20",
+      "affectedLines": [
+        "C1",
+        "A3"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Orbital Dynamics Plant 7, Rotterdam",
+      "manufacturer": "Orbital Dynamics",
+      "summary": "The plant resumed full production after a shutdown caused by a new robotics product line. Investigations are ongoing.",
+      "downtimeDays": 9,
+      "resumedOn": "2025-07-05"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Helios Energy Plant 8, Tokyo",
+      "manufacturer": "Helios Energy",
+      "summary": "The plant opened a new production line for a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2025-05-31"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "TechGiant Corp Plant 8, Dubai",
+      "manufacturer": "TechGiant Corp",
+      "summary": "The plant received certification for quality control upgrades. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 16,
+      "resumedOn": "2025-06-18",
+      "affectedLines": [
+        "A3"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Innotech Semiconductor Plant 9, Dubai",
+      "manufacturer": "Innotech Semiconductor",
+      "summary": "The plant resumed full production after a shutdown caused by a supply shortage. Investigations are ongoing.",
+      "resumedOn": "2025-08-27",
+      "affectedLines": [
+        "A3"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Quantix Systems Plant 7, Seoul",
+      "manufacturer": "Quantix Systems",
+      "summary": "The plant resumed full production after a shutdown caused by a new robotics product line. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 6,
+      "resumedOn": "2025-07-04",
+      "affectedLines": [
+        "B1",
+        "B2",
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Innotech Semiconductor Plant 5, Mumbai",
+      "manufacturer": "Innotech Semiconductor",
+      "summary": "The plant received certification for a supply shortage. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 2,
+      "resumedOn": "2025-01-26",
+      "affectedLines": [
+        "B1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Innotech Semiconductor Plant 1, Tokyo",
+      "manufacturer": "Innotech Semiconductor",
+      "summary": "The plant resumed full production after a shutdown caused by quality control upgrades. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2025-02-10"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Stratos Logistics Plant 10, Tokyo",
+      "manufacturer": "Stratos Logistics",
+      "summary": "The plant opened a new production line for a new robotics product line. The facility will create 946 new jobs.",
+      "downtimeDays": 6,
+      "resumedOn": "2025-10-14"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Brandt Automotive AG Plant 8, Mumbai",
+      "manufacturer": "Brandt Automotive AG",
+      "summary": "The plant paused operations due to quality control upgrades. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2026-07-07",
+      "affectedLines": [
+        "B2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Marlow & Co. Plant 6, Lafayette",
+      "manufacturer": "Marlow & Co.",
+      "summary": "The plant resumed full production after a shutdown caused by a new robotics product line. The facility will create 1904 new jobs.",
+      "resumedOn": "2026-07-18",
+      "affectedLines": [
+        "A1",
+        "B2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Vantix Corp Plant 4, Barcelona",
+      "manufacturer": "Vantix Corp",
+      "summary": "The plant received certification for a new robotics product line. The facility will create 1652 new jobs.",
+      "resumedOn": "2025-03-31",
+      "affectedLines": [
+        "B2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Marlow & Co. Plant 4, Dubai",
+      "manufacturer": "Marlow & Co.",
+      "summary": "The plant resumed full production after a shutdown caused by a supply shortage. Investigations are ongoing.",
+      "downtimeDays": 27,
+      "resumedOn": "2025-05-09",
+      "affectedLines": [
+        "C1",
+        "B1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Meridian Financial Plant 6, Mumbai",
+      "manufacturer": "Meridian Financial",
+      "summary": "The plant received certification for a new robotics product line. Investigations are ongoing.",
+      "downtimeDays": 10,
+      "resumedOn": "2025-07-30",
+      "affectedLines": [
+        "B1",
+        "A3",
+        "B2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "RouteSense Plant 1, Sydney",
+      "manufacturer": "RouteSense",
+      "summary": "The plant received certification for a supply shortage. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2026-01-08",
+      "affectedLines": [
+        "A1",
+        "A2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Nexora Inc. Plant 11, Singapore",
+      "manufacturer": "Nexora Inc.",
+      "summary": "The plant opened a new production line for a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 25,
+      "resumedOn": "2026-01-16",
+      "affectedLines": [
+        "A2",
+        "B2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Aurora Biotech Plant 9, Seoul",
+      "manufacturer": "Aurora Biotech",
+      "summary": "The plant resumed full production after a shutdown caused by a new robotics product line. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2025-09-11",
+      "affectedLines": [
+        "A2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Orbital Dynamics Plant 4, Dubai",
+      "manufacturer": "Orbital Dynamics",
+      "summary": "The plant resumed full production after a shutdown caused by a robotics software malfunction. The facility will create 415 new jobs.",
+      "resumedOn": "2025-12-06"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "RouteSense Plant 4, Shanghai",
+      "manufacturer": "RouteSense",
+      "summary": "The plant paused operations due to a supply shortage. Investigations are ongoing.",
+      "resumedOn": "2025-08-20"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Helios Grid Plant 9, Stuttgart",
+      "manufacturer": "Helios Grid",
+      "summary": "The plant opened a new production line for a new robotics product line. Output is expected to reach normal capacity by end of month.",
+      "resumedOn": "2025-10-29"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Lumina Pharma Plant 7, Barcelona",
+      "manufacturer": "Lumina Pharma",
+      "summary": "The plant resumed full production after a shutdown caused by a robotics software malfunction. Investigations are ongoing.",
+      "resumedOn": "2026-10-23",
+      "affectedLines": [
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Helios Grid Plant 5, Lafayette",
+      "manufacturer": "Helios Grid",
+      "summary": "The plant resumed full production after a shutdown caused by a new robotics product line. Investigations are ongoing.",
+      "downtimeDays": 2,
+      "resumedOn": "2025-12-08"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Quantix Systems Plant 3, Denver",
+      "manufacturer": "Quantix Systems",
+      "summary": "The plant received certification for quality control upgrades. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 16,
+      "resumedOn": "2026-08-26",
+      "affectedLines": [
+        "A3",
+        "A2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Nexora Inc. Plant 7, Mumbai",
+      "manufacturer": "Nexora Inc.",
+      "summary": "The plant paused operations due to a robotics software malfunction. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 29,
+      "resumedOn": "2026-09-30",
+      "affectedLines": [
+        "B2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Marlow & Co. Plant 8, Rotterdam",
+      "manufacturer": "Marlow & Co.",
+      "summary": "The plant opened a new production line for a robotics software malfunction. The facility will create 1086 new jobs.",
+      "resumedOn": "2025-05-12",
+      "affectedLines": [
+        "A3",
+        "B1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "GlobalBank Plant 9, Manchester",
+      "manufacturer": "GlobalBank",
+      "summary": "The plant paused operations due to quality control upgrades. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 23,
+      "resumedOn": "2026-09-28"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Pinnacle Mutual Plant 1, Austin",
+      "manufacturer": "Pinnacle Mutual",
+      "summary": "The plant opened a new production line for a supply shortage. Output is expected to reach normal capacity by end of month.",
+      "downtimeDays": 9,
+      "resumedOn": "2025-06-20"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Brandt Automotive AG Plant 6, Dubai",
+      "manufacturer": "Brandt Automotive AG",
+      "summary": "The plant resumed full production after a shutdown caused by a supply shortage. The facility will create 292 new jobs.",
+      "resumedOn": "2025-05-23"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Stratos Logistics Plant 4, Lagos",
+      "manufacturer": "Stratos Logistics",
+      "summary": "The plant received certification for quality control upgrades. Investigations are ongoing.",
+      "resumedOn": "2025-09-25",
+      "affectedLines": [
+        "B2",
+        "A2"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "RouteSense Plant 5, Barcelona",
+      "manufacturer": "RouteSense",
+      "summary": "The plant opened a new production line for a robotics software malfunction. Investigations are ongoing.",
+      "resumedOn": "2025-09-18",
+      "affectedLines": [
+        "C1",
+        "A3",
+        "A1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "RouteSense Plant 1, Stuttgart",
+      "manufacturer": "RouteSense",
+      "summary": "The plant received certification for quality control upgrades. The facility will create 184 new jobs.",
+      "resumedOn": "2026-08-12"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "NeuroLeap Plant 3, Seoul",
+      "manufacturer": "NeuroLeap",
+      "summary": "The plant received certification for a supply shortage. The facility will create 295 new jobs.",
+      "resumedOn": "2025-02-28",
+      "affectedLines": [
+        "A3"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Ironclad Defense Plant 11, Stuttgart",
+      "manufacturer": "Ironclad Defense",
+      "summary": "The plant received certification for a supply shortage. Investigations are ongoing.",
+      "resumedOn": "2026-01-03"
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Ironclad Defense Plant 3, Shanghai",
+      "manufacturer": "Ironclad Defense",
+      "summary": "The plant received certification for quality control upgrades. The facility will create 376 new jobs.",
+      "downtimeDays": 26,
+      "resumedOn": "2026-06-05",
+      "affectedLines": [
+        "B1",
+        "C1"
+      ]
+    }
+  },
+  {
+    "factoryUpdate": {
+      "site": "Lumina Pharma Plant 3, Dubai",
+      "manufacturer": "Lumina Pharma",
+      "summary": "The plant paused operations due to a new robotics product line. Investigations are ongoing.",
+      "downtimeDays": 28,
+      "resumedOn": "2026-01-18",
+      "affectedLines": [
+        "B2"
+      ]
+    }
+  }
+]

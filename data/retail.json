@@ -1,0 +1,1202 @@
+[
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Northeast US held flat 8.3% quarter-over-quarter, driven primarily by apparel. Electronics sales declined as consumers responded to promotional campaigns.",
+    "region": "Southeast Asia",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 55203793793,
+      "yoyGrowthPercent": -3.8,
+      "qoqGrowthPercent": 4.0
+    },
+    "generatedAt": "2025-07-09T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Southern Europe held flat 8.8% quarter-over-quarter, driven primarily by grocery. Apparel sales surged as consumers adjusted to new pricing.",
+    "region": "UK & Ireland",
+    "quarter": "Q2-2026",
+    "metrics": {
+      "totalSalesUSD": 88779893509,
+      "yoyGrowthPercent": -2.0,
+      "qoqGrowthPercent": 4.0
+    },
+    "generatedAt": "10/08/2026"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across UK & Ireland held flat 6.2% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Northeast US",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 41066958227,
+      "yoyGrowthPercent": 3.8,
+      "qoqGrowthPercent": 0.3
+    },
+    "generatedAt": 1737743400
+  },
+  {
+    "reportTitle": "Q3 2026 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Southeast Asia rose 1.0% quarter-over-quarter, driven primarily by electronics. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "Southeast Asia",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 36983819812,
+      "yoyGrowthPercent": -0.4,
+      "qoqGrowthPercent": 5.0
+    },
+    "generatedAt": "03/22/2026"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Northeast US fell 4.6% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "Northeast US",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 41376616887,
+      "yoyGrowthPercent": -4.5,
+      "qoqGrowthPercent": 1.1
+    },
+    "generatedAt": 1766860200
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Western Canada held flat 7.4% quarter-over-quarter, driven primarily by grocery. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "Southeast Asia",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 34067088896,
+      "yoyGrowthPercent": -3.4,
+      "qoqGrowthPercent": 4.5
+    },
+    "generatedAt": 1793125800
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Midwest US rose 6.9% quarter-over-quarter, driven primarily by grocery. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "Midwest US",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 78899338758,
+      "yoyGrowthPercent": -3.3,
+      "qoqGrowthPercent": 2.9
+    },
+    "generatedAt": "04/19/2026"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Northeast US fell 5.8% quarter-over-quarter, driven primarily by home goods. Online sales outpaced in-store as consumers responded to promotional campaigns.",
+    "region": "Southern Europe",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 29666420555,
+      "yoyGrowthPercent": 4.9,
+      "qoqGrowthPercent": -1.3
+    },
+    "generatedAt": 1764873000
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Western Canada rose 7.9% quarter-over-quarter, driven primarily by electronics. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "UK & Ireland",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 40605639985,
+      "yoyGrowthPercent": 3.7,
+      "qoqGrowthPercent": -0.7
+    },
+    "generatedAt": 1786473000
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across UK & Ireland held flat 3.2% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southern Europe",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 60601576537,
+      "yoyGrowthPercent": 4.1,
+      "qoqGrowthPercent": 2.2
+    },
+    "generatedAt": "August 12, 2025"
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Midwest US rose 1.9% quarter-over-quarter, driven primarily by grocery. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "UK & Ireland",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 89189330589,
+      "yoyGrowthPercent": 7.9,
+      "qoqGrowthPercent": 6.4
+    },
+    "generatedAt": 1778005800
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across UK & Ireland held flat 7.5% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "Midwest US",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 73377181151,
+      "yoyGrowthPercent": -1.3,
+      "qoqGrowthPercent": -4.4
+    },
+    "generatedAt": "October 12, 2025"
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Western Canada rose 1.0% quarter-over-quarter, driven primarily by electronics. Online sales outpaced in-store as consumers responded to promotional campaigns.",
+    "region": "Northeast US",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 53846938340,
+      "yoyGrowthPercent": -1.9,
+      "qoqGrowthPercent": 8.0
+    },
+    "generatedAt": "12/08/2025"
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Western Canada fell 8.0% quarter-over-quarter, driven primarily by grocery. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Western Canada",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 51956862747,
+      "yoyGrowthPercent": -1.1,
+      "qoqGrowthPercent": 0.4
+    },
+    "generatedAt": "2025-11-02T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q3 2026 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Midwest US rose 2.3% quarter-over-quarter, driven primarily by home goods. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Southern Europe",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 96603287247,
+      "yoyGrowthPercent": 7.4,
+      "qoqGrowthPercent": -2.6
+    },
+    "generatedAt": "Wed, 18 Nov 2026 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Southeast Asia fell 3.4% quarter-over-quarter, driven primarily by grocery. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Northeast US",
+    "quarter": "Q1-2026",
+    "metrics": {
+      "totalSalesUSD": 5877931219,
+      "yoyGrowthPercent": -1.5,
+      "qoqGrowthPercent": 1.8
+    },
+    "generatedAt": "08/17/2026"
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Western Canada held flat 6.2% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "Northeast US",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 94171354469,
+      "yoyGrowthPercent": 4.7,
+      "qoqGrowthPercent": 9.6
+    },
+    "generatedAt": 1774377000
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Southern Europe rose 6.0% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southern Europe",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 61406186532,
+      "yoyGrowthPercent": -2.6,
+      "qoqGrowthPercent": 3.4
+    },
+    "generatedAt": "10/15/2025"
+  },
+  {
+    "reportTitle": "Q2 2026 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across UK & Ireland rose 4.3% quarter-over-quarter, driven primarily by electronics. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "Western Canada",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 45628332775,
+      "yoyGrowthPercent": -3.0,
+      "qoqGrowthPercent": -3.0
+    },
+    "generatedAt": "February 15, 2026"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Midwest US rose 4.3% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "Southeast Asia",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 18143389930,
+      "yoyGrowthPercent": 5.1,
+      "qoqGrowthPercent": 1.4
+    },
+    "generatedAt": 1776018600
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Western Canada held flat 6.5% quarter-over-quarter, driven primarily by electronics. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "Midwest US",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 61175524775,
+      "yoyGrowthPercent": -1.8,
+      "qoqGrowthPercent": -3.8
+    },
+    "generatedAt": "2025-06-27T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q3 2026 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Midwest US rose 4.4% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Western Canada",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 81464993038,
+      "yoyGrowthPercent": -4.0,
+      "qoqGrowthPercent": 9.6
+    },
+    "generatedAt": "Wed, 19 Aug 2026 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across UK & Ireland rose 5.0% quarter-over-quarter, driven primarily by home goods. Electronics sales declined as consumers responded to promotional campaigns.",
+    "region": "UK & Ireland",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 9660309875,
+      "yoyGrowthPercent": 4.9,
+      "qoqGrowthPercent": 3.2
+    },
+    "generatedAt": "04/15/2025"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Southeast Asia rose 3.4% quarter-over-quarter, driven primarily by apparel. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "UK & Ireland",
+    "quarter": "Q2-2026",
+    "metrics": {
+      "totalSalesUSD": 89657544329,
+      "yoyGrowthPercent": -2.7,
+      "qoqGrowthPercent": 5.2
+    },
+    "generatedAt": "2026-10-07T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Southern Europe held flat 1.9% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "Western Canada",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 71177525374,
+      "yoyGrowthPercent": 8.7,
+      "qoqGrowthPercent": 5.9
+    },
+    "generatedAt": "2025-05-31T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q2 2026 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across Northeast US rose 2.2% quarter-over-quarter, driven primarily by apparel. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Northeast US",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 33149839346,
+      "yoyGrowthPercent": -1.5,
+      "qoqGrowthPercent": 0.2
+    },
+    "generatedAt": "December 06, 2026"
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Southeast Asia fell 1.3% quarter-over-quarter, driven primarily by electronics. Apparel sales surged as consumers adjusted to new pricing.",
+    "region": "Western Canada",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 7932896454,
+      "yoyGrowthPercent": -2.3,
+      "qoqGrowthPercent": -0.2
+    },
+    "generatedAt": "04/23/2025"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Southeast Asia held flat 5.3% quarter-over-quarter, driven primarily by electronics. Online sales outpaced in-store as consumers responded to promotional campaigns.",
+    "region": "Midwest US",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 22913024772,
+      "yoyGrowthPercent": 0.4,
+      "qoqGrowthPercent": -0.7
+    },
+    "generatedAt": "2025-05-28T00:00:00"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Southern Europe held flat 7.3% quarter-over-quarter, driven primarily by electronics. Online sales outpaced in-store as consumers delayed discretionary purchases.",
+    "region": "Northeast US",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 24088371847,
+      "yoyGrowthPercent": 9.6,
+      "qoqGrowthPercent": -0.6
+    },
+    "generatedAt": "2026-03-30T00:00:00"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Southern Europe fell 1.2% quarter-over-quarter, driven primarily by apparel. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "UK & Ireland",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 71028296115,
+      "yoyGrowthPercent": -3.9,
+      "qoqGrowthPercent": 6.5
+    },
+    "generatedAt": "2025-11-17T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Western Canada held flat 3.6% quarter-over-quarter, driven primarily by grocery. Online sales outpaced in-store as consumers delayed discretionary purchases.",
+    "region": "Midwest US",
+    "quarter": "Q2-2026",
+    "metrics": {
+      "totalSalesUSD": 94578845604,
+      "yoyGrowthPercent": 1.2,
+      "qoqGrowthPercent": -1.0
+    },
+    "generatedAt": "04/09/2026"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Western Canada rose 1.6% quarter-over-quarter, driven primarily by apparel. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "Western Canada",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 45986197416,
+      "yoyGrowthPercent": 7.1,
+      "qoqGrowthPercent": -3.0
+    },
+    "generatedAt": 1793471400
+  },
+  {
+    "reportTitle": "Q2 2026 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Northeast US fell 7.3% quarter-over-quarter, driven primarily by apparel. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southern Europe",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 26458188653,
+      "yoyGrowthPercent": -1.5,
+      "qoqGrowthPercent": -1.3
+    },
+    "generatedAt": "Mon, 16 Nov 2026 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across UK & Ireland fell 3.0% quarter-over-quarter, driven primarily by grocery. Apparel sales surged as consumers adjusted to new pricing.",
+    "region": "Southern Europe",
+    "quarter": "Q3-2025",
+    "metrics": {
+      "totalSalesUSD": 21668946093,
+      "yoyGrowthPercent": 4.7,
+      "qoqGrowthPercent": 3.3
+    },
+    "generatedAt": "2025-04-10T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Western Canada held flat 4.2% quarter-over-quarter, driven primarily by apparel. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "Midwest US",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 31524200073,
+      "yoyGrowthPercent": 9.2,
+      "qoqGrowthPercent": -2.4
+    },
+    "generatedAt": 1742409000
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across Midwest US fell 7.8% quarter-over-quarter, driven primarily by grocery. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "Northeast US",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 42872423384,
+      "yoyGrowthPercent": 3.0,
+      "qoqGrowthPercent": -1.1
+    },
+    "generatedAt": "2026-07-05T00:00:00"
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Northeast US rose 7.2% quarter-over-quarter, driven primarily by grocery. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "Western Canada",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 41327438288,
+      "yoyGrowthPercent": 7.5,
+      "qoqGrowthPercent": 2.8
+    },
+    "generatedAt": "Mon, 02 Feb 2026 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Northeast US held flat 7.2% quarter-over-quarter, driven primarily by electronics. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "Midwest US",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 41380108312,
+      "yoyGrowthPercent": 5.7,
+      "qoqGrowthPercent": 1.5
+    },
+    "generatedAt": "2025-05-29T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across UK & Ireland rose 1.4% quarter-over-quarter, driven primarily by electronics. Online sales outpaced in-store as consumers responded to promotional campaigns.",
+    "region": "Western Canada",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 27092371786,
+      "yoyGrowthPercent": -0.8,
+      "qoqGrowthPercent": 2.3
+    },
+    "generatedAt": "June 08, 2026"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Southeast Asia held flat 5.9% quarter-over-quarter, driven primarily by apparel. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "Western Canada",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 10070612961,
+      "yoyGrowthPercent": 6.0,
+      "qoqGrowthPercent": -4.7
+    },
+    "generatedAt": "08/13/2025"
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Northeast US rose 1.5% quarter-over-quarter, driven primarily by electronics. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "Western Canada",
+    "quarter": "Q3-2025",
+    "metrics": {
+      "totalSalesUSD": 58648117634,
+      "yoyGrowthPercent": 3.2,
+      "qoqGrowthPercent": -2.2
+    },
+    "generatedAt": "2025-04-09T00:00:00"
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Southern Europe rose 4.8% quarter-over-quarter, driven primarily by apparel. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "UK & Ireland",
+    "quarter": "Q2-2026",
+    "metrics": {
+      "totalSalesUSD": 88281318123,
+      "yoyGrowthPercent": 7.6,
+      "qoqGrowthPercent": 4.2
+    },
+    "generatedAt": "November 07, 2026"
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Southeast Asia held flat 7.2% quarter-over-quarter, driven primarily by grocery. Apparel sales surged as consumers adjusted to new pricing.",
+    "region": "Midwest US",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 85899934372,
+      "yoyGrowthPercent": 8.2,
+      "qoqGrowthPercent": 2.5
+    },
+    "generatedAt": "Fri, 30 Jan 2026 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q2 2026 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across UK & Ireland rose 6.1% quarter-over-quarter, driven primarily by grocery. Electronics sales declined as consumers responded to promotional campaigns.",
+    "region": "Southeast Asia",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 30891849519,
+      "yoyGrowthPercent": 1.5,
+      "qoqGrowthPercent": -0.4
+    },
+    "generatedAt": "2025-04-22T00:00:00"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Western Canada rose 4.3% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Western Canada",
+    "quarter": "Q2-2026",
+    "metrics": {
+      "totalSalesUSD": 13769571295,
+      "yoyGrowthPercent": 8.5,
+      "qoqGrowthPercent": 1.9
+    },
+    "generatedAt": "Mon, 07 Sep 2026 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across UK & Ireland held flat 1.6% quarter-over-quarter, driven primarily by grocery. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "Northeast US",
+    "quarter": "Q1-2026",
+    "metrics": {
+      "totalSalesUSD": 13267020734,
+      "yoyGrowthPercent": 6.3,
+      "qoqGrowthPercent": 5.9
+    },
+    "generatedAt": "2026-08-19T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Northeast US held flat 3.7% quarter-over-quarter, driven primarily by grocery. Apparel sales surged as consumers adjusted to new pricing.",
+    "region": "Southeast Asia",
+    "quarter": "Q1-2026",
+    "metrics": {
+      "totalSalesUSD": 86926292317,
+      "yoyGrowthPercent": 9.5,
+      "qoqGrowthPercent": 1.3
+    },
+    "generatedAt": "Wed, 01 Jul 2026 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q3 2026 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Southeast Asia rose 1.2% quarter-over-quarter, driven primarily by grocery. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "UK & Ireland",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 75075085411,
+      "yoyGrowthPercent": 6.5,
+      "qoqGrowthPercent": 4.2
+    },
+    "generatedAt": "December 29, 2025"
+  },
+  {
+    "reportTitle": "Q2 2026 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Midwest US fell 3.5% quarter-over-quarter, driven primarily by home goods. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southern Europe",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 17447289470,
+      "yoyGrowthPercent": 6.5,
+      "qoqGrowthPercent": 6.1
+    },
+    "generatedAt": "May 20, 2025"
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across UK & Ireland fell 3.9% quarter-over-quarter, driven primarily by grocery. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "Southern Europe",
+    "quarter": "Q1-2026",
+    "metrics": {
+      "totalSalesUSD": 86305150837,
+      "yoyGrowthPercent": 3.6,
+      "qoqGrowthPercent": 0.9
+    },
+    "generatedAt": "January 23, 2025"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across UK & Ireland fell 5.8% quarter-over-quarter, driven primarily by home goods. Online sales outpaced in-store as consumers delayed discretionary purchases.",
+    "region": "Western Canada",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 74030967805,
+      "yoyGrowthPercent": -0.9,
+      "qoqGrowthPercent": 9.3
+    },
+    "generatedAt": "July 18, 2025"
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Southeast Asia rose 5.7% quarter-over-quarter, driven primarily by home goods. Electronics sales declined as consumers responded to promotional campaigns.",
+    "region": "UK & Ireland",
+    "quarter": "Q1-2026",
+    "metrics": {
+      "totalSalesUSD": 73163966027,
+      "yoyGrowthPercent": -0.6,
+      "qoqGrowthPercent": 3.8
+    },
+    "generatedAt": 1738089000
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across UK & Ireland held flat 7.0% quarter-over-quarter, driven primarily by home goods. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Northeast US",
+    "quarter": "Q2-2026",
+    "metrics": {
+      "totalSalesUSD": 45195281155,
+      "yoyGrowthPercent": -2.9,
+      "qoqGrowthPercent": 1.9
+    },
+    "generatedAt": "02/11/2026"
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across Midwest US fell 5.5% quarter-over-quarter, driven primarily by apparel. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Western Canada",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 75259460484,
+      "yoyGrowthPercent": -0.1,
+      "qoqGrowthPercent": -0.4
+    },
+    "generatedAt": "July 08, 2026"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Northeast US held flat 6.6% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Southeast Asia",
+    "quarter": "Q3-2025",
+    "metrics": {
+      "totalSalesUSD": 83622119170,
+      "yoyGrowthPercent": -4.3,
+      "qoqGrowthPercent": -1.8
+    },
+    "generatedAt": 1795717800
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across Western Canada fell 4.0% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "Northeast US",
+    "quarter": "Q3-2025",
+    "metrics": {
+      "totalSalesUSD": 55632859536,
+      "yoyGrowthPercent": 7.4,
+      "qoqGrowthPercent": 9.7
+    },
+    "generatedAt": 1794421800
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Northeast US held flat 2.8% quarter-over-quarter, driven primarily by grocery. Electronics sales declined as consumers responded to promotional campaigns.",
+    "region": "UK & Ireland",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 62984938842,
+      "yoyGrowthPercent": -3.3,
+      "qoqGrowthPercent": 6.3
+    },
+    "generatedAt": 1773426600
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Southern Europe fell 5.4% quarter-over-quarter, driven primarily by electronics. Online sales outpaced in-store as consumers delayed discretionary purchases.",
+    "region": "Northeast US",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 99305597729,
+      "yoyGrowthPercent": -0.9,
+      "qoqGrowthPercent": 0.1
+    },
+    "generatedAt": "March 09, 2026"
+  },
+  {
+    "reportTitle": "Q2 2026 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Southeast Asia rose 3.1% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "Western Canada",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 52181175142,
+      "yoyGrowthPercent": -2.9,
+      "qoqGrowthPercent": 9.0
+    },
+    "generatedAt": "2025-07-02T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Midwest US held flat 5.7% quarter-over-quarter, driven primarily by apparel. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "Southern Europe",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 14661432155,
+      "yoyGrowthPercent": -0.4,
+      "qoqGrowthPercent": -0.7
+    },
+    "generatedAt": 1764441000
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Northeast US rose 4.5% quarter-over-quarter, driven primarily by apparel. Apparel sales surged as consumers adjusted to new pricing.",
+    "region": "Midwest US",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 33630102315,
+      "yoyGrowthPercent": 5.9,
+      "qoqGrowthPercent": -1.7
+    },
+    "generatedAt": "Fri, 20 Jun 2025 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Midwest US fell 3.2% quarter-over-quarter, driven primarily by apparel. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southeast Asia",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 86467576382,
+      "yoyGrowthPercent": 4.5,
+      "qoqGrowthPercent": 1.9
+    },
+    "generatedAt": "06/10/2025"
+  },
+  {
+    "reportTitle": "Q2 2026 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across Southern Europe held flat 6.8% quarter-over-quarter, driven primarily by home goods. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Western Canada",
+    "quarter": "Q3-2025",
+    "metrics": {
+      "totalSalesUSD": 38677174953,
+      "yoyGrowthPercent": 5.2,
+      "qoqGrowthPercent": 0.2
+    },
+    "generatedAt": 1798655400
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Southern Europe held flat 2.7% quarter-over-quarter, driven primarily by apparel. Electronics sales declined as consumers responded to promotional campaigns.",
+    "region": "Northeast US",
+    "quarter": "Q1-2026",
+    "metrics": {
+      "totalSalesUSD": 52975130754,
+      "yoyGrowthPercent": -0.4,
+      "qoqGrowthPercent": -3.6
+    },
+    "generatedAt": "04/04/2026"
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across UK & Ireland rose 6.2% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "UK & Ireland",
+    "quarter": "Q3-2025",
+    "metrics": {
+      "totalSalesUSD": 36679394206,
+      "yoyGrowthPercent": 7.5,
+      "qoqGrowthPercent": 7.7
+    },
+    "generatedAt": 1746124200
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Southern Europe held flat 4.0% quarter-over-quarter, driven primarily by home goods. Electronics sales declined as consumers responded to promotional campaigns.",
+    "region": "Western Canada",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 42148281909,
+      "yoyGrowthPercent": -2.1,
+      "qoqGrowthPercent": 2.9
+    },
+    "generatedAt": "2026-03-08T00:00:00"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Western Canada held flat 3.6% quarter-over-quarter, driven primarily by apparel. Online sales outpaced in-store as consumers responded to promotional campaigns.",
+    "region": "Western Canada",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 95784120028,
+      "yoyGrowthPercent": 0.3,
+      "qoqGrowthPercent": -2.4
+    },
+    "generatedAt": "07/11/2026"
+  },
+  {
+    "reportTitle": "Q3 2026 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Southern Europe held flat 2.5% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers responded to promotional campaigns.",
+    "region": "UK & Ireland",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 1843098901,
+      "yoyGrowthPercent": -0.1,
+      "qoqGrowthPercent": 4.9
+    },
+    "generatedAt": "Tue, 02 Dec 2025 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across Western Canada rose 6.6% quarter-over-quarter, driven primarily by grocery. Electronics sales declined as consumers responded to promotional campaigns.",
+    "region": "Southern Europe",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 66397002557,
+      "yoyGrowthPercent": -3.7,
+      "qoqGrowthPercent": 2.2
+    },
+    "generatedAt": "2026-01-23T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Midwest US fell 3.9% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "Southeast Asia",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 80016619990,
+      "yoyGrowthPercent": -4.2,
+      "qoqGrowthPercent": 3.8
+    },
+    "generatedAt": "2026-08-23T00:00:00"
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across Western Canada held flat 6.7% quarter-over-quarter, driven primarily by electronics. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "Western Canada",
+    "quarter": "Q2-2026",
+    "metrics": {
+      "totalSalesUSD": 8256320344,
+      "yoyGrowthPercent": -2.5,
+      "qoqGrowthPercent": 5.6
+    },
+    "generatedAt": "July 08, 2026"
+  },
+  {
+    "reportTitle": "Q3 2026 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across UK & Ireland fell 7.4% quarter-over-quarter, driven primarily by home goods. Online sales outpaced in-store as consumers delayed discretionary purchases.",
+    "region": "Western Canada",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 92953526451,
+      "yoyGrowthPercent": 1.6,
+      "qoqGrowthPercent": 3.4
+    },
+    "generatedAt": "01/15/2026"
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across UK & Ireland rose 1.2% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers responded to promotional campaigns.",
+    "region": "UK & Ireland",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 88310643876,
+      "yoyGrowthPercent": 7.3,
+      "qoqGrowthPercent": -0.5
+    },
+    "generatedAt": "2026-07-08T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Northeast US fell 5.4% quarter-over-quarter, driven primarily by home goods. Electronics sales declined as consumers responded to promotional campaigns.",
+    "region": "Midwest US",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 85350141554,
+      "yoyGrowthPercent": 6.4,
+      "qoqGrowthPercent": -2.6
+    },
+    "generatedAt": "February 05, 2026"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Northeast US rose 6.6% quarter-over-quarter, driven primarily by apparel. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Midwest US",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 10040095076,
+      "yoyGrowthPercent": -0.9,
+      "qoqGrowthPercent": 8.7
+    },
+    "generatedAt": "2026-08-14T00:00:00"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Southeast Asia held flat 1.5% quarter-over-quarter, driven primarily by home goods. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southeast Asia",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 99881588604,
+      "yoyGrowthPercent": -1.7,
+      "qoqGrowthPercent": 6.8
+    },
+    "generatedAt": "Wed, 02 Apr 2025 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - UK & Ireland",
+    "narrative": "Retail sales across Southeast Asia held flat 1.5% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southeast Asia",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 94755094141,
+      "yoyGrowthPercent": -3.2,
+      "qoqGrowthPercent": -1.4
+    },
+    "generatedAt": "2026-08-22T00:00:00"
+  },
+  {
+    "reportTitle": "Q2 2026 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Midwest US held flat 6.5% quarter-over-quarter, driven primarily by apparel. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southeast Asia",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 31109590057,
+      "yoyGrowthPercent": 5.4,
+      "qoqGrowthPercent": -0.1
+    },
+    "generatedAt": "2026-07-02T00:00:00"
+  },
+  {
+    "reportTitle": "Q1 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Southern Europe rose 3.4% quarter-over-quarter, driven primarily by electronics. Online sales outpaced in-store as consumers responded to promotional campaigns.",
+    "region": "Midwest US",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 73394187433,
+      "yoyGrowthPercent": 8.6,
+      "qoqGrowthPercent": 9.0
+    },
+    "generatedAt": "06/28/2026"
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Northeast US rose 6.8% quarter-over-quarter, driven primarily by grocery. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "Midwest US",
+    "quarter": "Q3-2025",
+    "metrics": {
+      "totalSalesUSD": 53422831420,
+      "yoyGrowthPercent": 7.0,
+      "qoqGrowthPercent": -4.1
+    },
+    "generatedAt": "Wed, 08 Jan 2025 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q3 2026 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Southern Europe held flat 5.7% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southern Europe",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 75448376430,
+      "yoyGrowthPercent": -1.4,
+      "qoqGrowthPercent": 2.3
+    },
+    "generatedAt": 1752085800
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Midwest US fell 1.2% quarter-over-quarter, driven primarily by electronics. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "Midwest US",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 17652536305,
+      "yoyGrowthPercent": 7.8,
+      "qoqGrowthPercent": 3.2
+    },
+    "generatedAt": "Sun, 08 Mar 2026 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Southern Europe rose 2.6% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers adjusted to new pricing.",
+    "region": "UK & Ireland",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 58458975790,
+      "yoyGrowthPercent": -4.5,
+      "qoqGrowthPercent": -3.4
+    },
+    "generatedAt": "12/15/2026"
+  },
+  {
+    "reportTitle": "Q2 2026 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across UK & Ireland fell 7.4% quarter-over-quarter, driven primarily by apparel. Apparel sales surged as consumers adjusted to new pricing.",
+    "region": "Northeast US",
+    "quarter": "Q2-2025",
+    "metrics": {
+      "totalSalesUSD": 88288036879,
+      "yoyGrowthPercent": -3.0,
+      "qoqGrowthPercent": 9.7
+    },
+    "generatedAt": 1736361000
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Midwest US held flat 2.4% quarter-over-quarter, driven primarily by home goods. Online sales outpaced in-store as consumers responded to promotional campaigns.",
+    "region": "Southeast Asia",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 66037443888,
+      "yoyGrowthPercent": 3.9,
+      "qoqGrowthPercent": 6.9
+    },
+    "generatedAt": "January 23, 2025"
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Southeast Asia fell 1.9% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Western Canada",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 80077913260,
+      "yoyGrowthPercent": 6.5,
+      "qoqGrowthPercent": 8.1
+    },
+    "generatedAt": "2025-12-26T00:00:00"
+  },
+  {
+    "reportTitle": "Q2 2026 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across UK & Ireland fell 3.7% quarter-over-quarter, driven primarily by apparel. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "Midwest US",
+    "quarter": "Q1-2026",
+    "metrics": {
+      "totalSalesUSD": 99164392206,
+      "yoyGrowthPercent": 7.1,
+      "qoqGrowthPercent": 9.4
+    },
+    "generatedAt": "2025-05-03T00:00:00"
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Southern Europe rose 2.8% quarter-over-quarter, driven primarily by grocery. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southeast Asia",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 55793298514,
+      "yoyGrowthPercent": 9.4,
+      "qoqGrowthPercent": -1.7
+    },
+    "generatedAt": "2025-08-28T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Southern Europe rose 4.0% quarter-over-quarter, driven primarily by apparel. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "Southern Europe",
+    "quarter": "Q2-2026",
+    "metrics": {
+      "totalSalesUSD": 41392891734,
+      "yoyGrowthPercent": 9.5,
+      "qoqGrowthPercent": -2.2
+    },
+    "generatedAt": "05/11/2025"
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Southern Europe rose 3.3% quarter-over-quarter, driven primarily by apparel. Online sales outpaced in-store as consumers adjusted to new pricing.",
+    "region": "UK & Ireland",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 48816902819,
+      "yoyGrowthPercent": 1.9,
+      "qoqGrowthPercent": -4.9
+    },
+    "generatedAt": "2025-10-14T00:00:00"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - Northeast US",
+    "narrative": "Retail sales across Western Canada rose 3.4% quarter-over-quarter, driven primarily by home goods. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "UK & Ireland",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 5379493406,
+      "yoyGrowthPercent": 4.3,
+      "qoqGrowthPercent": 5.7
+    },
+    "generatedAt": "2025-11-13T00:00:00"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Western Canada fell 1.9% quarter-over-quarter, driven primarily by grocery. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southeast Asia",
+    "quarter": "Q3-2026",
+    "metrics": {
+      "totalSalesUSD": 90999972375,
+      "yoyGrowthPercent": -1.9,
+      "qoqGrowthPercent": -2.3
+    },
+    "generatedAt": "03/22/2025"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Northeast US fell 4.2% quarter-over-quarter, driven primarily by grocery. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Western Canada",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 43270990417,
+      "yoyGrowthPercent": -2.1,
+      "qoqGrowthPercent": 0.7
+    },
+    "generatedAt": "2026-03-18T00:00:00"
+  },
+  {
+    "reportTitle": "Q2 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Northeast US rose 7.7% quarter-over-quarter, driven primarily by electronics. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Northeast US",
+    "quarter": "Q1-2026",
+    "metrics": {
+      "totalSalesUSD": 55492579118,
+      "yoyGrowthPercent": 6.7,
+      "qoqGrowthPercent": -1.5
+    },
+    "generatedAt": "Sun, 01 Mar 2026 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Western Canada held flat 1.0% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers responded to promotional campaigns.",
+    "region": "Western Canada",
+    "quarter": "Q3-2025",
+    "metrics": {
+      "totalSalesUSD": 10172082877,
+      "yoyGrowthPercent": -4.1,
+      "qoqGrowthPercent": 2.4
+    },
+    "generatedAt": 1747679400
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Western Canada",
+    "narrative": "Retail sales across Southeast Asia rose 4.0% quarter-over-quarter, driven primarily by grocery. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Northeast US",
+    "quarter": "Q1-2025",
+    "metrics": {
+      "totalSalesUSD": 1052932290,
+      "yoyGrowthPercent": 3.1,
+      "qoqGrowthPercent": 0.7
+    },
+    "generatedAt": "Wed, 12 Feb 2025 00:00:00 GMT"
+  },
+  {
+    "reportTitle": "Q1 2026 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Midwest US rose 2.0% quarter-over-quarter, driven primarily by home goods. Apparel sales surged as consumers delayed discretionary purchases.",
+    "region": "Southern Europe",
+    "quarter": "Q4-2025",
+    "metrics": {
+      "totalSalesUSD": 67612005379,
+      "yoyGrowthPercent": 10.0,
+      "qoqGrowthPercent": -3.3
+    },
+    "generatedAt": "June 21, 2025"
+  },
+  {
+    "reportTitle": "Q4 2025 Retail Sales Report - Southeast Asia",
+    "narrative": "Retail sales across Southern Europe fell 4.6% quarter-over-quarter, driven primarily by apparel. Electronics sales declined as consumers adjusted to new pricing.",
+    "region": "Southern Europe",
+    "quarter": "Q3-2025",
+    "metrics": {
+      "totalSalesUSD": 13732057075,
+      "yoyGrowthPercent": -2.2,
+      "qoqGrowthPercent": -2.8
+    },
+    "generatedAt": "10/26/2026"
+  },
+  {
+    "reportTitle": "Q3 2025 Retail Sales Report - Midwest US",
+    "narrative": "Retail sales across Western Canada fell 2.2% quarter-over-quarter, driven primarily by apparel. Online sales outpaced in-store as consumers responded to promotional campaigns.",
+    "region": "Southern Europe",
+    "quarter": "Q4-2026",
+    "metrics": {
+      "totalSalesUSD": 18245997751,
+      "yoyGrowthPercent": 8.2,
+      "qoqGrowthPercent": 0.6
+    },
+    "generatedAt": "2025-01-24T00:00:00Z"
+  },
+  {
+    "reportTitle": "Q4 2026 Retail Sales Report - Southern Europe",
+    "narrative": "Retail sales across Northeast US rose 3.7% quarter-over-quarter, driven primarily by grocery. Electronics sales declined as consumers delayed discretionary purchases.",
+    "region": "Southeast Asia",
+    "quarter": "Q3-2025",
+    "metrics": {
+      "totalSalesUSD": 25371375060,
+      "yoyGrowthPercent": 9.6,
+      "qoqGrowthPercent": 5.2
+    },
+    "generatedAt": 1759516200
+  }
+]

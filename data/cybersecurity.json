@@ -1,0 +1,1102 @@
+[
+  {
+    "incidentReport": {
+      "company": "Crestview Properties",
+      "category": "Cybersecurity Incident",
+      "narrative": "Crestview Properties confirmed a ransomware attack affecting approximately 1568090 customer records. The incident occurred via a phishing email targeting employees. The company has notified affected customers.",
+      "discoveredDate": "2025-08-01",
+      "disclosedDate": "2025-08-24",
+      "recordsAffected": 4086615,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Vertex Holdings",
+      "category": "Cybersecurity Incident",
+      "narrative": "Vertex Holdings confirmed a denial-of-service attack affecting approximately 549570 customer records. The incident occurred via a compromised admin credential. The company has notified affected customers.",
+      "discoveredDate": "2025-11-05",
+      "disclosedDate": "2026-12-25",
+      "recordsAffected": 4379010,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Crestview Properties",
+      "category": "Cybersecurity Incident",
+      "narrative": "Crestview Properties confirmed a ransomware attack affecting approximately 441658 user accounts. The incident occurred via an unpatched VPN appliance. The company has notified affected customers.",
+      "discoveredDate": "2026-08-22",
+      "disclosedDate": "2026-01-30",
+      "recordsAffected": 2740926,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "GlobalBank",
+      "category": "Cybersecurity Incident",
+      "narrative": "GlobalBank confirmed a denial-of-service attack affecting approximately 3129219 user accounts. The incident occurred via a compromised admin credential. The company has notified law enforcement.",
+      "discoveredDate": "2026-11-25",
+      "disclosedDate": "2025-01-03",
+      "recordsAffected": 463922,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Granite Capital",
+      "category": "Cybersecurity Incident",
+      "narrative": "Granite Capital confirmed a breach affecting approximately 1115322 user accounts. The incident occurred via a compromised admin credential. The company has notified law enforcement.",
+      "discoveredDate": "2026-03-11",
+      "disclosedDate": "2025-09-25",
+      "recordsAffected": 2152855,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Cedarwood Group",
+      "category": "Cybersecurity Incident",
+      "narrative": "Cedarwood Group confirmed a denial-of-service attack affecting approximately 1890653 customer records. The incident occurred via a compromised admin credential. The company has notified regulators.",
+      "discoveredDate": "2026-01-12",
+      "disclosedDate": "2026-02-25",
+      "recordsAffected": 910692,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Tidewater Shipping",
+      "category": "Cybersecurity Incident",
+      "narrative": "Tidewater Shipping confirmed a phishing campaign affecting approximately 1628019 user accounts. The incident occurred via an unpatched VPN appliance. The company has notified regulators.",
+      "discoveredDate": "2025-02-13",
+      "disclosedDate": "2025-03-04",
+      "recordsAffected": 2458125,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Brightline Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "Brightline Corp confirmed a denial-of-service attack affecting approximately 3726797 user accounts. The incident occurred via a compromised admin credential. The company has notified law enforcement.",
+      "discoveredDate": "2025-04-13",
+      "disclosedDate": "2026-01-13",
+      "recordsAffected": 1161655,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Pinnacle Mutual",
+      "category": "Cybersecurity Incident",
+      "narrative": "Pinnacle Mutual confirmed a phishing campaign affecting approximately 704761 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified law enforcement.",
+      "discoveredDate": "2026-06-25",
+      "disclosedDate": "2025-12-22",
+      "recordsAffected": 192050,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Tidewater Shipping",
+      "category": "Cybersecurity Incident",
+      "narrative": "Tidewater Shipping confirmed a phishing campaign affecting approximately 859612 customer records. The incident occurred via a phishing email targeting employees. The company has notified affected customers.",
+      "discoveredDate": "2026-07-15",
+      "disclosedDate": "2025-11-24",
+      "recordsAffected": 426595,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Meridian Financial",
+      "category": "Cybersecurity Incident",
+      "narrative": "Meridian Financial confirmed a phishing campaign affecting approximately 1583174 customer records. The incident occurred via a phishing email targeting employees. The company has notified law enforcement.",
+      "discoveredDate": "2026-07-31",
+      "disclosedDate": "2026-05-28",
+      "recordsAffected": 4001243,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Tidewater Shipping",
+      "category": "Cybersecurity Incident",
+      "narrative": "Tidewater Shipping confirmed a ransomware attack affecting approximately 1571680 user accounts. The incident occurred via a third-party vendor misconfiguration. The company has notified affected customers.",
+      "discoveredDate": "2025-05-12",
+      "disclosedDate": "2025-08-01",
+      "recordsAffected": 1725094,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Nexora Inc.",
+      "category": "Cybersecurity Incident",
+      "narrative": "Nexora Inc. confirmed a denial-of-service attack affecting approximately 350219 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified law enforcement.",
+      "discoveredDate": "2026-05-18",
+      "disclosedDate": "2025-02-14",
+      "recordsAffected": 330111,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Helios Energy",
+      "category": "Cybersecurity Incident",
+      "narrative": "Helios Energy confirmed a ransomware attack affecting approximately 693852 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified affected customers.",
+      "discoveredDate": "2026-04-16",
+      "disclosedDate": "2026-11-02",
+      "recordsAffected": 2488599,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Solace Health",
+      "category": "Cybersecurity Incident",
+      "narrative": "Solace Health confirmed a breach affecting approximately 2809717 customer records. The incident occurred via a compromised admin credential. The company has notified regulators.",
+      "discoveredDate": "2026-12-22",
+      "disclosedDate": "2025-07-04",
+      "recordsAffected": 2957313,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Quantix Systems",
+      "category": "Cybersecurity Incident",
+      "narrative": "Quantix Systems confirmed a breach affecting approximately 2442124 customer records. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2025-07-18",
+      "disclosedDate": "2025-02-15",
+      "recordsAffected": 2628178,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Meridian Financial",
+      "category": "Cybersecurity Incident",
+      "narrative": "Meridian Financial confirmed a denial-of-service attack affecting approximately 4029274 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified regulators.",
+      "discoveredDate": "2025-08-15",
+      "disclosedDate": "2025-02-11",
+      "recordsAffected": 3601219,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Nexora Inc.",
+      "category": "Cybersecurity Incident",
+      "narrative": "Nexora Inc. confirmed a ransomware attack affecting approximately 1183848 customer records. The incident occurred via a compromised admin credential. The company has notified law enforcement.",
+      "discoveredDate": "2026-08-25",
+      "disclosedDate": "2026-04-12",
+      "recordsAffected": 2421730,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Helios Grid",
+      "category": "Cybersecurity Incident",
+      "narrative": "Helios Grid confirmed a ransomware attack affecting approximately 3867933 customer records. The incident occurred via an unpatched VPN appliance. The company has notified affected customers.",
+      "discoveredDate": "2025-09-02",
+      "disclosedDate": "2025-06-08",
+      "recordsAffected": 376809,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Pinnacle Mutual",
+      "category": "Cybersecurity Incident",
+      "narrative": "Pinnacle Mutual confirmed a breach affecting approximately 1069136 user accounts. The incident occurred via an unpatched VPN appliance. The company has notified regulators.",
+      "discoveredDate": "2025-03-31",
+      "disclosedDate": "2025-07-03",
+      "recordsAffected": 3480935,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Tidewater Shipping",
+      "category": "Cybersecurity Incident",
+      "narrative": "Tidewater Shipping confirmed a phishing campaign affecting approximately 3349869 customer records. The incident occurred via a phishing email targeting employees. The company has notified regulators.",
+      "discoveredDate": "2025-07-26",
+      "disclosedDate": "2026-02-16",
+      "recordsAffected": 735177,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Solace Health",
+      "category": "Cybersecurity Incident",
+      "narrative": "Solace Health confirmed a phishing campaign affecting approximately 4289805 customer records. The incident occurred via a compromised admin credential. The company has notified regulators.",
+      "discoveredDate": "2025-09-14",
+      "disclosedDate": "2026-04-10",
+      "recordsAffected": 2743539,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Granite Capital",
+      "category": "Cybersecurity Incident",
+      "narrative": "Granite Capital confirmed a ransomware attack affecting approximately 3541489 user accounts. The incident occurred via a phishing email targeting employees. The company has notified regulators.",
+      "discoveredDate": "2026-11-22",
+      "disclosedDate": "2025-09-05",
+      "recordsAffected": 3408917,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "RouteSense",
+      "category": "Cybersecurity Incident",
+      "narrative": "RouteSense confirmed a breach affecting approximately 1217736 user accounts. The incident occurred via an unpatched VPN appliance. The company has notified regulators.",
+      "discoveredDate": "2025-01-08",
+      "disclosedDate": "2025-01-08",
+      "recordsAffected": 2998413,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Ironclad Defense",
+      "category": "Cybersecurity Incident",
+      "narrative": "Ironclad Defense confirmed a denial-of-service attack affecting approximately 359547 user accounts. The incident occurred via a third-party vendor misconfiguration. The company has notified affected customers.",
+      "discoveredDate": "2026-04-19",
+      "disclosedDate": "2025-03-19",
+      "recordsAffected": 605574,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Brightline Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "Brightline Corp confirmed a breach affecting approximately 3223436 user accounts. The incident occurred via a phishing email targeting employees. The company has notified regulators.",
+      "discoveredDate": "2025-09-04",
+      "disclosedDate": "2026-01-09",
+      "recordsAffected": 1583898,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "NeuroLeap",
+      "category": "Cybersecurity Incident",
+      "narrative": "NeuroLeap confirmed a ransomware attack affecting approximately 150073 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified affected customers.",
+      "discoveredDate": "2026-06-27",
+      "disclosedDate": "2025-10-16",
+      "recordsAffected": 4898558,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Brightline Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "Brightline Corp confirmed a denial-of-service attack affecting approximately 2785346 user accounts. The incident occurred via a third-party vendor misconfiguration. The company has notified affected customers.",
+      "discoveredDate": "2026-08-19",
+      "disclosedDate": "2025-10-31",
+      "recordsAffected": 1589956,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Brandt Automotive AG",
+      "category": "Cybersecurity Incident",
+      "narrative": "Brandt Automotive AG confirmed a breach affecting approximately 4439294 customer records. The incident occurred via a third-party vendor misconfiguration. The company has notified regulators.",
+      "discoveredDate": "2025-10-05",
+      "disclosedDate": "2025-06-30",
+      "recordsAffected": 3331425,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Tidewater Shipping",
+      "category": "Cybersecurity Incident",
+      "narrative": "Tidewater Shipping confirmed a phishing campaign affecting approximately 2785938 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified law enforcement.",
+      "discoveredDate": "2025-01-26",
+      "disclosedDate": "2025-05-27",
+      "recordsAffected": 299585,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Brightline Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "Brightline Corp confirmed a breach affecting approximately 2719468 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2026-06-01",
+      "disclosedDate": "2025-02-03",
+      "recordsAffected": 2661327,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Vertex Holdings",
+      "category": "Cybersecurity Incident",
+      "narrative": "Vertex Holdings confirmed a ransomware attack affecting approximately 1606866 user accounts. The incident occurred via a compromised admin credential. The company has notified affected customers.",
+      "discoveredDate": "2025-09-11",
+      "disclosedDate": "2025-08-18",
+      "recordsAffected": 3505093,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "NeuroLeap",
+      "category": "Cybersecurity Incident",
+      "narrative": "NeuroLeap confirmed a ransomware attack affecting approximately 64636 user accounts. The incident occurred via a compromised admin credential. The company has notified law enforcement.",
+      "discoveredDate": "2026-01-13",
+      "disclosedDate": "2026-12-18",
+      "recordsAffected": 2548854,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Falcon Robotics",
+      "category": "Cybersecurity Incident",
+      "narrative": "Falcon Robotics confirmed a breach affecting approximately 34311 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified regulators.",
+      "discoveredDate": "2026-02-20",
+      "disclosedDate": "2025-09-27",
+      "recordsAffected": 1966955,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Oceanic Carriers Ltd.",
+      "category": "Cybersecurity Incident",
+      "narrative": "Oceanic Carriers Ltd. confirmed a denial-of-service attack affecting approximately 286864 internal systems. The incident occurred via a phishing email targeting employees. The company has notified regulators.",
+      "discoveredDate": "2026-04-19",
+      "disclosedDate": "2025-01-11",
+      "recordsAffected": 2271187,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Vertex Holdings",
+      "category": "Cybersecurity Incident",
+      "narrative": "Vertex Holdings confirmed a breach affecting approximately 1552968 user accounts. The incident occurred via a phishing email targeting employees. The company has notified law enforcement.",
+      "discoveredDate": "2026-11-28",
+      "disclosedDate": "2025-08-18",
+      "recordsAffected": 1789806,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Brightline Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "Brightline Corp confirmed a denial-of-service attack affecting approximately 4532104 user accounts. The incident occurred via a compromised admin credential. The company has notified law enforcement.",
+      "discoveredDate": "2025-04-22",
+      "disclosedDate": "2026-04-10",
+      "recordsAffected": 3185852,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Solace Health",
+      "category": "Cybersecurity Incident",
+      "narrative": "Solace Health confirmed a breach affecting approximately 2984650 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified affected customers.",
+      "discoveredDate": "2025-08-31",
+      "disclosedDate": "2026-12-07",
+      "recordsAffected": 4731145,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Nexora Inc.",
+      "category": "Cybersecurity Incident",
+      "narrative": "Nexora Inc. confirmed a breach affecting approximately 489872 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2026-01-07",
+      "disclosedDate": "2026-08-27",
+      "recordsAffected": 714326,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Vantix Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "Vantix Corp confirmed a ransomware attack affecting approximately 2084911 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified affected customers.",
+      "discoveredDate": "2026-08-26",
+      "disclosedDate": "2025-08-05",
+      "recordsAffected": 3162379,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Meridian Financial",
+      "category": "Cybersecurity Incident",
+      "narrative": "Meridian Financial confirmed a denial-of-service attack affecting approximately 244292 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2025-11-04",
+      "disclosedDate": "2025-02-14",
+      "recordsAffected": 3245545,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Apex Pharmaceuticals",
+      "category": "Cybersecurity Incident",
+      "narrative": "Apex Pharmaceuticals confirmed a phishing campaign affecting approximately 2987479 customer records. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2025-07-27",
+      "disclosedDate": "2026-01-13",
+      "recordsAffected": 3928189,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "GlobalBank",
+      "category": "Cybersecurity Incident",
+      "narrative": "GlobalBank confirmed a denial-of-service attack affecting approximately 3216105 user accounts. The incident occurred via a third-party vendor misconfiguration. The company has notified law enforcement.",
+      "discoveredDate": "2025-09-25",
+      "disclosedDate": "2026-02-06",
+      "recordsAffected": 1519333,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Crestview Properties",
+      "category": "Cybersecurity Incident",
+      "narrative": "Crestview Properties confirmed a phishing campaign affecting approximately 3578334 customer records. The incident occurred via a phishing email targeting employees. The company has notified affected customers.",
+      "discoveredDate": "2025-04-24",
+      "disclosedDate": "2026-08-18",
+      "recordsAffected": 1353143,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Nexora Inc.",
+      "category": "Cybersecurity Incident",
+      "narrative": "Nexora Inc. confirmed a ransomware attack affecting approximately 3223046 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified regulators.",
+      "discoveredDate": "2026-07-29",
+      "disclosedDate": "2026-03-23",
+      "recordsAffected": 4309436,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "RouteSense",
+      "category": "Cybersecurity Incident",
+      "narrative": "RouteSense confirmed a breach affecting approximately 231371 internal systems. The incident occurred via a phishing email targeting employees. The company has notified affected customers.",
+      "discoveredDate": "2025-01-04",
+      "disclosedDate": "2026-08-25",
+      "recordsAffected": 580452,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Brandt Automotive AG",
+      "category": "Cybersecurity Incident",
+      "narrative": "Brandt Automotive AG confirmed a breach affecting approximately 4671945 customer records. The incident occurred via a compromised admin credential. The company has notified regulators.",
+      "discoveredDate": "2025-02-20",
+      "disclosedDate": "2025-07-21",
+      "recordsAffected": 1150297,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Apex Pharmaceuticals",
+      "category": "Cybersecurity Incident",
+      "narrative": "Apex Pharmaceuticals confirmed a denial-of-service attack affecting approximately 1420028 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified affected customers.",
+      "discoveredDate": "2026-11-16",
+      "disclosedDate": "2026-11-14",
+      "recordsAffected": 4404647,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Falcon Robotics",
+      "category": "Cybersecurity Incident",
+      "narrative": "Falcon Robotics confirmed a denial-of-service attack affecting approximately 4168769 customer records. The incident occurred via a third-party vendor misconfiguration. The company has notified affected customers.",
+      "discoveredDate": "2026-11-19",
+      "disclosedDate": "2026-08-26",
+      "recordsAffected": 3903537,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Apex Pharmaceuticals",
+      "category": "Cybersecurity Incident",
+      "narrative": "Apex Pharmaceuticals confirmed a denial-of-service attack affecting approximately 4259001 customer records. The incident occurred via a third-party vendor misconfiguration. The company has notified regulators.",
+      "discoveredDate": "2026-07-31",
+      "disclosedDate": "2025-12-10",
+      "recordsAffected": 3590278,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Stratos Logistics",
+      "category": "Cybersecurity Incident",
+      "narrative": "Stratos Logistics confirmed a denial-of-service attack affecting approximately 246318 user accounts. The incident occurred via a compromised admin credential. The company has notified regulators.",
+      "discoveredDate": "2026-10-13",
+      "disclosedDate": "2025-11-22",
+      "recordsAffected": 4998085,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Marlow & Co.",
+      "category": "Cybersecurity Incident",
+      "narrative": "Marlow & Co. confirmed a breach affecting approximately 4983121 customer records. The incident occurred via a phishing email targeting employees. The company has notified regulators.",
+      "discoveredDate": "2025-12-29",
+      "disclosedDate": "2025-05-04",
+      "recordsAffected": 1726747,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Marlow & Co.",
+      "category": "Cybersecurity Incident",
+      "narrative": "Marlow & Co. confirmed a ransomware attack affecting approximately 4782561 internal systems. The incident occurred via a compromised admin credential. The company has notified affected customers.",
+      "discoveredDate": "2026-06-28",
+      "disclosedDate": "2026-11-18",
+      "recordsAffected": 1475557,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Vertex Holdings",
+      "category": "Cybersecurity Incident",
+      "narrative": "Vertex Holdings confirmed a breach affecting approximately 4170658 user accounts. The incident occurred via a third-party vendor misconfiguration. The company has notified affected customers.",
+      "discoveredDate": "2026-04-24",
+      "disclosedDate": "2025-09-30",
+      "recordsAffected": 4413526,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Meridian Financial",
+      "category": "Cybersecurity Incident",
+      "narrative": "Meridian Financial confirmed a denial-of-service attack affecting approximately 1596593 user accounts. The incident occurred via a third-party vendor misconfiguration. The company has notified law enforcement.",
+      "discoveredDate": "2025-05-14",
+      "disclosedDate": "2025-04-26",
+      "recordsAffected": 4120957,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Aurora Biotech",
+      "category": "Cybersecurity Incident",
+      "narrative": "Aurora Biotech confirmed a denial-of-service attack affecting approximately 2376870 user accounts. The incident occurred via a compromised admin credential. The company has notified law enforcement.",
+      "discoveredDate": "2025-09-02",
+      "disclosedDate": "2026-01-18",
+      "recordsAffected": 2804181,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Cedarwood Group",
+      "category": "Cybersecurity Incident",
+      "narrative": "Cedarwood Group confirmed a ransomware attack affecting approximately 3137639 user accounts. The incident occurred via a compromised admin credential. The company has notified regulators.",
+      "discoveredDate": "2025-07-01",
+      "disclosedDate": "2025-12-26",
+      "recordsAffected": 1222953,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "TechGiant Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "TechGiant Corp confirmed a breach affecting approximately 1688954 customer records. The incident occurred via a compromised admin credential. The company has notified affected customers.",
+      "discoveredDate": "2026-03-13",
+      "disclosedDate": "2026-10-18",
+      "recordsAffected": 4858027,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Helios Energy",
+      "category": "Cybersecurity Incident",
+      "narrative": "Helios Energy confirmed a denial-of-service attack affecting approximately 4127988 customer records. The incident occurred via a third-party vendor misconfiguration. The company has notified law enforcement.",
+      "discoveredDate": "2026-03-07",
+      "disclosedDate": "2026-08-23",
+      "recordsAffected": 4835093,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Cedarwood Group",
+      "category": "Cybersecurity Incident",
+      "narrative": "Cedarwood Group confirmed a phishing campaign affecting approximately 2014671 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified regulators.",
+      "discoveredDate": "2026-10-05",
+      "disclosedDate": "2025-03-20",
+      "recordsAffected": 2067857,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Ironclad Defense",
+      "category": "Cybersecurity Incident",
+      "narrative": "Ironclad Defense confirmed a ransomware attack affecting approximately 342235 user accounts. The incident occurred via a compromised admin credential. The company has notified law enforcement.",
+      "discoveredDate": "2025-05-16",
+      "disclosedDate": "2026-06-12",
+      "recordsAffected": 4015067,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Pinnacle Mutual",
+      "category": "Cybersecurity Incident",
+      "narrative": "Pinnacle Mutual confirmed a ransomware attack affecting approximately 2773409 user accounts. The incident occurred via a phishing email targeting employees. The company has notified affected customers.",
+      "discoveredDate": "2026-12-08",
+      "disclosedDate": "2025-06-25",
+      "recordsAffected": 456804,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Vantix Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "Vantix Corp confirmed a phishing campaign affecting approximately 4614176 user accounts. The incident occurred via an unpatched VPN appliance. The company has notified affected customers.",
+      "discoveredDate": "2026-06-01",
+      "disclosedDate": "2025-05-07",
+      "recordsAffected": 964089,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Ironclad Defense",
+      "category": "Cybersecurity Incident",
+      "narrative": "Ironclad Defense confirmed a ransomware attack affecting approximately 3392546 internal systems. The incident occurred via a phishing email targeting employees. The company has notified affected customers.",
+      "discoveredDate": "2026-01-13",
+      "disclosedDate": "2025-05-06",
+      "recordsAffected": 3802134,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Lumina Pharma",
+      "category": "Cybersecurity Incident",
+      "narrative": "Lumina Pharma confirmed a ransomware attack affecting approximately 1079838 customer records. The incident occurred via a phishing email targeting employees. The company has notified regulators.",
+      "discoveredDate": "2026-03-28",
+      "disclosedDate": "2026-10-23",
+      "recordsAffected": 3869515,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Granite Capital",
+      "category": "Cybersecurity Incident",
+      "narrative": "Granite Capital confirmed a breach affecting approximately 2059295 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2026-03-26",
+      "disclosedDate": "2026-01-18",
+      "recordsAffected": 475407,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Granite Capital",
+      "category": "Cybersecurity Incident",
+      "narrative": "Granite Capital confirmed a denial-of-service attack affecting approximately 4161930 internal systems. The incident occurred via a compromised admin credential. The company has notified law enforcement.",
+      "discoveredDate": "2025-03-22",
+      "disclosedDate": "2026-04-15",
+      "recordsAffected": 2532081,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Brightline Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "Brightline Corp confirmed a ransomware attack affecting approximately 2537220 customer records. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2025-11-23",
+      "disclosedDate": "2025-07-31",
+      "recordsAffected": 2943849,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Northgate Retail",
+      "category": "Cybersecurity Incident",
+      "narrative": "Northgate Retail confirmed a breach affecting approximately 586378 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified affected customers.",
+      "discoveredDate": "2025-12-27",
+      "disclosedDate": "2025-02-02",
+      "recordsAffected": 4939234,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Innotech Semiconductor",
+      "category": "Cybersecurity Incident",
+      "narrative": "Innotech Semiconductor confirmed a denial-of-service attack affecting approximately 1334738 customer records. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2025-02-05",
+      "disclosedDate": "2025-07-12",
+      "recordsAffected": 3202159,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Falcon Robotics",
+      "category": "Cybersecurity Incident",
+      "narrative": "Falcon Robotics confirmed a phishing campaign affecting approximately 3513966 customer records. The incident occurred via an unpatched VPN appliance. The company has notified regulators.",
+      "discoveredDate": "2025-07-24",
+      "disclosedDate": "2026-08-14",
+      "recordsAffected": 852383,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Ironclad Defense",
+      "category": "Cybersecurity Incident",
+      "narrative": "Ironclad Defense confirmed a denial-of-service attack affecting approximately 3873892 customer records. The incident occurred via an unpatched VPN appliance. The company has notified affected customers.",
+      "discoveredDate": "2025-01-17",
+      "disclosedDate": "2026-02-14",
+      "recordsAffected": 4813569,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Pinnacle Mutual",
+      "category": "Cybersecurity Incident",
+      "narrative": "Pinnacle Mutual confirmed a phishing campaign affecting approximately 2241558 customer records. The incident occurred via a third-party vendor misconfiguration. The company has notified law enforcement.",
+      "discoveredDate": "2025-03-11",
+      "disclosedDate": "2025-01-17",
+      "recordsAffected": 2525256,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Brandt Automotive AG",
+      "category": "Cybersecurity Incident",
+      "narrative": "Brandt Automotive AG confirmed a denial-of-service attack affecting approximately 4984483 user accounts. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2025-07-17",
+      "disclosedDate": "2025-12-24",
+      "recordsAffected": 2345431,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Quantix Systems",
+      "category": "Cybersecurity Incident",
+      "narrative": "Quantix Systems confirmed a breach affecting approximately 905938 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified law enforcement.",
+      "discoveredDate": "2026-07-13",
+      "disclosedDate": "2026-10-18",
+      "recordsAffected": 3496799,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Cedarwood Group",
+      "category": "Cybersecurity Incident",
+      "narrative": "Cedarwood Group confirmed a ransomware attack affecting approximately 4927600 customer records. The incident occurred via an unpatched VPN appliance. The company has notified affected customers.",
+      "discoveredDate": "2025-11-25",
+      "disclosedDate": "2025-08-04",
+      "recordsAffected": 4444800,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Helios Grid",
+      "category": "Cybersecurity Incident",
+      "narrative": "Helios Grid confirmed a breach affecting approximately 855114 customer records. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2026-05-27",
+      "disclosedDate": "2025-02-08",
+      "recordsAffected": 1592529,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Falcon Robotics",
+      "category": "Cybersecurity Incident",
+      "narrative": "Falcon Robotics confirmed a phishing campaign affecting approximately 3328714 customer records. The incident occurred via a third-party vendor misconfiguration. The company has notified affected customers.",
+      "discoveredDate": "2025-10-21",
+      "disclosedDate": "2026-12-05",
+      "recordsAffected": 1363682,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Orbital Dynamics",
+      "category": "Cybersecurity Incident",
+      "narrative": "Orbital Dynamics confirmed a phishing campaign affecting approximately 2814504 user accounts. The incident occurred via an unpatched VPN appliance. The company has notified affected customers.",
+      "discoveredDate": "2025-06-16",
+      "disclosedDate": "2025-01-04",
+      "recordsAffected": 1502070,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "TechGiant Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "TechGiant Corp confirmed a ransomware attack affecting approximately 2876241 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified affected customers.",
+      "discoveredDate": "2026-09-30",
+      "disclosedDate": "2026-12-28",
+      "recordsAffected": 1432851,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "GlobalBank",
+      "category": "Cybersecurity Incident",
+      "narrative": "GlobalBank confirmed a ransomware attack affecting approximately 4788284 user accounts. The incident occurred via a third-party vendor misconfiguration. The company has notified affected customers.",
+      "discoveredDate": "2025-03-27",
+      "disclosedDate": "2026-04-01",
+      "recordsAffected": 2074604,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Pinnacle Mutual",
+      "category": "Cybersecurity Incident",
+      "narrative": "Pinnacle Mutual confirmed a phishing campaign affecting approximately 3238952 user accounts. The incident occurred via a third-party vendor misconfiguration. The company has notified law enforcement.",
+      "discoveredDate": "2025-12-15",
+      "disclosedDate": "2025-09-23",
+      "recordsAffected": 3971808,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "RouteSense",
+      "category": "Cybersecurity Incident",
+      "narrative": "RouteSense confirmed a breach affecting approximately 3509061 customer records. The incident occurred via a phishing email targeting employees. The company has notified law enforcement.",
+      "discoveredDate": "2026-06-23",
+      "disclosedDate": "2025-03-20",
+      "recordsAffected": 441772,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Lumina Pharma",
+      "category": "Cybersecurity Incident",
+      "narrative": "Lumina Pharma confirmed a phishing campaign affecting approximately 918954 user accounts. The incident occurred via a phishing email targeting employees. The company has notified affected customers.",
+      "discoveredDate": "2025-05-17",
+      "disclosedDate": "2025-03-18",
+      "recordsAffected": 2189012,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "RouteSense",
+      "category": "Cybersecurity Incident",
+      "narrative": "RouteSense confirmed a ransomware attack affecting approximately 13817 customer records. The incident occurred via a phishing email targeting employees. The company has notified affected customers.",
+      "discoveredDate": "2026-10-11",
+      "disclosedDate": "2025-04-20",
+      "recordsAffected": 4100323,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Marlow & Co.",
+      "category": "Cybersecurity Incident",
+      "narrative": "Marlow & Co. confirmed a breach affecting approximately 3222583 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified law enforcement.",
+      "discoveredDate": "2025-12-12",
+      "disclosedDate": "2026-03-23",
+      "recordsAffected": 2133096,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Northgate Retail",
+      "category": "Cybersecurity Incident",
+      "narrative": "Northgate Retail confirmed a phishing campaign affecting approximately 2273352 customer records. The incident occurred via a phishing email targeting employees. The company has notified regulators.",
+      "discoveredDate": "2026-11-22",
+      "disclosedDate": "2025-07-21",
+      "recordsAffected": 3656951,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Solace Health",
+      "category": "Cybersecurity Incident",
+      "narrative": "Solace Health confirmed a breach affecting approximately 1188418 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2025-03-10",
+      "disclosedDate": "2025-12-03",
+      "recordsAffected": 3626282,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Ironclad Defense",
+      "category": "Cybersecurity Incident",
+      "narrative": "Ironclad Defense confirmed a breach affecting approximately 3694652 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified law enforcement.",
+      "discoveredDate": "2026-01-18",
+      "disclosedDate": "2026-04-30",
+      "recordsAffected": 4613703,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Lumina Pharma",
+      "category": "Cybersecurity Incident",
+      "narrative": "Lumina Pharma confirmed a breach affecting approximately 2771473 customer records. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2025-07-02",
+      "disclosedDate": "2025-06-24",
+      "recordsAffected": 728436,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Meridian Financial",
+      "category": "Cybersecurity Incident",
+      "narrative": "Meridian Financial confirmed a breach affecting approximately 2385153 customer records. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2025-04-26",
+      "disclosedDate": "2025-10-25",
+      "recordsAffected": 934076,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Nexora Inc.",
+      "category": "Cybersecurity Incident",
+      "narrative": "Nexora Inc. confirmed a breach affecting approximately 1825287 internal systems. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2026-12-22",
+      "disclosedDate": "2026-02-11",
+      "recordsAffected": 4852293,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Lumina Pharma",
+      "category": "Cybersecurity Incident",
+      "narrative": "Lumina Pharma confirmed a breach affecting approximately 2396640 customer records. The incident occurred via a compromised admin credential. The company has notified affected customers.",
+      "discoveredDate": "2025-06-07",
+      "disclosedDate": "2025-01-06",
+      "recordsAffected": 1022557,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "TechGiant Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "TechGiant Corp confirmed a breach affecting approximately 916578 user accounts. The incident occurred via an unpatched VPN appliance. The company has notified regulators.",
+      "discoveredDate": "2025-06-05",
+      "disclosedDate": "2025-02-22",
+      "recordsAffected": 4255380,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Apex Pharmaceuticals",
+      "category": "Cybersecurity Incident",
+      "narrative": "Apex Pharmaceuticals confirmed a phishing campaign affecting approximately 3666089 internal systems. The incident occurred via a compromised admin credential. The company has notified affected customers.",
+      "discoveredDate": "2026-01-08",
+      "disclosedDate": "2026-10-02",
+      "recordsAffected": 2503891,
+      "regulatorNotified": true
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Apex Pharmaceuticals",
+      "category": "Cybersecurity Incident",
+      "narrative": "Apex Pharmaceuticals confirmed a ransomware attack affecting approximately 3896870 customer records. The incident occurred via a third-party vendor misconfiguration. The company has notified regulators.",
+      "discoveredDate": "2026-11-09",
+      "disclosedDate": "2026-01-30",
+      "recordsAffected": 3844115,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Vantix Corp",
+      "category": "Cybersecurity Incident",
+      "narrative": "Vantix Corp confirmed a breach affecting approximately 3502532 user accounts. The incident occurred via an unpatched VPN appliance. The company has notified law enforcement.",
+      "discoveredDate": "2026-10-17",
+      "disclosedDate": "2026-08-14",
+      "recordsAffected": 1048124,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Cedarwood Group",
+      "category": "Cybersecurity Incident",
+      "narrative": "Cedarwood Group confirmed a ransomware attack affecting approximately 963609 internal systems. The incident occurred via a third-party vendor misconfiguration. The company has notified regulators.",
+      "discoveredDate": "2025-04-11",
+      "disclosedDate": "2025-07-15",
+      "recordsAffected": 527042,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Innotech Semiconductor",
+      "category": "Cybersecurity Incident",
+      "narrative": "Innotech Semiconductor confirmed a ransomware attack affecting approximately 1836437 customer records. The incident occurred via an unpatched VPN appliance. The company has notified affected customers.",
+      "discoveredDate": "2026-07-01",
+      "disclosedDate": "2025-06-24",
+      "recordsAffected": 1988223,
+      "regulatorNotified": false
+    }
+  },
+  {
+    "incidentReport": {
+      "company": "Orbital Dynamics",
+      "category": "Cybersecurity Incident",
+      "narrative": "Orbital Dynamics confirmed a phishing campaign affecting approximately 113765 internal systems. The incident occurred via a phishing email targeting employees. The company has notified regulators.",
+      "discoveredDate": "2025-09-15",
+      "disclosedDate": "2026-02-09",
+      "recordsAffected": 1470921,
+      "regulatorNotified": false
+    }
+  }
+]

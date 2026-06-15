@@ -1,0 +1,802 @@
+[
+  {
+    "spaceNews": {
+      "agency": "NASA",
+      "mission": "Starship Flight",
+      "narrative": "NASA completed an integrated flight test with a successful booster catch. The mission will carry a crew of 3 astronauts.",
+      "date": "2025-10-16"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "JUICE",
+      "narrative": "JAXA confirmed a successful gravity assist maneuver. The mission will carry a crew of 7 astronauts.",
+      "date": "2026-06-28"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Chandrayaan",
+      "narrative": "ESA completed the deployment of a new satellite constellation. The spacecraft is now on course for arrival in 2032.",
+      "date": "2025-06-30"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "NASA",
+      "mission": "Mars Sample Return",
+      "narrative": "NASA announced the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-09-10"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Mars Sample Return",
+      "narrative": "SpaceX completed an integrated flight test with a successful booster catch. The mission will carry a crew of 5 astronauts.",
+      "date": "2026-01-28"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Mars Sample Return",
+      "narrative": "JAXA confirmed a successful gravity assist maneuver. The mission will carry a crew of 6 astronauts.",
+      "date": "2025-05-14"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Mars Sample Return 11",
+      "narrative": "ISRO announced the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-11-13"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Mars Sample Return",
+      "narrative": "ISRO announced the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-04-09"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Mars Sample Return",
+      "narrative": "JAXA completed the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-03-22"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Chandrayaan",
+      "narrative": "ESA completed an integrated flight test with a successful booster catch. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-05-19"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Artemis IV 18",
+      "narrative": "ISRO announced the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-12-07"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Artemis IV 9",
+      "narrative": "ISRO announced a successful gravity assist maneuver. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-03-09"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Europa Clipper",
+      "narrative": "ESA completed the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-09-30"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Mars Sample Return",
+      "narrative": "Roscosmos confirmed the deployment of a new satellite constellation. The mission will carry a crew of 6 astronauts.",
+      "date": "2025-01-21"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "NASA",
+      "mission": "Chandrayaan",
+      "narrative": "NASA confirmed a six-month delay for its crewed lunar mission. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-09-19"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Chandrayaan",
+      "narrative": "ESA completed the deployment of a new satellite constellation. The spacecraft is now on course for arrival in 2028.",
+      "date": "2025-07-06"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Artemis IV",
+      "narrative": "SpaceX announced an integrated flight test with a successful booster catch. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-02-13"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Mars Sample Return",
+      "narrative": "JAXA confirmed a six-month delay for its crewed lunar mission. The mission will carry a crew of 7 astronauts.",
+      "date": "2025-01-02"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "JUICE",
+      "narrative": "ISRO announced the deployment of a new satellite constellation. The mission will carry a crew of 3 astronauts.",
+      "date": "2026-11-06"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Europa Clipper",
+      "narrative": "ESA completed an integrated flight test with a successful booster catch. The spacecraft is now on course for arrival in 2032.",
+      "date": "2026-03-10"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Mars Sample Return",
+      "narrative": "SpaceX completed an integrated flight test with a successful booster catch. The mission will carry a crew of 6 astronauts.",
+      "date": "2025-12-20"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "NASA",
+      "mission": "Europa Clipper 15",
+      "narrative": "NASA confirmed an integrated flight test with a successful booster catch. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-08-11"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Starship Flight",
+      "narrative": "SpaceX confirmed an integrated flight test with a successful booster catch. The spacecraft is now on course for arrival in 2031.",
+      "date": "2026-01-18"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Europa Clipper",
+      "narrative": "ISRO announced the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-05-14"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "JUICE",
+      "narrative": "Roscosmos announced an integrated flight test with a successful booster catch. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-03-13"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "NASA",
+      "mission": "JUICE",
+      "narrative": "NASA completed the deployment of a new satellite constellation. The spacecraft is now on course for arrival in 2028.",
+      "date": "2025-01-02"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Europa Clipper 6",
+      "narrative": "Roscosmos completed a six-month delay for its crewed lunar mission. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-08-14"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Artemis IV",
+      "narrative": "JAXA announced the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-05-25"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "JUICE",
+      "narrative": "ISRO completed a six-month delay for its crewed lunar mission. The mission will carry a crew of 5 astronauts.",
+      "date": "2025-10-24"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "JUICE",
+      "narrative": "ESA completed a successful gravity assist maneuver. The mission will carry a crew of 7 astronauts.",
+      "date": "2025-06-07"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Starship Flight",
+      "narrative": "SpaceX completed an integrated flight test with a successful booster catch. The spacecraft is now on course for arrival in 2029.",
+      "date": "2025-11-30"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Europa Clipper",
+      "narrative": "JAXA announced the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-01-11"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Chandrayaan",
+      "narrative": "Roscosmos completed a six-month delay for its crewed lunar mission. The mission will carry a crew of 7 astronauts.",
+      "date": "2026-06-20"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Starship Flight",
+      "narrative": "ISRO announced the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-03-02"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Mars Sample Return",
+      "narrative": "ISRO confirmed a successful gravity assist maneuver. The mission will carry a crew of 7 astronauts.",
+      "date": "2025-09-24"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Mars Sample Return",
+      "narrative": "JAXA completed a successful gravity assist maneuver. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-08-31"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "NASA",
+      "mission": "Chandrayaan",
+      "narrative": "NASA announced an integrated flight test with a successful booster catch. The spacecraft is now on course for arrival in 2030.",
+      "date": "2025-08-17"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Artemis IV",
+      "narrative": "JAXA confirmed an integrated flight test with a successful booster catch. The mission will carry a crew of 5 astronauts.",
+      "date": "2025-01-17"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "NASA",
+      "mission": "Mars Sample Return",
+      "narrative": "NASA announced a successful gravity assist maneuver. The mission will carry a crew of 7 astronauts.",
+      "date": "2026-01-03"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Artemis IV",
+      "narrative": "ISRO confirmed the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-12-31"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Artemis IV",
+      "narrative": "ISRO completed a six-month delay for its crewed lunar mission. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-11-01"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Starship Flight",
+      "narrative": "SpaceX completed the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-03-02"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Starship Flight",
+      "narrative": "SpaceX completed a successful gravity assist maneuver. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-07-12"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Europa Clipper",
+      "narrative": "Roscosmos completed a six-month delay for its crewed lunar mission. The spacecraft is now on course for arrival in 2030.",
+      "date": "2026-06-14"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Chandrayaan",
+      "narrative": "JAXA confirmed the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-08-25"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Europa Clipper",
+      "narrative": "JAXA completed a six-month delay for its crewed lunar mission. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-07-17"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Europa Clipper 5",
+      "narrative": "ESA completed a successful gravity assist maneuver. The mission will carry a crew of 3 astronauts.",
+      "date": "2025-05-12"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Chandrayaan",
+      "narrative": "Roscosmos announced an integrated flight test with a successful booster catch. The mission will carry a crew of 5 astronauts.",
+      "date": "2025-03-07"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Europa Clipper",
+      "narrative": "ESA completed an integrated flight test with a successful booster catch. The spacecraft is now on course for arrival in 2030.",
+      "date": "2026-05-09"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "NASA",
+      "mission": "Mars Sample Return 20",
+      "narrative": "NASA confirmed an integrated flight test with a successful booster catch. The mission will carry a crew of 3 astronauts.",
+      "date": "2026-08-28"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Europa Clipper",
+      "narrative": "SpaceX announced the deployment of a new satellite constellation. The spacecraft is now on course for arrival in 2030.",
+      "date": "2026-07-26"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Starship Flight 12",
+      "narrative": "JAXA announced a successful gravity assist maneuver. The spacecraft is now on course for arrival in 2032.",
+      "date": "2026-07-24"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Mars Sample Return 14",
+      "narrative": "Roscosmos confirmed a six-month delay for its crewed lunar mission. The mission will carry a crew of 7 astronauts.",
+      "date": "2026-07-15"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Starship Flight",
+      "narrative": "ISRO confirmed a successful gravity assist maneuver. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-03-26"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Chandrayaan",
+      "narrative": "JAXA announced a successful gravity assist maneuver. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-02-24"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Europa Clipper",
+      "narrative": "SpaceX announced an integrated flight test with a successful booster catch. The spacecraft is now on course for arrival in 2031.",
+      "date": "2026-02-27"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Mars Sample Return",
+      "narrative": "SpaceX confirmed the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-09-09"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "NASA",
+      "mission": "Artemis IV",
+      "narrative": "NASA confirmed an integrated flight test with a successful booster catch. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-07-14"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "NASA",
+      "mission": "Chandrayaan",
+      "narrative": "NASA announced an integrated flight test with a successful booster catch. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-11-25"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Chandrayaan 1",
+      "narrative": "SpaceX announced a six-month delay for its crewed lunar mission. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-10-20"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Mars Sample Return",
+      "narrative": "JAXA announced the deployment of a new satellite constellation. The spacecraft is now on course for arrival in 2030.",
+      "date": "2026-03-22"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "NASA",
+      "mission": "Chandrayaan 18",
+      "narrative": "NASA completed the deployment of a new satellite constellation. The spacecraft is now on course for arrival in 2029.",
+      "date": "2026-10-12"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Europa Clipper",
+      "narrative": "SpaceX confirmed a successful gravity assist maneuver. The spacecraft is now on course for arrival in 2030.",
+      "date": "2026-03-30"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Mars Sample Return",
+      "narrative": "SpaceX confirmed a successful gravity assist maneuver. The mission will carry a crew of 5 astronauts.",
+      "date": "2025-06-09"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Europa Clipper",
+      "narrative": "ISRO confirmed a six-month delay for its crewed lunar mission. The spacecraft is now on course for arrival in 2028.",
+      "date": "2025-01-01"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Starship Flight",
+      "narrative": "ESA confirmed the deployment of a new satellite constellation. The spacecraft is now on course for arrival in 2030.",
+      "date": "2025-02-21"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Starship Flight 10",
+      "narrative": "SpaceX confirmed an integrated flight test with a successful booster catch. The spacecraft is now on course for arrival in 2028.",
+      "date": "2026-04-30"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Europa Clipper 16",
+      "narrative": "ESA completed the deployment of a new satellite constellation. The mission will carry a crew of 3 astronauts.",
+      "date": "2025-10-04"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Chandrayaan",
+      "narrative": "SpaceX confirmed the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-06-30"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "JUICE",
+      "narrative": "ISRO completed a six-month delay for its crewed lunar mission. The spacecraft is now on course for arrival in 2030.",
+      "date": "2025-08-26"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Europa Clipper",
+      "narrative": "Roscosmos completed the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-12-25"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Europa Clipper",
+      "narrative": "JAXA completed an integrated flight test with a successful booster catch. The spacecraft is now on course for arrival in 2030.",
+      "date": "2025-04-30"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Artemis IV",
+      "narrative": "ESA completed an integrated flight test with a successful booster catch. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-09-08"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Artemis IV",
+      "narrative": "Roscosmos confirmed an integrated flight test with a successful booster catch. The spacecraft is now on course for arrival in 2030.",
+      "date": "2025-09-14"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Europa Clipper",
+      "narrative": "Roscosmos confirmed the deployment of a new satellite constellation. The mission will carry a crew of 7 astronauts.",
+      "date": "2025-05-26"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Chandrayaan 15",
+      "narrative": "ESA announced an integrated flight test with a successful booster catch. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-03-25"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Chandrayaan",
+      "narrative": "JAXA announced an integrated flight test with a successful booster catch. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-11-16"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Starship Flight 6",
+      "narrative": "JAXA completed a six-month delay for its crewed lunar mission. The mission will carry a crew of 7 astronauts.",
+      "date": "2025-11-28"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Artemis IV",
+      "narrative": "JAXA announced a six-month delay for its crewed lunar mission. The spacecraft is now on course for arrival in 2029.",
+      "date": "2025-11-26"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "JUICE 11",
+      "narrative": "JAXA completed a six-month delay for its crewed lunar mission. The spacecraft is now on course for arrival in 2029.",
+      "date": "2025-11-07"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "JUICE",
+      "narrative": "ESA completed the deployment of a new satellite constellation. The mission will carry a crew of 2 astronauts.",
+      "date": "2026-09-17"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Starship Flight",
+      "narrative": "ESA confirmed the deployment of a new satellite constellation. The mission will carry a crew of 4 astronauts.",
+      "date": "2026-01-16"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Mars Sample Return",
+      "narrative": "ESA announced an integrated flight test with a successful booster catch. The mission will carry a crew of 6 astronauts.",
+      "date": "2026-08-08"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Starship Flight",
+      "narrative": "Roscosmos completed a six-month delay for its crewed lunar mission. The mission will carry a crew of 6 astronauts.",
+      "date": "2026-06-22"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Chandrayaan",
+      "narrative": "Roscosmos completed an integrated flight test with a successful booster catch. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-10-30"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Starship Flight",
+      "narrative": "JAXA announced a successful gravity assist maneuver. The mission will carry a crew of 5 astronauts.",
+      "date": "2025-02-18"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Europa Clipper",
+      "narrative": "JAXA completed a successful gravity assist maneuver. The spacecraft is now on course for arrival in 2031.",
+      "date": "2025-01-28"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Europa Clipper",
+      "narrative": "JAXA announced an integrated flight test with a successful booster catch. The mission will carry a crew of 4 astronauts.",
+      "date": "2026-12-04"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "JUICE 12",
+      "narrative": "ISRO completed a six-month delay for its crewed lunar mission. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-02-14"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Chandrayaan",
+      "narrative": "ESA completed a six-month delay for its crewed lunar mission. The mission will carry a crew of 7 astronauts.",
+      "date": "2026-03-29"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Starship Flight",
+      "narrative": "JAXA completed a successful gravity assist maneuver. The mission will carry a crew of 5 astronauts.",
+      "date": "2026-04-05"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Starship Flight",
+      "narrative": "JAXA announced a successful gravity assist maneuver. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-11-08"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ISRO",
+      "mission": "Artemis IV",
+      "narrative": "ISRO announced the deployment of a new satellite constellation. The spacecraft is now on course for arrival in 2028.",
+      "date": "2026-03-29"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "SpaceX",
+      "mission": "Starship Flight",
+      "narrative": "SpaceX completed the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-11-20"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "Artemis IV",
+      "narrative": "JAXA completed the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2026-11-19"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "JUICE 11",
+      "narrative": "JAXA completed an integrated flight test with a successful booster catch. The mission will carry a crew of 3 astronauts.",
+      "date": "2026-01-09"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "ESA",
+      "mission": "Mars Sample Return",
+      "narrative": "ESA completed the deployment of a new satellite constellation. Minor anomalies were reported but the mission continues nominally.",
+      "date": "2025-08-11"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "JAXA",
+      "mission": "JUICE 15",
+      "narrative": "JAXA completed a six-month delay for its crewed lunar mission. The mission will carry a crew of 4 astronauts.",
+      "date": "2025-02-16"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Chandrayaan",
+      "narrative": "Roscosmos confirmed a six-month delay for its crewed lunar mission. The mission will carry a crew of 3 astronauts.",
+      "date": "2025-11-22"
+    }
+  },
+  {
+    "spaceNews": {
+      "agency": "Roscosmos",
+      "mission": "Chandrayaan 15",
+      "narrative": "Roscosmos confirmed a successful gravity assist maneuver. The spacecraft is now on course for arrival in 2032.",
+      "date": "2025-08-18"
+    }
+  }
+]

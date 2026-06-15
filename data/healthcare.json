@@ -1,0 +1,1194 @@
+[
+  {
+    "update": {
+      "facility": "Cedar Valley Regional Medical Center",
+      "notice": "Cedar Valley Regional Medical Center announced an expansion of ICU capacity. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-12-28",
+      "department": "Cardiology"
+    },
+    "id": "HC-525146"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Regional Medical Center",
+      "notice": "Riverbend Regional Medical Center announced the reopening of its ER wing. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-10-19",
+      "department": "Administration",
+      "contact": {
+        "name": "Joao Pereira",
+        "role": "Director of Nursing"
+      }
+    },
+    "id": "HC-711248"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley General Hospital",
+      "notice": "Cedar Valley General Hospital announced a partnership with a regional health network. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-01-05",
+      "department": "Oncology",
+      "contact": {
+        "name": "Thomas Wexler",
+        "role": "Chief of Emergency Medicine"
+      }
+    },
+    "id": "HC-283537"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Regional Medical Center",
+      "notice": "Greenwood Regional Medical Center announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-07-05",
+      "department": "Administration"
+    },
+    "id": "HC-362292"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest General Hospital",
+      "notice": "Hillcrest General Hospital announced a new telehealth program. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-04-15",
+      "department": "Cardiology"
+    },
+    "id": "HC-715332"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Regional Medical Center",
+      "notice": "Greenwood Regional Medical Center announced a partnership with a regional health network. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-08-14",
+      "department": "Pediatrics",
+      "contact": {
+        "name": "Devon Blake",
+        "role": "Chief of Emergency Medicine"
+      }
+    },
+    "id": "HC-939030"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Care Network",
+      "notice": "Greenwood Care Network announced an expansion of ICU capacity. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-02-13",
+      "department": "Oncology",
+      "stats": {
+        "bedsAdded": 25,
+        "staffHired": 47
+      }
+    },
+    "id": "HC-179721"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Urgent Care",
+      "notice": "Cedar Valley Urgent Care announced an expansion of ICU capacity. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-12-01",
+      "department": "Pediatrics",
+      "stats": {
+        "bedsAdded": 20,
+        "staffHired": 35
+      }
+    },
+    "id": "HC-623238"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Care Network",
+      "notice": "Cedar Valley Care Network announced a new telehealth program. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-09-26",
+      "department": "Oncology",
+      "stats": {
+        "bedsAdded": 10,
+        "staffHired": 88
+      }
+    },
+    "id": "HC-263573"
+  },
+  {
+    "update": {
+      "facility": "Riverbend General Hospital",
+      "notice": "Riverbend General Hospital announced staffing changes in its emergency department. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-07-09",
+      "department": "Emergency Services",
+      "contact": {
+        "name": "J. Reyes",
+        "role": "Hospital Administrator"
+      }
+    },
+    "id": "HC-989203"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest Pediatric Clinic",
+      "notice": "Hillcrest Pediatric Clinic announced a partnership with a regional health network. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-06-08",
+      "department": "Oncology",
+      "contact": {
+        "name": "Carlos Alcaraz",
+        "role": "Director of Nursing"
+      },
+      "stats": {
+        "bedsAdded": 32,
+        "staffHired": 63
+      }
+    },
+    "id": "HC-517206"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest Regional Medical Center",
+      "notice": "Hillcrest Regional Medical Center announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-02-08",
+      "department": "Pediatrics"
+    },
+    "id": "HC-579404"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Pediatric Clinic",
+      "notice": "Lakeside Pediatric Clinic announced the reopening of its ER wing. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-11-22",
+      "department": "Pediatrics"
+    },
+    "id": "HC-497859"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest Pediatric Clinic",
+      "notice": "Hillcrest Pediatric Clinic announced a new telehealth program. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-09-27",
+      "department": "Pediatrics",
+      "contact": {
+        "name": "J. Reyes",
+        "role": "Hospital Administrator"
+      }
+    },
+    "id": "HC-382495"
+  },
+  {
+    "update": {
+      "facility": "Lakeside General Hospital",
+      "notice": "Lakeside General Hospital announced a new telehealth program. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-12-19",
+      "department": "Oncology",
+      "stats": {
+        "bedsAdded": 16,
+        "staffHired": 75
+      }
+    },
+    "id": "HC-482812"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Urgent Care",
+      "notice": "Cedar Valley Urgent Care announced a new telehealth program. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2025-10-04",
+      "department": "Pediatrics",
+      "contact": {
+        "name": "Jayson Tatum",
+        "role": "Director of Nursing"
+      },
+      "stats": {
+        "bedsAdded": 14,
+        "staffHired": 62
+      }
+    },
+    "id": "HC-682316"
+  },
+  {
+    "update": {
+      "facility": "St. Margaret Care Network",
+      "notice": "St. Margaret Care Network announced a partnership with a regional health network. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-05-18",
+      "department": "Administration"
+    },
+    "id": "HC-659921"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Pediatric Clinic",
+      "notice": "Greenwood Pediatric Clinic announced staffing changes in its emergency department. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-02-18",
+      "department": "Cardiology",
+      "stats": {
+        "bedsAdded": 21,
+        "staffHired": 62
+      }
+    },
+    "id": "HC-203782"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Regional Medical Center",
+      "notice": "Riverbend Regional Medical Center announced a partnership with a regional health network. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-12-09",
+      "department": "Oncology",
+      "contact": {
+        "name": "Novak Djokovic",
+        "role": "Hospital Administrator"
+      }
+    },
+    "id": "HC-478496"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Regional Medical Center",
+      "notice": "Lakeside Regional Medical Center announced an expansion of ICU capacity. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-09-13",
+      "department": "Pediatrics"
+    },
+    "id": "HC-704875"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Pediatric Clinic",
+      "notice": "Cedar Valley Pediatric Clinic announced an expansion of ICU capacity. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-11-21",
+      "department": "Administration"
+    },
+    "id": "HC-611174"
+  },
+  {
+    "update": {
+      "facility": "St. Margaret General Hospital",
+      "notice": "St. Margaret General Hospital announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-04-20",
+      "department": "Pediatrics"
+    },
+    "id": "HC-275715"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Urgent Care",
+      "notice": "Lakeside Urgent Care announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-03-15",
+      "department": "Emergency Services",
+      "contact": {
+        "name": "Tom Reilly",
+        "role": "Hospital Administrator"
+      }
+    },
+    "id": "HC-269868"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Pediatric Clinic",
+      "notice": "Riverbend Pediatric Clinic announced staffing changes in its emergency department. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-02-09",
+      "department": "Oncology"
+    },
+    "id": "HC-566509"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Urgent Care",
+      "notice": "Riverbend Urgent Care announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-02-28",
+      "department": "Pediatrics",
+      "stats": {
+        "bedsAdded": 20,
+        "staffHired": 86
+      }
+    },
+    "id": "HC-292818"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Regional Medical Center",
+      "notice": "Greenwood Regional Medical Center announced a new telehealth program. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-02-11",
+      "department": "Emergency Services",
+      "contact": {
+        "name": "Joshua Kimmich",
+        "role": "Chief of Emergency Medicine"
+      },
+      "stats": {
+        "bedsAdded": 30,
+        "staffHired": 69
+      }
+    },
+    "id": "HC-200195"
+  },
+  {
+    "update": {
+      "facility": "St. Margaret Regional Medical Center",
+      "notice": "St. Margaret Regional Medical Center announced an expansion of ICU capacity. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-06-09",
+      "department": "Emergency Services"
+    },
+    "id": "HC-786641"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Care Network",
+      "notice": "Cedar Valley Care Network announced an expansion of ICU capacity. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-10-04",
+      "department": "Pediatrics",
+      "stats": {
+        "bedsAdded": 7,
+        "staffHired": 86
+      }
+    },
+    "id": "HC-237654"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Pediatric Clinic",
+      "notice": "Greenwood Pediatric Clinic announced a partnership with a regional health network. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-07-08",
+      "department": "Oncology",
+      "contact": {
+        "name": "Novak Djokovic",
+        "role": "Director of Nursing"
+      }
+    },
+    "id": "HC-675191"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Urgent Care",
+      "notice": "Lakeside Urgent Care announced a partnership with a regional health network. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-10-18",
+      "department": "Administration"
+    },
+    "id": "HC-424703"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Regional Medical Center",
+      "notice": "Cedar Valley Regional Medical Center announced a partnership with a regional health network. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-01-10",
+      "department": "Cardiology",
+      "contact": {
+        "name": "Marcus Thibodeaux",
+        "role": "Chief of Emergency Medicine"
+      }
+    },
+    "id": "HC-372427"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Pediatric Clinic",
+      "notice": "Cedar Valley Pediatric Clinic announced an expansion of ICU capacity. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-07-02",
+      "department": "Emergency Services"
+    },
+    "id": "HC-821179"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Pediatric Clinic",
+      "notice": "Lakeside Pediatric Clinic announced the reopening of its ER wing. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-10-27",
+      "department": "Administration"
+    },
+    "id": "HC-342446"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley General Hospital",
+      "notice": "Cedar Valley General Hospital announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-02-09",
+      "department": "Pediatrics"
+    },
+    "id": "HC-271200"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Care Network",
+      "notice": "Lakeside Care Network announced an expansion of ICU capacity. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-03-09",
+      "department": "Pediatrics"
+    },
+    "id": "HC-641704"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Pediatric Clinic",
+      "notice": "Riverbend Pediatric Clinic announced an expansion of ICU capacity. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-06-29",
+      "department": "Oncology",
+      "contact": {
+        "name": "Priya Anand",
+        "role": "Director of Nursing"
+      },
+      "stats": {
+        "bedsAdded": 12,
+        "staffHired": 83
+      }
+    },
+    "id": "HC-532961"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Urgent Care",
+      "notice": "Lakeside Urgent Care announced a partnership with a regional health network. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-12-19",
+      "department": "Administration",
+      "contact": {
+        "name": "Marcus Thibodeaux",
+        "role": "Director of Nursing"
+      },
+      "stats": {
+        "bedsAdded": 39,
+        "staffHired": 4
+      }
+    },
+    "id": "HC-615895"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Regional Medical Center",
+      "notice": "Cedar Valley Regional Medical Center announced an expansion of ICU capacity. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-05-09",
+      "department": "Cardiology",
+      "contact": {
+        "name": "Priya Anand",
+        "role": "Director of Nursing"
+      },
+      "stats": {
+        "bedsAdded": 18,
+        "staffHired": 45
+      }
+    },
+    "id": "HC-862427"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Pediatric Clinic",
+      "notice": "Lakeside Pediatric Clinic announced a partnership with a regional health network. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-04-20",
+      "department": "Emergency Services",
+      "contact": {
+        "name": "Lin Mei Cheng",
+        "role": "Chief of Emergency Medicine"
+      },
+      "stats": {
+        "bedsAdded": 30,
+        "staffHired": 11
+      }
+    },
+    "id": "HC-446290"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest General Hospital",
+      "notice": "Hillcrest General Hospital announced a new telehealth program. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2025-09-14",
+      "department": "Cardiology",
+      "contact": {
+        "name": "Andre Silva",
+        "role": "Chief Medical Officer"
+      }
+    },
+    "id": "HC-968485"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Care Network",
+      "notice": "Lakeside Care Network announced the reopening of its ER wing. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-04-17",
+      "department": "Emergency Services",
+      "stats": {
+        "bedsAdded": 29,
+        "staffHired": 89
+      }
+    },
+    "id": "HC-646453"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Pediatric Clinic",
+      "notice": "Greenwood Pediatric Clinic announced a new telehealth program. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-02-13",
+      "department": "Administration",
+      "contact": {
+        "name": "Joshua Kimmich",
+        "role": "Hospital Administrator"
+      },
+      "stats": {
+        "bedsAdded": 8,
+        "staffHired": 87
+      }
+    },
+    "id": "HC-646230"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Regional Medical Center",
+      "notice": "Cedar Valley Regional Medical Center announced a new telehealth program. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-03-21",
+      "department": "Oncology",
+      "contact": {
+        "name": "Joao Pereira",
+        "role": "Chief of Emergency Medicine"
+      }
+    },
+    "id": "HC-115799"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Regional Medical Center",
+      "notice": "Cedar Valley Regional Medical Center announced the reopening of its ER wing. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-12-09",
+      "department": "Cardiology"
+    },
+    "id": "HC-821846"
+  },
+  {
+    "update": {
+      "facility": "St. Margaret Care Network",
+      "notice": "St. Margaret Care Network announced a new telehealth program. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-04-04",
+      "department": "Administration"
+    },
+    "id": "HC-454861"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Regional Medical Center",
+      "notice": "Riverbend Regional Medical Center announced the reopening of its ER wing. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-10-23",
+      "department": "Pediatrics",
+      "stats": {
+        "bedsAdded": 36,
+        "staffHired": 31
+      }
+    },
+    "id": "HC-835395"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Urgent Care",
+      "notice": "Greenwood Urgent Care announced an expansion of ICU capacity. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-07-17",
+      "department": "Emergency Services",
+      "contact": {
+        "name": "Lin Mei Cheng",
+        "role": "Hospital Administrator"
+      }
+    },
+    "id": "HC-822730"
+  },
+  {
+    "update": {
+      "facility": "Lakeside General Hospital",
+      "notice": "Lakeside General Hospital announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-07-10",
+      "department": "Cardiology"
+    },
+    "id": "HC-298994"
+  },
+  {
+    "update": {
+      "facility": "Greenwood General Hospital",
+      "notice": "Greenwood General Hospital announced an expansion of ICU capacity. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-07-22",
+      "department": "Pediatrics"
+    },
+    "id": "HC-172222"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Urgent Care",
+      "notice": "Greenwood Urgent Care announced an expansion of ICU capacity. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-01-01",
+      "department": "Administration"
+    },
+    "id": "HC-497455"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest Pediatric Clinic",
+      "notice": "Hillcrest Pediatric Clinic announced staffing changes in its emergency department. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2025-11-25",
+      "department": "Emergency Services"
+    },
+    "id": "HC-790266"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Urgent Care",
+      "notice": "Cedar Valley Urgent Care announced a partnership with a regional health network. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-06-07",
+      "department": "Administration",
+      "contact": {
+        "name": "Marcus Lin",
+        "role": "Hospital Administrator"
+      },
+      "stats": {
+        "bedsAdded": 38,
+        "staffHired": 86
+      }
+    },
+    "id": "HC-396882"
+  },
+  {
+    "update": {
+      "facility": "St. Margaret Regional Medical Center",
+      "notice": "St. Margaret Regional Medical Center announced a new telehealth program. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2025-02-02",
+      "department": "Pediatrics",
+      "contact": {
+        "name": "Thomas Wexler",
+        "role": "Chief of Emergency Medicine"
+      }
+    },
+    "id": "HC-212255"
+  },
+  {
+    "update": {
+      "facility": "Lakeside General Hospital",
+      "notice": "Lakeside General Hospital announced staffing changes in its emergency department. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-12-20",
+      "department": "Administration",
+      "contact": {
+        "name": "Andre Silva",
+        "role": "Chief of Emergency Medicine"
+      },
+      "stats": {
+        "bedsAdded": 18,
+        "staffHired": 85
+      }
+    },
+    "id": "HC-368371"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Regional Medical Center",
+      "notice": "Lakeside Regional Medical Center announced a partnership with a regional health network. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-03-04",
+      "department": "Oncology"
+    },
+    "id": "HC-685126"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Regional Medical Center",
+      "notice": "Greenwood Regional Medical Center announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-06-26",
+      "department": "Emergency Services",
+      "contact": {
+        "name": "Aisha Carter",
+        "role": "Chief of Emergency Medicine"
+      }
+    },
+    "id": "HC-869969"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest Regional Medical Center",
+      "notice": "Hillcrest Regional Medical Center announced the reopening of its ER wing. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-08-25",
+      "department": "Administration",
+      "contact": {
+        "name": "Declan Rice",
+        "role": "Director of Nursing"
+      }
+    },
+    "id": "HC-504048"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Urgent Care",
+      "notice": "Cedar Valley Urgent Care announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-04-19",
+      "department": "Administration"
+    },
+    "id": "HC-475351"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Regional Medical Center",
+      "notice": "Lakeside Regional Medical Center announced a new telehealth program. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-07-18",
+      "department": "Cardiology",
+      "contact": {
+        "name": "Kenji Tanaka",
+        "role": "Chief Medical Officer"
+      }
+    },
+    "id": "HC-629208"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Urgent Care",
+      "notice": "Greenwood Urgent Care announced an expansion of ICU capacity. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-02-27",
+      "department": "Cardiology"
+    },
+    "id": "HC-966286"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest Urgent Care",
+      "notice": "Hillcrest Urgent Care announced a new telehealth program. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-07-18",
+      "department": "Oncology"
+    },
+    "id": "HC-477496"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Regional Medical Center",
+      "notice": "Lakeside Regional Medical Center announced the reopening of its ER wing. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-09-03",
+      "department": "Emergency Services",
+      "contact": {
+        "name": "Aisha Carter",
+        "role": "Chief of Emergency Medicine"
+      }
+    },
+    "id": "HC-642752"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Care Network",
+      "notice": "Cedar Valley Care Network announced an expansion of ICU capacity. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-12-08",
+      "department": "Oncology"
+    },
+    "id": "HC-680557"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest Care Network",
+      "notice": "Hillcrest Care Network announced the reopening of its ER wing. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-04-17",
+      "department": "Oncology",
+      "contact": {
+        "name": "Devon Blake",
+        "role": "Director of Nursing"
+      },
+      "stats": {
+        "bedsAdded": 24,
+        "staffHired": 13
+      }
+    },
+    "id": "HC-263690"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest General Hospital",
+      "notice": "Hillcrest General Hospital announced staffing changes in its emergency department. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2025-03-21",
+      "department": "Oncology",
+      "contact": {
+        "name": "Joshua Kimmich",
+        "role": "Chief of Emergency Medicine"
+      }
+    },
+    "id": "HC-931420"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Regional Medical Center",
+      "notice": "Greenwood Regional Medical Center announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-03-22",
+      "department": "Emergency Services",
+      "contact": {
+        "name": "LeBron James",
+        "role": "Chief Medical Officer"
+      }
+    },
+    "id": "HC-908348"
+  },
+  {
+    "update": {
+      "facility": "St. Margaret Care Network",
+      "notice": "St. Margaret Care Network announced staffing changes in its emergency department. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-10-12",
+      "department": "Cardiology",
+      "contact": {
+        "name": "Lena Forsythe",
+        "role": "Hospital Administrator"
+      }
+    },
+    "id": "HC-156757"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Pediatric Clinic",
+      "notice": "Cedar Valley Pediatric Clinic announced staffing changes in its emergency department. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-08-15",
+      "department": "Pediatrics"
+    },
+    "id": "HC-152973"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Urgent Care",
+      "notice": "Lakeside Urgent Care announced staffing changes in its emergency department. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-04-03",
+      "department": "Pediatrics",
+      "contact": {
+        "name": "Jayson Tatum",
+        "role": "Director of Nursing"
+      },
+      "stats": {
+        "bedsAdded": 10,
+        "staffHired": 62
+      }
+    },
+    "id": "HC-552917"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest Regional Medical Center",
+      "notice": "Hillcrest Regional Medical Center announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-09-26",
+      "department": "Emergency Services"
+    },
+    "id": "HC-517885"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Care Network",
+      "notice": "Cedar Valley Care Network announced a partnership with a regional health network. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-07-22",
+      "department": "Cardiology",
+      "stats": {
+        "bedsAdded": 44,
+        "staffHired": 96
+      }
+    },
+    "id": "HC-514521"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest Care Network",
+      "notice": "Hillcrest Care Network announced a new telehealth program. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2025-09-30",
+      "department": "Cardiology"
+    },
+    "id": "HC-439121"
+  },
+  {
+    "update": {
+      "facility": "St. Margaret General Hospital",
+      "notice": "St. Margaret General Hospital announced a partnership with a regional health network. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-12-23",
+      "department": "Pediatrics",
+      "contact": {
+        "name": "Marcus Lin",
+        "role": "Chief of Emergency Medicine"
+      }
+    },
+    "id": "HC-436318"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Pediatric Clinic",
+      "notice": "Cedar Valley Pediatric Clinic announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-10-01",
+      "department": "Pediatrics",
+      "contact": {
+        "name": "Andre Silva",
+        "role": "Director of Nursing"
+      }
+    },
+    "id": "HC-561859"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Regional Medical Center",
+      "notice": "Cedar Valley Regional Medical Center announced the reopening of its ER wing. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-02-25",
+      "department": "Pediatrics"
+    },
+    "id": "HC-751168"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Regional Medical Center",
+      "notice": "Greenwood Regional Medical Center announced an expansion of ICU capacity. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-04-24",
+      "department": "Oncology",
+      "contact": {
+        "name": "Tom Reilly",
+        "role": "Director of Nursing"
+      }
+    },
+    "id": "HC-571923"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Care Network",
+      "notice": "Cedar Valley Care Network announced staffing changes in its emergency department. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-09-22",
+      "department": "Administration"
+    },
+    "id": "HC-606489"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Regional Medical Center",
+      "notice": "Riverbend Regional Medical Center announced a partnership with a regional health network. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-11-11",
+      "department": "Administration",
+      "contact": {
+        "name": "Lena Forsythe",
+        "role": "Hospital Administrator"
+      },
+      "stats": {
+        "bedsAdded": 49,
+        "staffHired": 81
+      }
+    },
+    "id": "HC-145594"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Regional Medical Center",
+      "notice": "Greenwood Regional Medical Center announced a partnership with a regional health network. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2025-01-09",
+      "department": "Emergency Services"
+    },
+    "id": "HC-507523"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Pediatric Clinic",
+      "notice": "Riverbend Pediatric Clinic announced the reopening of its ER wing. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2025-10-27",
+      "department": "Cardiology"
+    },
+    "id": "HC-342397"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Regional Medical Center",
+      "notice": "Riverbend Regional Medical Center announced an expansion of ICU capacity. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-09-04",
+      "department": "Administration",
+      "contact": {
+        "name": "Declan Rice",
+        "role": "Chief Medical Officer"
+      }
+    },
+    "id": "HC-192296"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Regional Medical Center",
+      "notice": "Riverbend Regional Medical Center announced the reopening of its ER wing. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-06-27",
+      "department": "Oncology",
+      "contact": {
+        "name": "Kenji Tanaka",
+        "role": "Chief of Emergency Medicine"
+      }
+    },
+    "id": "HC-449773"
+  },
+  {
+    "update": {
+      "facility": "Greenwood Pediatric Clinic",
+      "notice": "Greenwood Pediatric Clinic announced an expansion of ICU capacity. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-05-29",
+      "department": "Oncology",
+      "contact": {
+        "name": "Joao Pereira",
+        "role": "Chief Medical Officer"
+      }
+    },
+    "id": "HC-951331"
+  },
+  {
+    "update": {
+      "facility": "St. Margaret Urgent Care",
+      "notice": "St. Margaret Urgent Care announced an expansion of ICU capacity. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2025-06-05",
+      "department": "Oncology",
+      "stats": {
+        "bedsAdded": 29,
+        "staffHired": 68
+      }
+    },
+    "id": "HC-511929"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Urgent Care",
+      "notice": "Riverbend Urgent Care announced a new telehealth program. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-09-04",
+      "department": "Administration",
+      "contact": {
+        "name": "Aisha Carter",
+        "role": "Hospital Administrator"
+      }
+    },
+    "id": "HC-260169"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Care Network",
+      "notice": "Cedar Valley Care Network announced a new telehealth program. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-07-09",
+      "department": "Pediatrics",
+      "contact": {
+        "name": "Declan Rice",
+        "role": "Director of Nursing"
+      }
+    },
+    "id": "HC-244818"
+  },
+  {
+    "update": {
+      "facility": "Cedar Valley Urgent Care",
+      "notice": "Cedar Valley Urgent Care announced a new telehealth program. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-03-11",
+      "department": "Administration",
+      "stats": {
+        "bedsAdded": 25,
+        "staffHired": 20
+      }
+    },
+    "id": "HC-658850"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Regional Medical Center",
+      "notice": "Riverbend Regional Medical Center announced an expansion of ICU capacity. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-02-26",
+      "department": "Oncology"
+    },
+    "id": "HC-564523"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Pediatric Clinic",
+      "notice": "Riverbend Pediatric Clinic announced a new telehealth program. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2025-04-20",
+      "department": "Pediatrics",
+      "contact": {
+        "name": "J. Reyes",
+        "role": "Hospital Administrator"
+      }
+    },
+    "id": "HC-293720"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest Care Network",
+      "notice": "Hillcrest Care Network announced staffing changes in its emergency department. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2025-08-25",
+      "department": "Emergency Services",
+      "contact": {
+        "name": "Joshua Kimmich",
+        "role": "Director of Nursing"
+      }
+    },
+    "id": "HC-476712"
+  },
+  {
+    "update": {
+      "facility": "Hillcrest General Hospital",
+      "notice": "Hillcrest General Hospital announced an expansion of ICU capacity. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2026-02-01",
+      "department": "Cardiology",
+      "contact": {
+        "name": "Marcus Webb",
+        "role": "Director of Nursing"
+      },
+      "stats": {
+        "bedsAdded": 5,
+        "staffHired": 36
+      }
+    },
+    "id": "HC-596864"
+  },
+  {
+    "update": {
+      "facility": "Lakeside Care Network",
+      "notice": "Lakeside Care Network announced a new telehealth program. The change is expected to reduce patient wait times.",
+      "effectiveDate": "2025-03-09",
+      "department": "Pediatrics"
+    },
+    "id": "HC-560623"
+  },
+  {
+    "update": {
+      "facility": "Greenwood General Hospital",
+      "notice": "Greenwood General Hospital announced a new telehealth program. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-02-19",
+      "department": "Emergency Services"
+    },
+    "id": "HC-737460"
+  },
+  {
+    "update": {
+      "facility": "Greenwood General Hospital",
+      "notice": "Greenwood General Hospital announced staffing changes in its emergency department. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-08-09",
+      "department": "Administration"
+    },
+    "id": "HC-662203"
+  },
+  {
+    "update": {
+      "facility": "St. Margaret Urgent Care",
+      "notice": "St. Margaret Urgent Care announced the reopening of its ER wing. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-04-13",
+      "department": "Emergency Services"
+    },
+    "id": "HC-357657"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Regional Medical Center",
+      "notice": "Riverbend Regional Medical Center announced staffing changes in its emergency department. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-06-13",
+      "department": "Emergency Services",
+      "contact": {
+        "name": "Jayson Tatum",
+        "role": "Hospital Administrator"
+      }
+    },
+    "id": "HC-299072"
+  },
+  {
+    "update": {
+      "facility": "Greenwood General Hospital",
+      "notice": "Greenwood General Hospital announced a new telehealth program. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2025-10-29",
+      "department": "Administration"
+    },
+    "id": "HC-157196"
+  },
+  {
+    "update": {
+      "facility": "Lakeside General Hospital",
+      "notice": "Lakeside General Hospital announced the reopening of its ER wing. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-05-28",
+      "department": "Emergency Services"
+    },
+    "id": "HC-288503"
+  },
+  {
+    "update": {
+      "facility": "Riverbend Urgent Care",
+      "notice": "Riverbend Urgent Care announced a new telehealth program. The change is expected to improve outcomes for critical patients.",
+      "effectiveDate": "2026-02-28",
+      "department": "Oncology",
+      "contact": {
+        "name": "Casemiro",
+        "role": "Director of Nursing"
+      }
+    },
+    "id": "HC-572788"
+  },
+  {
+    "update": {
+      "facility": "St. Margaret Pediatric Clinic",
+      "notice": "St. Margaret Pediatric Clinic announced an expansion of ICU capacity. The change is expected to expand access to underserved communities.",
+      "effectiveDate": "2026-10-27",
+      "department": "Pediatrics",
+      "stats": {
+        "bedsAdded": 50,
+        "staffHired": 59
+      }
+    },
+    "id": "HC-853270"
+  }
+]

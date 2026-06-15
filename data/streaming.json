@@ -1,0 +1,1336 @@
+[
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Expands to New Markets",
+      "body": "Spotify announced changes affecting Premium subscribers in 43 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-09-09",
+      "regions": [
+        "JP",
+        "US"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Hulu",
+      "headline": "Hulu Adds Offline Downloads for Premium Tier",
+      "body": "Hulu announced changes affecting Premium subscribers in 29 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-08-08",
+      "regions": [
+        "DE",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Announces Ad-Supported Tier Changes",
+      "body": "Max announced changes affecting ad-supported tier users in 20 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-02-22",
+      "regions": [
+        "DE",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Expands to New Markets",
+      "body": "Spotify announced changes affecting Premium subscribers in 31 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-09-12",
+      "regions": [
+        "FR",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Hulu",
+      "headline": "Hulu Announces Ad-Supported Tier Changes",
+      "body": "Hulu announced changes affecting Premium subscribers in 35 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-12-19",
+      "regions": [
+        "UK",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Launches New AI Recommendation Feature",
+      "body": "Netflix announced changes affecting all users in 19 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-05-08",
+      "regions": [
+        "JP",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Adds Offline Downloads for Premium Tier",
+      "body": "Max announced changes affecting Premium subscribers in 28 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-01-29",
+      "regions": [
+        "JP",
+        "CA",
+        "DE",
+        "AU",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Adds Offline Downloads for Premium Tier",
+      "body": "Max announced changes affecting ad-supported tier users in 18 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-09-22",
+      "regions": [
+        "IN",
+        "US"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Expands to New Markets",
+      "body": "Prime Video announced changes affecting all users in 45 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-04-10",
+      "regions": [
+        "CA",
+        "BR",
+        "UK",
+        "DE"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Hulu",
+      "headline": "Hulu Adds Offline Downloads for Premium Tier",
+      "body": "Hulu announced changes affecting Premium subscribers in 30 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-07-09",
+      "regions": [
+        "JP",
+        "FR",
+        "BR",
+        "DE",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Announces Ad-Supported Tier Changes",
+      "body": "Max announced changes affecting ad-supported tier users in 25 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-08-19",
+      "regions": [
+        "IN",
+        "BR",
+        "UK",
+        "FR",
+        "DE"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Hulu",
+      "headline": "Hulu Launches New AI Recommendation Feature",
+      "body": "Hulu announced changes affecting ad-supported tier users in 15 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-12-15",
+      "regions": [
+        "AU",
+        "US",
+        "BR",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Hulu",
+      "headline": "Hulu Raises Subscription Prices",
+      "body": "Hulu announced changes affecting ad-supported tier users in 48 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-07-04",
+      "regions": [
+        "BR",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Disney+",
+      "headline": "Disney+ Expands to New Markets",
+      "body": "Disney+ announced changes affecting ad-supported tier users in 12 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-04-27",
+      "regions": [
+        "BR",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Adds Offline Downloads for Premium Tier",
+      "body": "Spotify announced changes affecting Premium subscribers in 48 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-07-23",
+      "regions": [
+        "DE",
+        "JP",
+        "UK",
+        "CA",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Raises Subscription Prices",
+      "body": "Max announced changes affecting Premium subscribers in 42 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-09-24",
+      "regions": [
+        "AU",
+        "US",
+        "DE",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "StreamFlix",
+      "headline": "StreamFlix Adds Offline Downloads for Premium Tier",
+      "body": "StreamFlix announced changes affecting Premium subscribers in 48 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-10-29",
+      "regions": [
+        "UK",
+        "FR",
+        "BR",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Raises Subscription Prices",
+      "body": "Netflix announced changes affecting Premium subscribers in 28 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-01-20",
+      "regions": [
+        "IN",
+        "JP",
+        "DE",
+        "BR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Adds Offline Downloads for Premium Tier",
+      "body": "Spotify announced changes affecting all users in 37 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-06-15",
+      "regions": [
+        "FR",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Launches New AI Recommendation Feature",
+      "body": "Spotify announced changes affecting all users in 38 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-07-05",
+      "regions": [
+        "BR",
+        "FR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Launches New AI Recommendation Feature",
+      "body": "Prime Video announced changes affecting Premium subscribers in 22 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-09-16",
+      "regions": [
+        "JP",
+        "UK"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Disney+",
+      "headline": "Disney+ Launches New AI Recommendation Feature",
+      "body": "Disney+ announced changes affecting all users in 35 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-05-14",
+      "regions": [
+        "JP",
+        "AU",
+        "BR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Adds Offline Downloads for Premium Tier",
+      "body": "Netflix announced changes affecting Premium subscribers in 35 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-12-09",
+      "regions": [
+        "DE",
+        "US",
+        "BR",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Expands to New Markets",
+      "body": "Max announced changes affecting Premium subscribers in 21 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-06-29",
+      "regions": [
+        "FR",
+        "UK",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Expands to New Markets",
+      "body": "Prime Video announced changes affecting all users in 40 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-11-04",
+      "regions": [
+        "FR",
+        "JP",
+        "CA",
+        "UK",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "StreamFlix",
+      "headline": "StreamFlix Expands to New Markets",
+      "body": "StreamFlix announced changes affecting Premium subscribers in 16 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-07-01",
+      "regions": [
+        "CA",
+        "IN",
+        "UK",
+        "FR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Launches New AI Recommendation Feature",
+      "body": "Prime Video announced changes affecting ad-supported tier users in 43 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-02-02",
+      "regions": [
+        "US",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "StreamFlix",
+      "headline": "StreamFlix Expands to New Markets",
+      "body": "StreamFlix announced changes affecting ad-supported tier users in 43 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-05-08",
+      "regions": [
+        "IN",
+        "UK",
+        "CA",
+        "US",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Hulu",
+      "headline": "Hulu Announces Ad-Supported Tier Changes",
+      "body": "Hulu announced changes affecting all users in 38 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-10-07",
+      "regions": [
+        "UK",
+        "JP",
+        "BR",
+        "IN",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Expands to New Markets",
+      "body": "Max announced changes affecting Premium subscribers in 19 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-04-24",
+      "regions": [
+        "US",
+        "DE",
+        "FR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Raises Subscription Prices",
+      "body": "Netflix announced changes affecting ad-supported tier users in 40 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-08-22",
+      "regions": [
+        "AU",
+        "JP",
+        "BR",
+        "FR",
+        "US"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Announces Ad-Supported Tier Changes",
+      "body": "Spotify announced changes affecting all users in 50 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-01-13",
+      "regions": [
+        "IN",
+        "UK",
+        "BR",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "StreamFlix",
+      "headline": "StreamFlix Announces Ad-Supported Tier Changes",
+      "body": "StreamFlix announced changes affecting ad-supported tier users in 24 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-11-29",
+      "regions": [
+        "AU",
+        "FR",
+        "US",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Expands to New Markets",
+      "body": "Max announced changes affecting all users in 29 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-01-12",
+      "regions": [
+        "BR",
+        "AU",
+        "IN",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Raises Subscription Prices",
+      "body": "Prime Video announced changes affecting Premium subscribers in 17 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-07-18",
+      "regions": [
+        "BR",
+        "FR",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Hulu",
+      "headline": "Hulu Announces Ad-Supported Tier Changes",
+      "body": "Hulu announced changes affecting ad-supported tier users in 41 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-09-28",
+      "regions": [
+        "BR",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Expands to New Markets",
+      "body": "Prime Video announced changes affecting Premium subscribers in 25 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-10-28",
+      "regions": [
+        "BR",
+        "UK",
+        "US"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Disney+",
+      "headline": "Disney+ Announces Ad-Supported Tier Changes",
+      "body": "Disney+ announced changes affecting ad-supported tier users in 34 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-06-23",
+      "regions": [
+        "BR",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Adds Offline Downloads for Premium Tier",
+      "body": "Max announced changes affecting ad-supported tier users in 44 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-03-10",
+      "regions": [
+        "DE",
+        "US",
+        "UK",
+        "JP",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "StreamFlix",
+      "headline": "StreamFlix Expands to New Markets",
+      "body": "StreamFlix announced changes affecting ad-supported tier users in 24 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-07-13",
+      "regions": [
+        "FR",
+        "DE",
+        "UK"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Raises Subscription Prices",
+      "body": "Prime Video announced changes affecting all users in 10 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-12-18",
+      "regions": [
+        "IN",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Expands to New Markets",
+      "body": "Max announced changes affecting all users in 40 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-10-21",
+      "regions": [
+        "JP",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Disney+",
+      "headline": "Disney+ Launches New AI Recommendation Feature",
+      "body": "Disney+ announced changes affecting all users in 26 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-01-04",
+      "regions": [
+        "FR",
+        "JP",
+        "US",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Disney+",
+      "headline": "Disney+ Announces Ad-Supported Tier Changes",
+      "body": "Disney+ announced changes affecting all users in 14 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-09-10",
+      "regions": [
+        "BR",
+        "CA",
+        "US"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Launches New AI Recommendation Feature",
+      "body": "Max announced changes affecting Premium subscribers in 48 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-05-31",
+      "regions": [
+        "IN",
+        "FR",
+        "JP",
+        "BR",
+        "DE"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Announces Ad-Supported Tier Changes",
+      "body": "Prime Video announced changes affecting ad-supported tier users in 47 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-08-24",
+      "regions": [
+        "US",
+        "FR",
+        "UK"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Announces Ad-Supported Tier Changes",
+      "body": "Spotify announced changes affecting ad-supported tier users in 18 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-04-18",
+      "regions": [
+        "BR",
+        "UK",
+        "IN",
+        "DE"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Disney+",
+      "headline": "Disney+ Adds Offline Downloads for Premium Tier",
+      "body": "Disney+ announced changes affecting Premium subscribers in 48 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-01-26",
+      "regions": [
+        "UK",
+        "FR",
+        "CA",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Announces Ad-Supported Tier Changes",
+      "body": "Prime Video announced changes affecting ad-supported tier users in 24 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-04-06",
+      "regions": [
+        "IN",
+        "DE",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Hulu",
+      "headline": "Hulu Adds Offline Downloads for Premium Tier",
+      "body": "Hulu announced changes affecting Premium subscribers in 17 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-11-07",
+      "regions": [
+        "US",
+        "JP",
+        "BR",
+        "CA",
+        "FR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Disney+",
+      "headline": "Disney+ Raises Subscription Prices",
+      "body": "Disney+ announced changes affecting ad-supported tier users in 42 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-12-30",
+      "regions": [
+        "UK",
+        "IN",
+        "US"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "StreamFlix",
+      "headline": "StreamFlix Adds Offline Downloads for Premium Tier",
+      "body": "StreamFlix announced changes affecting Premium subscribers in 21 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-06-29",
+      "regions": [
+        "US",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Announces Ad-Supported Tier Changes",
+      "body": "Max announced changes affecting all users in 39 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-01-24",
+      "regions": [
+        "US",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Hulu",
+      "headline": "Hulu Announces Ad-Supported Tier Changes",
+      "body": "Hulu announced changes affecting ad-supported tier users in 45 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-05-08",
+      "regions": [
+        "CA",
+        "US",
+        "FR",
+        "BR",
+        "UK"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Disney+",
+      "headline": "Disney+ Launches New AI Recommendation Feature",
+      "body": "Disney+ announced changes affecting all users in 15 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-03-05",
+      "regions": [
+        "IN",
+        "FR",
+        "UK"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Raises Subscription Prices",
+      "body": "Max announced changes affecting ad-supported tier users in 15 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-06-07",
+      "regions": [
+        "BR",
+        "FR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Announces Ad-Supported Tier Changes",
+      "body": "Spotify announced changes affecting ad-supported tier users in 18 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-11-19",
+      "regions": [
+        "JP",
+        "AU",
+        "IN",
+        "BR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Adds Offline Downloads for Premium Tier",
+      "body": "Prime Video announced changes affecting Premium subscribers in 10 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-01-18",
+      "regions": [
+        "JP",
+        "UK",
+        "US",
+        "BR",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Announces Ad-Supported Tier Changes",
+      "body": "Netflix announced changes affecting all users in 38 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-12-06",
+      "regions": [
+        "US",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Expands to New Markets",
+      "body": "Spotify announced changes affecting all users in 27 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-03-17",
+      "regions": [
+        "JP",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Adds Offline Downloads for Premium Tier",
+      "body": "Netflix announced changes affecting ad-supported tier users in 15 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-08-19",
+      "regions": [
+        "US",
+        "BR",
+        "FR",
+        "UK"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "StreamFlix",
+      "headline": "StreamFlix Expands to New Markets",
+      "body": "StreamFlix announced changes affecting ad-supported tier users in 47 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-09-26",
+      "regions": [
+        "US",
+        "IN",
+        "UK",
+        "FR",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Expands to New Markets",
+      "body": "Spotify announced changes affecting ad-supported tier users in 22 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-07-22",
+      "regions": [
+        "JP",
+        "IN",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Announces Ad-Supported Tier Changes",
+      "body": "Spotify announced changes affecting all users in 10 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-08-28",
+      "regions": [
+        "IN",
+        "CA",
+        "DE",
+        "FR",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Announces Ad-Supported Tier Changes",
+      "body": "Prime Video announced changes affecting Premium subscribers in 33 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-01-15",
+      "regions": [
+        "UK",
+        "AU",
+        "DE",
+        "US",
+        "FR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Expands to New Markets",
+      "body": "Spotify announced changes affecting Premium subscribers in 48 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-05-10",
+      "regions": [
+        "CA",
+        "UK"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Launches New AI Recommendation Feature",
+      "body": "Spotify announced changes affecting all users in 50 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-08-15",
+      "regions": [
+        "JP",
+        "US",
+        "UK"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "StreamFlix",
+      "headline": "StreamFlix Announces Ad-Supported Tier Changes",
+      "body": "StreamFlix announced changes affecting Premium subscribers in 46 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-05-23",
+      "regions": [
+        "BR",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Announces Ad-Supported Tier Changes",
+      "body": "Netflix announced changes affecting all users in 17 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-05-14",
+      "regions": [
+        "FR",
+        "CA",
+        "AU",
+        "JP",
+        "BR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Launches New AI Recommendation Feature",
+      "body": "Spotify announced changes affecting all users in 48 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-03-18",
+      "regions": [
+        "IN",
+        "UK"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Adds Offline Downloads for Premium Tier",
+      "body": "Netflix announced changes affecting ad-supported tier users in 47 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-05-22",
+      "regions": [
+        "FR",
+        "UK",
+        "CA",
+        "JP",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Launches New AI Recommendation Feature",
+      "body": "Spotify announced changes affecting ad-supported tier users in 47 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-04-06",
+      "regions": [
+        "FR",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Raises Subscription Prices",
+      "body": "Netflix announced changes affecting Premium subscribers in 45 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-11-29",
+      "regions": [
+        "AU",
+        "BR",
+        "JP",
+        "US"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Expands to New Markets",
+      "body": "Netflix announced changes affecting ad-supported tier users in 18 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-08-15",
+      "regions": [
+        "UK",
+        "AU",
+        "DE"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Adds Offline Downloads for Premium Tier",
+      "body": "Prime Video announced changes affecting ad-supported tier users in 46 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-02-20",
+      "regions": [
+        "JP",
+        "DE"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Launches New AI Recommendation Feature",
+      "body": "Max announced changes affecting all users in 27 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-04-16",
+      "regions": [
+        "DE",
+        "UK",
+        "BR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Expands to New Markets",
+      "body": "Prime Video announced changes affecting Premium subscribers in 42 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-07-28",
+      "regions": [
+        "FR",
+        "US",
+        "BR",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Announces Ad-Supported Tier Changes",
+      "body": "Spotify announced changes affecting ad-supported tier users in 43 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-06-14",
+      "regions": [
+        "BR",
+        "DE",
+        "US",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Adds Offline Downloads for Premium Tier",
+      "body": "Spotify announced changes affecting all users in 44 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-01-07",
+      "regions": [
+        "CA",
+        "US",
+        "JP",
+        "UK",
+        "FR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Adds Offline Downloads for Premium Tier",
+      "body": "Max announced changes affecting Premium subscribers in 17 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-01-16",
+      "regions": [
+        "UK",
+        "BR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Adds Offline Downloads for Premium Tier",
+      "body": "Prime Video announced changes affecting ad-supported tier users in 15 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-07-10",
+      "regions": [
+        "CA",
+        "US",
+        "AU",
+        "UK",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Expands to New Markets",
+      "body": "Prime Video announced changes affecting Premium subscribers in 46 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-07-24",
+      "regions": [
+        "US",
+        "BR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "StreamFlix",
+      "headline": "StreamFlix Expands to New Markets",
+      "body": "StreamFlix announced changes affecting ad-supported tier users in 30 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-01-16",
+      "regions": [
+        "BR",
+        "FR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Adds Offline Downloads for Premium Tier",
+      "body": "Max announced changes affecting ad-supported tier users in 46 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-07-30",
+      "regions": [
+        "FR",
+        "DE",
+        "JP",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Disney+",
+      "headline": "Disney+ Announces Ad-Supported Tier Changes",
+      "body": "Disney+ announced changes affecting ad-supported tier users in 39 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-08-31",
+      "regions": [
+        "JP",
+        "AU",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Hulu",
+      "headline": "Hulu Launches New AI Recommendation Feature",
+      "body": "Hulu announced changes affecting all users in 40 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-02-28",
+      "regions": [
+        "IN",
+        "UK"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Raises Subscription Prices",
+      "body": "Spotify announced changes affecting all users in 44 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-08-07",
+      "regions": [
+        "US",
+        "FR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Adds Offline Downloads for Premium Tier",
+      "body": "Netflix announced changes affecting Premium subscribers in 32 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-11-11",
+      "regions": [
+        "DE",
+        "UK",
+        "US",
+        "IN",
+        "BR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Disney+",
+      "headline": "Disney+ Launches New AI Recommendation Feature",
+      "body": "Disney+ announced changes affecting all users in 26 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-09-05",
+      "regions": [
+        "UK",
+        "JP",
+        "FR",
+        "US"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Spotify",
+      "headline": "Spotify Launches New AI Recommendation Feature",
+      "body": "Spotify announced changes affecting ad-supported tier users in 37 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-03-16",
+      "regions": [
+        "DE",
+        "IN",
+        "AU",
+        "UK",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Hulu",
+      "headline": "Hulu Announces Ad-Supported Tier Changes",
+      "body": "Hulu announced changes affecting Premium subscribers in 45 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-07-01",
+      "regions": [
+        "DE",
+        "JP",
+        "BR",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Launches New AI Recommendation Feature",
+      "body": "Prime Video announced changes affecting all users in 18 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-02-18",
+      "regions": [
+        "AU",
+        "US",
+        "DE",
+        "JP"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Netflix",
+      "headline": "Netflix Adds Offline Downloads for Premium Tier",
+      "body": "Netflix announced changes affecting all users in 33 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-09-27",
+      "regions": [
+        "AU",
+        "CA",
+        "UK",
+        "DE"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Disney+",
+      "headline": "Disney+ Raises Subscription Prices",
+      "body": "Disney+ announced changes affecting ad-supported tier users in 21 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2025-01-10",
+      "regions": [
+        "IN",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Launches New AI Recommendation Feature",
+      "body": "Prime Video announced changes affecting Premium subscribers in 12 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2026-10-07",
+      "regions": [
+        "US",
+        "CA",
+        "BR",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "StreamFlix",
+      "headline": "StreamFlix Adds Offline Downloads for Premium Tier",
+      "body": "StreamFlix announced changes affecting all users in 42 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-04-08",
+      "regions": [
+        "UK",
+        "AU"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Launches New AI Recommendation Feature",
+      "body": "Prime Video announced changes affecting ad-supported tier users in 38 countries. The update follows user feedback from the past quarter.",
+      "rolloutDate": "2026-02-03",
+      "regions": [
+        "UK",
+        "IN"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Max",
+      "headline": "Max Adds Offline Downloads for Premium Tier",
+      "body": "Max announced changes affecting all users in 49 countries. The update is part of a broader push to compete with rivals.",
+      "rolloutDate": "2025-08-28",
+      "regions": [
+        "FR",
+        "CA",
+        "AU",
+        "BR"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "StreamFlix",
+      "headline": "StreamFlix Adds Offline Downloads for Premium Tier",
+      "body": "StreamFlix announced changes affecting ad-supported tier users in 18 countries. The update will roll out starting next week.",
+      "rolloutDate": "2026-03-25",
+      "regions": [
+        "AU",
+        "US",
+        "BR",
+        "CA"
+      ]
+    }
+  },
+  {
+    "platformUpdate": {
+      "service": "Prime Video",
+      "headline": "Prime Video Expands to New Markets",
+      "body": "Prime Video announced changes affecting ad-supported tier users in 13 countries. The update will roll out starting next week.",
+      "rolloutDate": "2025-11-24",
+      "regions": [
+        "AU",
+        "DE"
+      ]
+    }
+  }
+]

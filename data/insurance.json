@@ -1,0 +1,1233 @@
+[
+  {
+    "claimId": "CLM-126135",
+    "policyHolder": "Jayson Tatum",
+    "claimType": "Auto - Collision",
+    "narrative": "Policyholder filed a auto - collision claim following an incident in Toronto, Canada. Estimated cost of damages is between $5000 and $50000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-11-24",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Marcus Lin",
+      "priority": "high"
+    },
+    "estimatedRangeUSD": [
+      10497,
+      57599
+    ]
+  },
+  {
+    "claimId": "CLM-254228",
+    "policyHolder": "Carlos Alcaraz",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Sao Paulo, Brazil. Estimated cost of damages is between $11000 and $42000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2026-05-06",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Aisha Carter",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-331069",
+    "policyHolder": "Casemiro",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Dubai, UAE. Estimated cost of damages is between $3000 and $30000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2026-09-15",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "Joao Pereira",
+      "priority": "low"
+    },
+    "estimatedRangeUSD": [
+      18642,
+      49193
+    ]
+  },
+  {
+    "claimId": "CLM-804179",
+    "policyHolder": "Priya Anand",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Sydney, Australia. Estimated cost of damages is between $13000 and $26000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-11-22",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-478603",
+    "policyHolder": "Jayson Tatum",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Barcelona, Spain. Estimated cost of damages is between $14000 and $31000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-01-17",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Aisha Carter",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-326172",
+    "policyHolder": "Casemiro",
+    "claimType": "Auto - Collision",
+    "narrative": "Policyholder filed a auto - collision claim following an incident in Cairo, Egypt. Estimated cost of damages is between $15000 and $29000. The claim is currently pending documentation.",
+    "dateOfLoss": "2026-03-11",
+    "status": "awaiting_quote",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Lin Mei Cheng",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-650818",
+    "policyHolder": "Tom Reilly",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Rotterdam, NL. Estimated cost of damages is between $19000 and $44000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-04-01",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "LeBron James",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-695503",
+    "policyHolder": "Lin Mei Cheng",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Tokyo, Japan. Estimated cost of damages is between $6000 and $46000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-10-24",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Carlos Alcaraz",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-585964",
+    "policyHolder": "Andre Silva",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Austin, TX. Estimated cost of damages is between $1000 and $24000. The claim is currently approved for payout.",
+    "dateOfLoss": "2025-11-04",
+    "status": "awaiting_quote",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "LeBron James",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-776106",
+    "policyHolder": "Andre Silva",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Austin, TX. Estimated cost of damages is between $4000 and $44000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-05-20",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Carlos Alcaraz",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-370439",
+    "policyHolder": "Marcus Lin",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Toronto, Canada. Estimated cost of damages is between $4000 and $31000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-09-23",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "Tom Reilly",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-474745",
+    "policyHolder": "Kenji Tanaka",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Lagos, Nigeria. Estimated cost of damages is between $9000 and $31000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-10-14",
+    "status": "denied",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Declan Rice",
+      "priority": "high"
+    }
+  },
+  {
+    "claimId": "CLM-303229",
+    "policyHolder": "Marcus Lin",
+    "claimType": "Liability",
+    "narrative": "Policyholder filed a liability claim following an incident in Mumbai, India. Estimated cost of damages is between $4000 and $39000. The claim is currently pending documentation.",
+    "dateOfLoss": "2026-07-11",
+    "status": "denied"
+  },
+  {
+    "claimId": "CLM-938732",
+    "policyHolder": "Aisha Carter",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Lafayette, LA. Estimated cost of damages is between $12000 and $23000. The claim is currently approved for payout.",
+    "dateOfLoss": "2025-05-28",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Devon Blake",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-207392",
+    "policyHolder": "Marcus Webb",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Barcelona, Spain. Estimated cost of damages is between $17000 and $27000. The claim is currently pending documentation.",
+    "dateOfLoss": "2026-07-27",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-657942",
+    "policyHolder": "Novak Djokovic",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Singapore. Estimated cost of damages is between $14000 and $34000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-04-30",
+    "status": "approved"
+  },
+  {
+    "claimId": "CLM-824619",
+    "policyHolder": "Devon Blake",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Barcelona, Spain. Estimated cost of damages is between $15000 and $48000. The claim is currently approved for payout.",
+    "dateOfLoss": "2025-06-26",
+    "status": "denied",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Andre Silva",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-821469",
+    "policyHolder": "Andre Silva",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Stuttgart, Germany. Estimated cost of damages is between $5000 and $26000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-03-22",
+    "status": "awaiting_quote"
+  },
+  {
+    "claimId": "CLM-119719",
+    "policyHolder": "Joshua Kimmich",
+    "claimType": "Auto - Collision",
+    "narrative": "Policyholder filed a auto - collision claim following an incident in Cairo, Egypt. Estimated cost of damages is between $2000 and $26000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-02-03",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Thomas Wexler",
+      "priority": "normal"
+    },
+    "estimatedRangeUSD": [
+      10884,
+      20673
+    ]
+  },
+  {
+    "claimId": "CLM-201191",
+    "policyHolder": "Thomas Wexler",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Lisbon, Portugal. Estimated cost of damages is between $7000 and $38000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-07-09",
+    "status": "denied",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "Joao Pereira",
+      "priority": "high"
+    }
+  },
+  {
+    "claimId": "CLM-996677",
+    "policyHolder": "Declan Rice",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Lisbon, Portugal. Estimated cost of damages is between $8000 and $36000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-04-12",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-300852",
+    "policyHolder": "Aisha Carter",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Mumbai, India. Estimated cost of damages is between $18000 and $20000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-08-08",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-718010",
+    "policyHolder": "Kenji Tanaka",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Sao Paulo, Brazil. Estimated cost of damages is between $4000 and $25000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-01-24",
+    "status": "awaiting_quote",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "LeBron James",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-229620",
+    "policyHolder": "Casemiro",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Singapore. Estimated cost of damages is between $17000 and $24000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-01-05",
+    "status": "denied",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Priya Anand",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-397388",
+    "policyHolder": "Casemiro",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Lisbon, Portugal. Estimated cost of damages is between $10000 and $41000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-08-20",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Marcus Webb",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-598783",
+    "policyHolder": "Anh Tran",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Dubai, UAE. Estimated cost of damages is between $6000 and $20000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-11-20",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Thomas Wexler",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-719244",
+    "policyHolder": "Thomas Wexler",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Mumbai, India. Estimated cost of damages is between $3000 and $31000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-12-13",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Thomas Wexler",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-623354",
+    "policyHolder": "Joao Pereira",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Seoul, South Korea. Estimated cost of damages is between $19000 and $28000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-12-31",
+    "status": "awaiting_quote"
+  },
+  {
+    "claimId": "CLM-636256",
+    "policyHolder": "Joao Pereira",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Barcelona, Spain. Estimated cost of damages is between $15000 and $23000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-09-14",
+    "status": "awaiting_quote",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "Marcus Thibodeaux",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-171542",
+    "policyHolder": "Joshua Kimmich",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Austin, TX. Estimated cost of damages is between $6000 and $32000. The claim is currently approved for payout.",
+    "dateOfLoss": "2025-06-06",
+    "status": "denied",
+    "estimatedRangeUSD": [
+      3507,
+      54075
+    ]
+  },
+  {
+    "claimId": "CLM-616096",
+    "policyHolder": "Casemiro",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Tokyo, Japan. Estimated cost of damages is between $10000 and $41000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-05-18",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Novak Djokovic",
+      "priority": "high"
+    },
+    "estimatedRangeUSD": [
+      2035,
+      48207
+    ]
+  },
+  {
+    "claimId": "CLM-502265",
+    "policyHolder": "Casemiro",
+    "claimType": "Auto - Collision",
+    "narrative": "Policyholder filed a auto - collision claim following an incident in Shanghai, CN. Estimated cost of damages is between $13000 and $34000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-02-06",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Kenji Tanaka",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-850490",
+    "policyHolder": "Jayson Tatum",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Toronto, Canada. Estimated cost of damages is between $4000 and $38000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-11-07",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-689567",
+    "policyHolder": "Kenji Tanaka",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Sydney, Australia. Estimated cost of damages is between $2000 and $32000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-05-22",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-903702",
+    "policyHolder": "Aisha Carter",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Shanghai, CN. Estimated cost of damages is between $2000 and $20000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-05-12",
+    "status": "denied",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Marcus Lin",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-461908",
+    "policyHolder": "Devon Blake",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Cairo, Egypt. Estimated cost of damages is between $12000 and $21000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-09-11",
+    "status": "approved"
+  },
+  {
+    "claimId": "CLM-168681",
+    "policyHolder": "Aisha Carter",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Singapore. Estimated cost of damages is between $11000 and $25000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2026-07-06",
+    "status": "denied",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Carlos Alcaraz",
+      "priority": "high"
+    }
+  },
+  {
+    "claimId": "CLM-121393",
+    "policyHolder": "Joshua Kimmich",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Seoul, South Korea. Estimated cost of damages is between $1000 and $30000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-08-08",
+    "status": "awaiting_quote",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Joshua Kimmich",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-452287",
+    "policyHolder": "Joshua Kimmich",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Sydney, Australia. Estimated cost of damages is between $11000 and $25000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-01-08",
+    "status": "awaiting_quote",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Novak Djokovic",
+      "priority": "low"
+    },
+    "estimatedRangeUSD": [
+      2557,
+      39485
+    ]
+  },
+  {
+    "claimId": "CLM-521556",
+    "policyHolder": "Andre Silva",
+    "claimType": "Liability",
+    "narrative": "Policyholder filed a liability claim following an incident in Lisbon, Portugal. Estimated cost of damages is between $3000 and $42000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2026-08-30",
+    "status": "denied",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "LeBron James",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-783185",
+    "policyHolder": "Aisha Carter",
+    "claimType": "Auto - Collision",
+    "narrative": "Policyholder filed a auto - collision claim following an incident in Sydney, Australia. Estimated cost of damages is between $10000 and $33000. The claim is currently approved for payout.",
+    "dateOfLoss": "2025-07-24",
+    "status": "awaiting_quote",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Anh Tran",
+      "priority": "high"
+    },
+    "estimatedRangeUSD": [
+      1609,
+      53831
+    ]
+  },
+  {
+    "claimId": "CLM-295600",
+    "policyHolder": "Carlos Alcaraz",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Toronto, Canada. Estimated cost of damages is between $7000 and $41000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-10-02",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-693616",
+    "policyHolder": "Marcus Lin",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Lagos, Nigeria. Estimated cost of damages is between $17000 and $26000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-04-19",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "LeBron James",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-167557",
+    "policyHolder": "Marcus Lin",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Tokyo, Japan. Estimated cost of damages is between $14000 and $28000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-10-24",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "Jayson Tatum",
+      "priority": "low"
+    },
+    "estimatedRangeUSD": [
+      7288,
+      21815
+    ]
+  },
+  {
+    "claimId": "CLM-935762",
+    "policyHolder": "Aisha Carter",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Sao Paulo, Brazil. Estimated cost of damages is between $16000 and $37000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-03-09",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Lin Mei Cheng",
+      "priority": "low"
+    },
+    "estimatedRangeUSD": [
+      10102,
+      56091
+    ]
+  },
+  {
+    "claimId": "CLM-775591",
+    "policyHolder": "Lena Forsythe",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Toronto, Canada. Estimated cost of damages is between $1000 and $21000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-11-18",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "LeBron James",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-516174",
+    "policyHolder": "Lin Mei Cheng",
+    "claimType": "Auto - Collision",
+    "narrative": "Policyholder filed a auto - collision claim following an incident in Denver, CO. Estimated cost of damages is between $4000 and $38000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2026-06-19",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-620566",
+    "policyHolder": "Priya Anand",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Denver, CO. Estimated cost of damages is between $20000 and $23000. The claim is currently approved for payout.",
+    "dateOfLoss": "2025-12-04",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-347399",
+    "policyHolder": "LeBron James",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Tokyo, Japan. Estimated cost of damages is between $5000 and $23000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-08-08",
+    "status": "denied",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Carlos Alcaraz",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-833602",
+    "policyHolder": "Thomas Wexler",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Shanghai, CN. Estimated cost of damages is between $18000 and $33000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-12-01",
+    "status": "approved"
+  },
+  {
+    "claimId": "CLM-480631",
+    "policyHolder": "Joshua Kimmich",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Dubai, UAE. Estimated cost of damages is between $10000 and $20000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2026-11-10",
+    "status": "pending_review"
+  },
+  {
+    "claimId": "CLM-365271",
+    "policyHolder": "Novak Djokovic",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Manchester, UK. Estimated cost of damages is between $10000 and $40000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-12-03",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "Casemiro",
+      "priority": "normal"
+    },
+    "estimatedRangeUSD": [
+      13877,
+      36746
+    ]
+  },
+  {
+    "claimId": "CLM-194634",
+    "policyHolder": "Andre Silva",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Stuttgart, Germany. Estimated cost of damages is between $7000 and $47000. The claim is currently pending documentation.",
+    "dateOfLoss": "2026-03-26",
+    "status": "denied"
+  },
+  {
+    "claimId": "CLM-927659",
+    "policyHolder": "Lena Forsythe",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Lafayette, LA. Estimated cost of damages is between $3000 and $46000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-04-28",
+    "status": "awaiting_quote"
+  },
+  {
+    "claimId": "CLM-960085",
+    "policyHolder": "Thomas Wexler",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Mumbai, India. Estimated cost of damages is between $9000 and $36000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-12-27",
+    "status": "awaiting_quote"
+  },
+  {
+    "claimId": "CLM-442641",
+    "policyHolder": "Casemiro",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Austin, TX. Estimated cost of damages is between $2000 and $40000. The claim is currently pending documentation.",
+    "dateOfLoss": "2026-10-08",
+    "status": "awaiting_quote",
+    "estimatedRangeUSD": [
+      14128,
+      33112
+    ]
+  },
+  {
+    "claimId": "CLM-420389",
+    "policyHolder": "Tom Reilly",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Seoul, South Korea. Estimated cost of damages is between $3000 and $23000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-09-13",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-900234",
+    "policyHolder": "Lin Mei Cheng",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Lisbon, Portugal. Estimated cost of damages is between $14000 and $45000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-04-08",
+    "status": "awaiting_quote",
+    "estimatedRangeUSD": [
+      6684,
+      58864
+    ]
+  },
+  {
+    "claimId": "CLM-443492",
+    "policyHolder": "Aisha Carter",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Tokyo, Japan. Estimated cost of damages is between $3000 and $33000. The claim is currently approved for payout.",
+    "dateOfLoss": "2025-07-06",
+    "status": "awaiting_quote"
+  },
+  {
+    "claimId": "CLM-335391",
+    "policyHolder": "Marcus Thibodeaux",
+    "claimType": "Liability",
+    "narrative": "Policyholder filed a liability claim following an incident in Austin, TX. Estimated cost of damages is between $18000 and $40000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-04-02",
+    "status": "awaiting_quote",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "Lena Forsythe",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-372795",
+    "policyHolder": "Lin Mei Cheng",
+    "claimType": "Liability",
+    "narrative": "Policyholder filed a liability claim following an incident in Rotterdam, NL. Estimated cost of damages is between $12000 and $25000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-01-15",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Anh Tran",
+      "priority": "normal"
+    },
+    "estimatedRangeUSD": [
+      7656,
+      32487
+    ]
+  },
+  {
+    "claimId": "CLM-952924",
+    "policyHolder": "Joao Pereira",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Stuttgart, Germany. Estimated cost of damages is between $16000 and $32000. The claim is currently pending documentation.",
+    "dateOfLoss": "2026-03-18",
+    "status": "approved"
+  },
+  {
+    "claimId": "CLM-862008",
+    "policyHolder": "Anh Tran",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Tokyo, Japan. Estimated cost of damages is between $14000 and $25000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-05-30",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Andre Silva",
+      "priority": "high"
+    }
+  },
+  {
+    "claimId": "CLM-487593",
+    "policyHolder": "Carlos Alcaraz",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Sao Paulo, Brazil. Estimated cost of damages is between $3000 and $20000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-05-17",
+    "status": "denied"
+  },
+  {
+    "claimId": "CLM-847986",
+    "policyHolder": "Jayson Tatum",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Cairo, Egypt. Estimated cost of damages is between $20000 and $28000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-04-08",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Andre Silva",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-803375",
+    "policyHolder": "J. Reyes",
+    "claimType": "Liability",
+    "narrative": "Policyholder filed a liability claim following an incident in Lagos, Nigeria. Estimated cost of damages is between $1000 and $28000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-11-06",
+    "status": "awaiting_quote",
+    "estimatedRangeUSD": [
+      19335,
+      22695
+    ]
+  },
+  {
+    "claimId": "CLM-288085",
+    "policyHolder": "Joao Pereira",
+    "claimType": "Liability",
+    "narrative": "Policyholder filed a liability claim following an incident in Mumbai, India. Estimated cost of damages is between $17000 and $35000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-04-25",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Lin Mei Cheng",
+      "priority": "normal"
+    },
+    "estimatedRangeUSD": [
+      2447,
+      28380
+    ]
+  },
+  {
+    "claimId": "CLM-975355",
+    "policyHolder": "Joao Pereira",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Dubai, UAE. Estimated cost of damages is between $14000 and $29000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-09-20",
+    "status": "denied",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Kenji Tanaka",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-900771",
+    "policyHolder": "Lin Mei Cheng",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Nairobi, Kenya. Estimated cost of damages is between $15000 and $21000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-06-02",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Joshua Kimmich",
+      "priority": "normal"
+    },
+    "estimatedRangeUSD": [
+      16307,
+      48601
+    ]
+  },
+  {
+    "claimId": "CLM-618951",
+    "policyHolder": "Lena Forsythe",
+    "claimType": "Auto - Collision",
+    "narrative": "Policyholder filed a auto - collision claim following an incident in Sao Paulo, Brazil. Estimated cost of damages is between $12000 and $42000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-04-14",
+    "status": "awaiting_quote",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "Thomas Wexler",
+      "priority": "normal"
+    },
+    "estimatedRangeUSD": [
+      10309,
+      31839
+    ]
+  },
+  {
+    "claimId": "CLM-276470",
+    "policyHolder": "Declan Rice",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Lafayette, LA. Estimated cost of damages is between $19000 and $48000. The claim is currently pending documentation.",
+    "dateOfLoss": "2026-08-21",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "LeBron James",
+      "priority": "low"
+    },
+    "estimatedRangeUSD": [
+      17322,
+      26180
+    ]
+  },
+  {
+    "claimId": "CLM-127223",
+    "policyHolder": "Aisha Carter",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Singapore. Estimated cost of damages is between $13000 and $31000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-11-28",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Anh Tran",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-723068",
+    "policyHolder": "Anh Tran",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Austin, TX. Estimated cost of damages is between $11000 and $21000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-11-29",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Marcus Lin",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-879930",
+    "policyHolder": "Priya Anand",
+    "claimType": "Auto - Collision",
+    "narrative": "Policyholder filed a auto - collision claim following an incident in Nairobi, Kenya. Estimated cost of damages is between $20000 and $32000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2026-02-13",
+    "status": "denied",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Priya Anand",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-507374",
+    "policyHolder": "Jayson Tatum",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Stuttgart, Germany. Estimated cost of damages is between $5000 and $23000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-05-18",
+    "status": "awaiting_quote"
+  },
+  {
+    "claimId": "CLM-732829",
+    "policyHolder": "Lin Mei Cheng",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Dubai, UAE. Estimated cost of damages is between $4000 and $46000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-06-09",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Joshua Kimmich",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-194604",
+    "policyHolder": "LeBron James",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Dubai, UAE. Estimated cost of damages is between $20000 and $25000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-10-08",
+    "status": "awaiting_quote",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Casemiro",
+      "priority": "high"
+    },
+    "estimatedRangeUSD": [
+      6081,
+      52461
+    ]
+  },
+  {
+    "claimId": "CLM-760141",
+    "policyHolder": "Marcus Lin",
+    "claimType": "Liability",
+    "narrative": "Policyholder filed a liability claim following an incident in Sydney, Australia. Estimated cost of damages is between $3000 and $29000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-03-24",
+    "status": "pending_review"
+  },
+  {
+    "claimId": "CLM-233997",
+    "policyHolder": "Anh Tran",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Stuttgart, Germany. Estimated cost of damages is between $8000 and $36000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-10-30",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Lena Forsythe",
+      "priority": "high"
+    },
+    "estimatedRangeUSD": [
+      14923,
+      47067
+    ]
+  },
+  {
+    "claimId": "CLM-587227",
+    "policyHolder": "Anh Tran",
+    "claimType": "Auto - Collision",
+    "narrative": "Policyholder filed a auto - collision claim following an incident in Seoul, South Korea. Estimated cost of damages is between $9000 and $31000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-08-23",
+    "status": "pending_review",
+    "estimatedRangeUSD": [
+      16167,
+      31767
+    ]
+  },
+  {
+    "claimId": "CLM-291059",
+    "policyHolder": "Jayson Tatum",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Lagos, Nigeria. Estimated cost of damages is between $3000 and $33000. The claim is currently approved for payout.",
+    "dateOfLoss": "2025-11-18",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-754112",
+    "policyHolder": "Joao Pereira",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Shanghai, CN. Estimated cost of damages is between $6000 and $26000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-03-22",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "LeBron James",
+      "priority": "high"
+    },
+    "estimatedRangeUSD": [
+      13941,
+      27646
+    ]
+  },
+  {
+    "claimId": "CLM-280077",
+    "policyHolder": "Marcus Lin",
+    "claimType": "Auto - Collision",
+    "narrative": "Policyholder filed a auto - collision claim following an incident in Toronto, Canada. Estimated cost of damages is between $15000 and $42000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-11-05",
+    "status": "closed"
+  },
+  {
+    "claimId": "CLM-746703",
+    "policyHolder": "Devon Blake",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Manchester, UK. Estimated cost of damages is between $10000 and $22000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-05-19",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Marcus Webb",
+      "priority": "low"
+    },
+    "estimatedRangeUSD": [
+      5756,
+      35845
+    ]
+  },
+  {
+    "claimId": "CLM-982995",
+    "policyHolder": "Marcus Lin",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Nairobi, Kenya. Estimated cost of damages is between $7000 and $22000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-04-20",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Thomas Wexler",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-836727",
+    "policyHolder": "Casemiro",
+    "claimType": "Workers Compensation",
+    "narrative": "Policyholder filed a workers compensation claim following an incident in Toronto, Canada. Estimated cost of damages is between $16000 and $20000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-08-23",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Lena Forsythe",
+      "priority": "normal"
+    },
+    "estimatedRangeUSD": [
+      15148,
+      47242
+    ]
+  },
+  {
+    "claimId": "CLM-619782",
+    "policyHolder": "Carlos Alcaraz",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Lisbon, Portugal. Estimated cost of damages is between $18000 and $29000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2026-05-15",
+    "status": "awaiting_quote",
+    "metadata": {
+      "submittedVia": "phone",
+      "adjusterAssigned": "Andre Silva",
+      "priority": "high"
+    },
+    "estimatedRangeUSD": [
+      1623,
+      47656
+    ]
+  },
+  {
+    "claimId": "CLM-431192",
+    "policyHolder": "Novak Djokovic",
+    "claimType": "Liability",
+    "narrative": "Policyholder filed a liability claim following an incident in Rotterdam, NL. Estimated cost of damages is between $9000 and $48000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-04-30",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "Casemiro",
+      "priority": "high"
+    }
+  },
+  {
+    "claimId": "CLM-402001",
+    "policyHolder": "Marcus Webb",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Toronto, Canada. Estimated cost of damages is between $12000 and $34000. The claim is currently pending documentation.",
+    "dateOfLoss": "2026-06-04",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "J. Reyes",
+      "priority": "high"
+    }
+  },
+  {
+    "claimId": "CLM-407645",
+    "policyHolder": "Jayson Tatum",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Cairo, Egypt. Estimated cost of damages is between $12000 and $45000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-06-15",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Anh Tran",
+      "priority": "normal"
+    },
+    "estimatedRangeUSD": [
+      7536,
+      30244
+    ]
+  },
+  {
+    "claimId": "CLM-616094",
+    "policyHolder": "Thomas Wexler",
+    "claimType": "Liability",
+    "narrative": "Policyholder filed a liability claim following an incident in Cairo, Egypt. Estimated cost of damages is between $16000 and $29000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-08-03",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "mobile_app",
+      "adjusterAssigned": "Devon Blake",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-283201",
+    "policyHolder": "Declan Rice",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Lagos, Nigeria. Estimated cost of damages is between $3000 and $30000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2025-04-27",
+    "status": "closed",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "Joshua Kimmich",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-472497",
+    "policyHolder": "Lena Forsythe",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Nairobi, Kenya. Estimated cost of damages is between $9000 and $48000. The claim is currently pending documentation.",
+    "dateOfLoss": "2026-12-08",
+    "status": "closed",
+    "estimatedRangeUSD": [
+      2652,
+      48693
+    ]
+  },
+  {
+    "claimId": "CLM-579341",
+    "policyHolder": "Thomas Wexler",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Singapore. Estimated cost of damages is between $20000 and $39000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2026-07-30",
+    "status": "pending_review",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "Marcus Lin",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-264660",
+    "policyHolder": "Aisha Carter",
+    "claimType": "Auto - Theft",
+    "narrative": "Policyholder filed a auto - theft claim following an incident in Sao Paulo, Brazil. Estimated cost of damages is between $17000 and $35000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2025-06-07",
+    "status": "denied",
+    "metadata": {
+      "submittedVia": "web_portal",
+      "adjusterAssigned": "Thomas Wexler",
+      "priority": "low"
+    }
+  },
+  {
+    "claimId": "CLM-906584",
+    "policyHolder": "Marcus Thibodeaux",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Denver, CO. Estimated cost of damages is between $16000 and $30000. The claim is currently approved for payout.",
+    "dateOfLoss": "2026-06-02",
+    "status": "approved",
+    "metadata": {
+      "submittedVia": "agent",
+      "adjusterAssigned": "LeBron James",
+      "priority": "normal"
+    }
+  },
+  {
+    "claimId": "CLM-258975",
+    "policyHolder": "Declan Rice",
+    "claimType": "Property Damage",
+    "narrative": "Policyholder filed a property damage claim following an incident in Cairo, Egypt. Estimated cost of damages is between $8000 and $24000. The claim is currently denied pending appeal.",
+    "dateOfLoss": "2026-02-28",
+    "status": "awaiting_quote"
+  },
+  {
+    "claimId": "CLM-933206",
+    "policyHolder": "Anh Tran",
+    "claimType": "Liability",
+    "narrative": "Policyholder filed a liability claim following an incident in Dubai, UAE. Estimated cost of damages is between $1000 and $34000. The claim is currently pending documentation.",
+    "dateOfLoss": "2025-01-11",
+    "status": "closed",
+    "estimatedRangeUSD": [
+      11315,
+      46322
+    ]
+  },
+  {
+    "claimId": "CLM-272306",
+    "policyHolder": "LeBron James",
+    "claimType": "Travel",
+    "narrative": "Policyholder filed a travel claim following an incident in Lagos, Nigeria. Estimated cost of damages is between $13000 and $44000. The claim is currently under adjuster review.",
+    "dateOfLoss": "2026-11-08",
+    "status": "approved",
+    "estimatedRangeUSD": [
+      18032,
+      39380
+    ]
+  },
+  {
+    "claimId": "CLM-521530",
+    "policyHolder": "Anh Tran",
+    "claimType": "Flood Damage",
+    "narrative": "Policyholder filed a flood damage claim following an incident in Nairobi, Kenya. Estimated cost of damages is between $10000 and $43000. The claim is currently approved for payout.",
+    "dateOfLoss": "2025-12-19",
+    "status": "pending_review"
+  }
+]

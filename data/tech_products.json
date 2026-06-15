@@ -1,0 +1,998 @@
+[
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Google unveiled its flagship product claiming breakthrough AI integration features. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Rubin GPU Architecture",
+      "announcement": "AMD unveiled its next-gen product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q3 2027",
+      "specs": {
+        "powerDrawWatts": 13,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "iPhone 18",
+      "announcement": "Intel unveiled its next-gen product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q2 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "Surface Pro 12",
+      "announcement": "Samsung unveiled its redesigned product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q3 2027",
+      "specs": {
+        "powerDrawWatts": 14,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "iPhone 18",
+      "announcement": "Intel unveiled its flagship product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q2 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "Copilot for File Explorer",
+      "announcement": "Intel unveiled its redesigned product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q4 2027",
+      "specs": {
+        "powerDrawWatts": 39,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Nvidia",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Nvidia unveiled its next-gen product claiming breakthrough AI integration features. Pre-orders open soon.",
+      "releaseWindow": "Q4 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "AMD unveiled its next-gen product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q3 2026",
+      "specs": {
+        "powerDrawWatts": 34,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "iPhone 18",
+      "announcement": "Apple unveiled its flagship product claiming 3x the performance of its predecessor. Pre-orders open soon.",
+      "releaseWindow": "Q3 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "iPhone 18",
+      "announcement": "Apple unveiled its next-gen product claiming breakthrough AI integration features. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2027",
+      "specs": {
+        "powerDrawWatts": 5,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Copilot for File Explorer",
+      "announcement": "Microsoft unveiled its redesigned product claiming breakthrough AI integration features. Pre-orders open soon.",
+      "releaseWindow": "Q3 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Apple unveiled its next-gen product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2027",
+      "specs": {
+        "powerDrawWatts": 12,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Rubin GPU Architecture",
+      "announcement": "AMD unveiled its next-gen product claiming 3x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q1 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Google unveiled its next-gen product claiming 4x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2026",
+      "specs": {
+        "powerDrawWatts": 26,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Quantix Systems",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Quantix Systems unveiled its flagship product claiming a redesigned chassis with new materials. Pre-orders open soon.",
+      "releaseWindow": "Q2 2027",
+      "specs": {
+        "powerDrawWatts": 46,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Microsoft unveiled its next-gen product claiming 4x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q4 2027",
+      "specs": {
+        "powerDrawWatts": 46,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Copilot for File Explorer",
+      "announcement": "Google unveiled its flagship product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q4 2027",
+      "specs": {
+        "powerDrawWatts": 6,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Quantix Systems",
+      "product": "Copilot for File Explorer",
+      "announcement": "Quantix Systems unveiled its next-gen product claiming a redesigned chassis with new materials. Pre-orders open soon.",
+      "releaseWindow": "Q4 2026",
+      "specs": {
+        "powerDrawWatts": 22,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Q-7 Neural Processor",
+      "announcement": "AMD unveiled its next-gen product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q1 2027",
+      "specs": {
+        "powerDrawWatts": 24,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Q-7 Neural Processor",
+      "announcement": "AMD unveiled its flagship product claiming 5x the performance of its predecessor. Availability is expected later this year.",
+      "releaseWindow": "Q4 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Surface Pro 12",
+      "announcement": "AMD unveiled its redesigned product claiming 4x the performance of its predecessor. Availability is expected later this year.",
+      "releaseWindow": "Q3 2027",
+      "specs": {
+        "powerDrawWatts": 28,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Nvidia",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Nvidia unveiled its next-gen product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q4 2027",
+      "specs": {
+        "powerDrawWatts": 9,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Rubin GPU Architecture",
+      "announcement": "Google unveiled its flagship product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q4 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Apple unveiled its flagship product claiming 3x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q2 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Quantix Systems",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Quantix Systems unveiled its redesigned product claiming 2x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q1 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "iPhone 18",
+      "announcement": "Samsung unveiled its redesigned product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "Copilot for File Explorer",
+      "announcement": "Intel unveiled its next-gen product claiming a redesigned chassis with new materials. Pre-orders open soon.",
+      "releaseWindow": "Q2 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "iPhone 18",
+      "announcement": "Samsung unveiled its redesigned product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q4 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "Copilot for File Explorer",
+      "announcement": "Intel unveiled its redesigned product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Surface Pro 12",
+      "announcement": "Google unveiled its next-gen product claiming a redesigned chassis with new materials. Pre-orders open soon.",
+      "releaseWindow": "Q3 2026",
+      "specs": {
+        "powerDrawWatts": 9,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Samsung unveiled its flagship product claiming breakthrough AI integration features. Mass production begins next quarter.",
+      "releaseWindow": "Q4 2026",
+      "specs": {
+        "powerDrawWatts": 34,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "Rubin GPU Architecture",
+      "announcement": "Samsung unveiled its next-gen product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2026",
+      "specs": {
+        "powerDrawWatts": 31,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Surface Pro 12",
+      "announcement": "AMD unveiled its next-gen product claiming breakthrough AI integration features. Pre-orders open soon.",
+      "releaseWindow": "Q1 2026",
+      "specs": {
+        "powerDrawWatts": 29,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "Copilot for File Explorer",
+      "announcement": "Intel unveiled its next-gen product claiming 2x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q1 2027",
+      "specs": {
+        "powerDrawWatts": 20,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Microsoft unveiled its next-gen product claiming 3x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q1 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "iPhone 18",
+      "announcement": "Intel unveiled its redesigned product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q4 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Rubin GPU Architecture",
+      "announcement": "Google unveiled its flagship product claiming 5x the performance of its predecessor. Pre-orders open soon.",
+      "releaseWindow": "Q1 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "iPhone 18",
+      "announcement": "Samsung unveiled its redesigned product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q4 2026",
+      "specs": {
+        "powerDrawWatts": 46,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Nvidia",
+      "product": "Surface Pro 12",
+      "announcement": "Nvidia unveiled its next-gen product claiming a redesigned chassis with new materials. Pre-orders open soon.",
+      "releaseWindow": "Q4 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Surface Pro 12",
+      "announcement": "Google unveiled its flagship product claiming breakthrough AI integration features. Pre-orders open soon.",
+      "releaseWindow": "Q1 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Surface Pro 12",
+      "announcement": "Google unveiled its redesigned product claiming breakthrough AI integration features. Mass production begins next quarter.",
+      "releaseWindow": "Q1 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "Surface Pro 12",
+      "announcement": "Samsung unveiled its redesigned product claiming breakthrough AI integration features. Mass production begins next quarter.",
+      "releaseWindow": "Q2 2027",
+      "specs": {
+        "powerDrawWatts": 48,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Intel unveiled its redesigned product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q4 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Quantix Systems",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Quantix Systems unveiled its next-gen product claiming breakthrough AI integration features. Pre-orders open soon.",
+      "releaseWindow": "Q1 2026",
+      "specs": {
+        "powerDrawWatts": 48,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Apple unveiled its next-gen product claiming 5x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q2 2026",
+      "specs": {
+        "powerDrawWatts": 28,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Quantix Systems",
+      "product": "Surface Pro 12",
+      "announcement": "Quantix Systems unveiled its redesigned product claiming breakthrough AI integration features. Pre-orders open soon.",
+      "releaseWindow": "Q2 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Apple unveiled its next-gen product claiming a redesigned chassis with new materials. Pre-orders open soon.",
+      "releaseWindow": "Q4 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Google unveiled its flagship product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q2 2027",
+      "specs": {
+        "powerDrawWatts": 13,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Nvidia",
+      "product": "iPhone 18",
+      "announcement": "Nvidia unveiled its next-gen product claiming 3x the performance of its predecessor. Availability is expected later this year.",
+      "releaseWindow": "Q4 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Samsung unveiled its flagship product claiming 4x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q2 2027",
+      "specs": {
+        "powerDrawWatts": 38,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Google unveiled its redesigned product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q2 2026",
+      "specs": {
+        "powerDrawWatts": 16,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Q-7 Neural Processor",
+      "announcement": "AMD unveiled its next-gen product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Quantix Systems",
+      "product": "Copilot for File Explorer",
+      "announcement": "Quantix Systems unveiled its redesigned product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q2 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Rubin GPU Architecture",
+      "announcement": "Microsoft unveiled its redesigned product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q2 2027",
+      "specs": {
+        "powerDrawWatts": 32,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Copilot for File Explorer",
+      "announcement": "AMD unveiled its next-gen product claiming 5x the performance of its predecessor. Pre-orders open soon.",
+      "releaseWindow": "Q3 2027",
+      "specs": {
+        "powerDrawWatts": 19,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Nvidia",
+      "product": "iPhone 18",
+      "announcement": "Nvidia unveiled its redesigned product claiming 2x the performance of its predecessor. Pre-orders open soon.",
+      "releaseWindow": "Q4 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Microsoft unveiled its next-gen product claiming breakthrough AI integration features. Pre-orders open soon.",
+      "releaseWindow": "Q2 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Nvidia",
+      "product": "iPhone 18",
+      "announcement": "Nvidia unveiled its next-gen product claiming 2x the performance of its predecessor. Pre-orders open soon.",
+      "releaseWindow": "Q2 2026",
+      "specs": {
+        "powerDrawWatts": 41,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "AMD unveiled its flagship product claiming breakthrough AI integration features. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2027",
+      "specs": {
+        "powerDrawWatts": 35,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Nvidia",
+      "product": "Rubin GPU Architecture",
+      "announcement": "Nvidia unveiled its flagship product claiming 2x the performance of its predecessor. Pre-orders open soon.",
+      "releaseWindow": "Q1 2026",
+      "specs": {
+        "powerDrawWatts": 14,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Microsoft unveiled its flagship product claiming a redesigned chassis with new materials. Pre-orders open soon.",
+      "releaseWindow": "Q1 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Nvidia",
+      "product": "Copilot for File Explorer",
+      "announcement": "Nvidia unveiled its flagship product claiming 3x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q4 2027",
+      "specs": {
+        "powerDrawWatts": 43,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "iPhone 18",
+      "announcement": "Samsung unveiled its next-gen product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q4 2027",
+      "specs": {
+        "powerDrawWatts": 23,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "Surface Pro 12",
+      "announcement": "Apple unveiled its flagship product claiming breakthrough AI integration features. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Quantix Systems",
+      "product": "Surface Pro 12",
+      "announcement": "Quantix Systems unveiled its next-gen product claiming breakthrough AI integration features. Mass production begins next quarter.",
+      "releaseWindow": "Q2 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Rubin GPU Architecture",
+      "announcement": "Google unveiled its redesigned product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q4 2027",
+      "specs": {
+        "powerDrawWatts": 47,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Rubin GPU Architecture",
+      "announcement": "Microsoft unveiled its flagship product claiming 4x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q1 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "Rubin GPU Architecture",
+      "announcement": "Intel unveiled its flagship product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q4 2027",
+      "specs": {
+        "powerDrawWatts": 33,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Google unveiled its redesigned product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2027",
+      "specs": {
+        "powerDrawWatts": 46,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "Copilot for File Explorer",
+      "announcement": "Samsung unveiled its flagship product claiming 3x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Intel unveiled its redesigned product claiming a redesigned chassis with new materials. Pre-orders open soon.",
+      "releaseWindow": "Q4 2026",
+      "specs": {
+        "powerDrawWatts": 26,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Rubin GPU Architecture",
+      "announcement": "AMD unveiled its redesigned product claiming breakthrough AI integration features. Pre-orders open soon.",
+      "releaseWindow": "Q1 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Google",
+      "product": "Surface Pro 12",
+      "announcement": "Google unveiled its flagship product claiming breakthrough AI integration features. Pre-orders open soon.",
+      "releaseWindow": "Q3 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Surface Pro 12",
+      "announcement": "Microsoft unveiled its next-gen product claiming breakthrough AI integration features. Pre-orders open soon.",
+      "releaseWindow": "Q2 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "Surface Pro 12",
+      "announcement": "Samsung unveiled its next-gen product claiming 2x the performance of its predecessor. Availability is expected later this year.",
+      "releaseWindow": "Q2 2026",
+      "specs": {
+        "powerDrawWatts": 13,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "iPhone 18",
+      "announcement": "Samsung unveiled its redesigned product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q3 2026",
+      "specs": {
+        "powerDrawWatts": 34,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Copilot for File Explorer",
+      "announcement": "AMD unveiled its redesigned product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2026",
+      "specs": {
+        "powerDrawWatts": 32,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Apple unveiled its redesigned product claiming breakthrough AI integration features. Mass production begins next quarter.",
+      "releaseWindow": "Q2 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Apple unveiled its next-gen product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q2 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Apple unveiled its flagship product claiming 4x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2027",
+      "specs": {
+        "powerDrawWatts": 13,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "AMD",
+      "product": "Copilot for File Explorer",
+      "announcement": "AMD unveiled its flagship product claiming 4x the performance of its predecessor. Availability is expected later this year.",
+      "releaseWindow": "Q1 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "Copilot for File Explorer",
+      "announcement": "Samsung unveiled its redesigned product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q1 2026",
+      "specs": {
+        "powerDrawWatts": 33,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "Copilot for File Explorer",
+      "announcement": "Samsung unveiled its redesigned product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q3 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "Rubin GPU Architecture",
+      "announcement": "Samsung unveiled its flagship product claiming breakthrough AI integration features. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2026",
+      "specs": {
+        "powerDrawWatts": 38,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "iPhone 18",
+      "announcement": "Apple unveiled its flagship product claiming 5x the performance of its predecessor. Availability is expected later this year.",
+      "releaseWindow": "Q4 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Apple",
+      "product": "Rubin GPU Architecture",
+      "announcement": "Apple unveiled its next-gen product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q2 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Intel unveiled its flagship product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "iPhone 18",
+      "announcement": "Microsoft unveiled its flagship product claiming a redesigned chassis with new materials. Pre-orders open soon.",
+      "releaseWindow": "Q4 2026",
+      "specs": {
+        "powerDrawWatts": 7,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Samsung unveiled its flagship product claiming 5x the performance of its predecessor. Availability is expected later this year.",
+      "releaseWindow": "Q1 2027",
+      "specs": {
+        "powerDrawWatts": 37,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Intel",
+      "product": "Surface Pro 12",
+      "announcement": "Intel unveiled its flagship product claiming breakthrough AI integration features. Mass production begins next quarter.",
+      "releaseWindow": "Q3 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Surface Pro 12",
+      "announcement": "Microsoft unveiled its flagship product claiming 4x the performance of its predecessor. Availability is expected later this year.",
+      "releaseWindow": "Q4 2027",
+      "specs": {
+        "powerDrawWatts": 31,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Samsung",
+      "product": "iPhone 18",
+      "announcement": "Samsung unveiled its next-gen product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q2 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Nvidia",
+      "product": "Copilot for File Explorer",
+      "announcement": "Nvidia unveiled its flagship product claiming a redesigned chassis with new materials. Pre-orders open soon.",
+      "releaseWindow": "Q4 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Copilot for File Explorer",
+      "announcement": "Microsoft unveiled its redesigned product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q1 2026",
+      "specs": {
+        "powerDrawWatts": 48,
+        "processNode": "3nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Quantix Systems",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Quantix Systems unveiled its redesigned product claiming 3x the performance of its predecessor. Availability is expected later this year.",
+      "releaseWindow": "Q3 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Galaxy Z Fold Ultra",
+      "announcement": "Microsoft unveiled its next-gen product claiming 4x the performance of its predecessor. Mass production begins next quarter.",
+      "releaseWindow": "Q1 2026"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Surface Pro 12",
+      "announcement": "Microsoft unveiled its next-gen product claiming 4x the performance of its predecessor. Availability is expected later this year.",
+      "releaseWindow": "Q2 2026",
+      "specs": {
+        "powerDrawWatts": 15,
+        "processNode": "4nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Microsoft",
+      "product": "Q-7 Neural Processor",
+      "announcement": "Microsoft unveiled its flagship product claiming a redesigned chassis with new materials. Mass production begins next quarter.",
+      "releaseWindow": "Q1 2026",
+      "specs": {
+        "powerDrawWatts": 16,
+        "processNode": "5nm"
+      }
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Quantix Systems",
+      "product": "Rubin GPU Architecture",
+      "announcement": "Quantix Systems unveiled its next-gen product claiming a redesigned chassis with new materials. Availability is expected later this year.",
+      "releaseWindow": "Q3 2027"
+    }
+  },
+  {
+    "techRelease": {
+      "company": "Quantix Systems",
+      "product": "Surface Pro 12",
+      "announcement": "Quantix Systems unveiled its next-gen product claiming breakthrough AI integration features. Availability is expected later this year.",
+      "releaseWindow": "Q1 2027"
+    }
+  }
+]

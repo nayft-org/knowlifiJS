@@ -1,0 +1,1240 @@
+[
+  {
+    "title": "NVDA Shares Slid 13% After Product Announcement",
+    "summary": "NVDA slid amid trading after the company announced a new product line. The stock outperformed the broader NASDAQ index.",
+    "published": "08/31/2025",
+    "exchange": "NYSE",
+    "symbol": "NVDA",
+    "id": "STK-127560",
+    "analystRatings": [
+      "Underweight",
+      "Sell"
+    ],
+    "priceUSD": 885.05
+  },
+  {
+    "title": "AAPL Shares Jumped 5% After Guidance Cut",
+    "summary": "AAPL jumped amid trading after the company faced regulatory scrutiny. The stock underperformed the broader S&P 500 index.",
+    "published": "Mon, 17 Mar 2025 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "AAPL",
+    "id": "STK-432427",
+    "analystRatings": [
+      "Buy",
+      "Overweight",
+      "Hold"
+    ]
+  },
+  {
+    "title": "XOM Shares Held Steady 3% After Analyst Downgrade",
+    "summary": "XOM held steady amid trading after the company faced regulatory scrutiny. The stock outperformed the broader NASDAQ index.",
+    "published": "Fri, 06 Jun 2025 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "XOM",
+    "id": "STK-272655"
+  },
+  {
+    "title": "XOM Shares Plunged 14% After Earnings Report",
+    "summary": "XOM plunged amid trading after the company revised its full-year guidance. The stock outperformed the broader Dow Jones index.",
+    "published": "Thu, 09 Oct 2025 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "XOM",
+    "id": "STK-755383",
+    "analystRatings": [
+      "Underweight",
+      "Buy"
+    ]
+  },
+  {
+    "title": "NVDA Shares Slid 11% After M&A Rumor",
+    "summary": "NVDA slid amid trading after the company revised its full-year guidance. The stock outperformed the broader NASDAQ index.",
+    "published": "02/16/2025",
+    "exchange": "NYSE",
+    "symbol": "NVDA",
+    "id": "STK-782759",
+    "analystRatings": [
+      "Underweight"
+    ],
+    "priceUSD": 582.31
+  },
+  {
+    "title": "XOM Shares Plunged 11% After Product Announcement",
+    "summary": "XOM plunged amid trading after the company faced regulatory scrutiny. The stock outperformed the broader Dow Jones index.",
+    "published": "November 01, 2025",
+    "exchange": "NYSE",
+    "symbol": "XOM",
+    "id": "STK-176517",
+    "analystRatings": [
+      "Buy",
+      "Hold",
+      "Overweight"
+    ],
+    "priceUSD": 428.71
+  },
+  {
+    "title": "NVDA Shares Plunged 14% After Product Announcement",
+    "summary": "NVDA plunged amid trading after the company revised its full-year guidance. The stock underperformed the broader NASDAQ index.",
+    "published": "June 12, 2026",
+    "exchange": "NASDAQ",
+    "symbol": "NVDA",
+    "id": "STK-434617",
+    "analystRatings": [
+      "Overweight"
+    ],
+    "priceUSD": 415.64
+  },
+  {
+    "title": "TSLA Shares Plunged 7% After M&A Rumor",
+    "summary": "TSLA plunged amid trading after the company faced regulatory scrutiny. The stock outperformed the broader NASDAQ index.",
+    "published": "August 15, 2026",
+    "exchange": "NYSE",
+    "symbol": "TSLA",
+    "id": "STK-299055"
+  },
+  {
+    "title": "JPM Shares Jumped 2% After Guidance Cut",
+    "summary": "JPM jumped amid trading after the company faced regulatory scrutiny. The stock outperformed the broader NASDAQ index.",
+    "published": "Sun, 28 Dec 2025 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "JPM",
+    "id": "STK-152995",
+    "analystRatings": [
+      "Overweight",
+      "Underweight"
+    ],
+    "priceUSD": 27.2
+  },
+  {
+    "title": "NVDA Shares Plunged 12% After Product Announcement",
+    "summary": "NVDA plunged amid trading after the company faced regulatory scrutiny. The stock underperformed the broader NASDAQ index.",
+    "published": "February 22, 2025",
+    "exchange": "NASDAQ",
+    "symbol": "NVDA",
+    "id": "STK-480133",
+    "analystRatings": [
+      "Sell",
+      "Buy",
+      "Hold"
+    ],
+    "priceUSD": 692.68
+  },
+  {
+    "title": "WMT Shares Held Steady 2% After Analyst Downgrade",
+    "summary": "WMT held steady amid trading after the company reported quarterly results. The stock underperformed the broader S&P 500 index.",
+    "published": "July 26, 2026",
+    "exchange": "NYSE",
+    "symbol": "WMT",
+    "id": "STK-891638",
+    "analystRatings": [
+      "Hold"
+    ],
+    "priceUSD": 373.22
+  },
+  {
+    "title": "TSLA Shares Slid 12% After Product Announcement",
+    "summary": "TSLA slid amid trading after the company faced regulatory scrutiny. The stock underperformed the broader NASDAQ index.",
+    "published": "Fri, 12 Jun 2026 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "TSLA",
+    "id": "STK-443897",
+    "priceUSD": 670.6
+  },
+  {
+    "title": "GOOGL Shares Held Steady 14% After M&A Rumor",
+    "summary": "GOOGL held steady amid trading after the company faced regulatory scrutiny. The stock underperformed the broader S&P 500 index.",
+    "published": "01/13/2026",
+    "exchange": "NYSE",
+    "symbol": "GOOGL",
+    "id": "STK-806537",
+    "analystRatings": [
+      "Overweight"
+    ],
+    "priceUSD": 721.14
+  },
+  {
+    "title": "TSLA Shares Held Steady 8% After Product Announcement",
+    "summary": "TSLA held steady amid trading after the company announced a new product line. The stock outperformed the broader Dow Jones index.",
+    "published": "June 24, 2025",
+    "exchange": "NYSE",
+    "symbol": "TSLA",
+    "id": "STK-254954",
+    "priceUSD": 116.71
+  },
+  {
+    "title": "GOOGL Shares Climbed 3% After Guidance Cut",
+    "summary": "GOOGL climbed amid trading after the company announced a new product line. The stock underperformed the broader Dow Jones index.",
+    "published": "Tue, 28 Apr 2026 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "GOOGL",
+    "id": "STK-840058",
+    "analystRatings": [
+      "Underweight"
+    ],
+    "priceUSD": 306.04
+  },
+  {
+    "title": "XOM Shares Climbed 6% After Analyst Downgrade",
+    "summary": "XOM climbed amid trading after the company faced regulatory scrutiny. The stock underperformed the broader Dow Jones index.",
+    "published": "November 24, 2026",
+    "exchange": "NYSE",
+    "symbol": "XOM",
+    "id": "STK-739711",
+    "analystRatings": [
+      "Hold",
+      "Underweight"
+    ]
+  },
+  {
+    "title": "AMZN Shares Plunged 12% After Analyst Downgrade",
+    "summary": "AMZN plunged amid trading after the company faced regulatory scrutiny. The stock underperformed the broader S&P 500 index.",
+    "published": "July 28, 2026",
+    "exchange": "NYSE",
+    "symbol": "AMZN",
+    "id": "STK-401769",
+    "analystRatings": [
+      "Underweight"
+    ]
+  },
+  {
+    "title": "GOOGL Shares Slid 5% After Earnings Report",
+    "summary": "GOOGL slid amid trading after the company revised its full-year guidance. The stock outperformed the broader S&P 500 index.",
+    "published": "November 03, 2026",
+    "exchange": "NYSE",
+    "symbol": "GOOGL",
+    "id": "STK-883641",
+    "analystRatings": [
+      "Hold",
+      "Underweight"
+    ],
+    "priceUSD": 258.6
+  },
+  {
+    "title": "AMZN Shares Slid 2% After M&A Rumor",
+    "summary": "AMZN slid amid trading after the company announced a new product line. The stock outperformed the broader NASDAQ index.",
+    "published": "Sun, 28 Jun 2026 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "AMZN",
+    "id": "STK-768933",
+    "analystRatings": [
+      "Buy"
+    ],
+    "priceUSD": 310.66
+  },
+  {
+    "title": "NVDA Shares Jumped 9% After Analyst Downgrade",
+    "summary": "NVDA jumped amid trading after the company faced regulatory scrutiny. The stock underperformed the broader S&P 500 index.",
+    "published": "Thu, 24 Jul 2025 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "NVDA",
+    "id": "STK-436768",
+    "analystRatings": [
+      "Buy",
+      "Underweight"
+    ],
+    "priceUSD": 224.35
+  },
+  {
+    "title": "TSLA Shares Slid 7% After Analyst Downgrade",
+    "summary": "TSLA slid amid trading after the company reported quarterly results. The stock underperformed the broader S&P 500 index.",
+    "published": "10/24/2025",
+    "exchange": "NASDAQ",
+    "symbol": "TSLA",
+    "id": "STK-109717",
+    "priceUSD": 314.84
+  },
+  {
+    "title": "XOM Shares Held Steady 8% After Analyst Downgrade",
+    "summary": "XOM held steady amid trading after the company faced regulatory scrutiny. The stock underperformed the broader NASDAQ index.",
+    "published": "12/05/2025",
+    "exchange": "NASDAQ",
+    "symbol": "XOM",
+    "id": "STK-866634",
+    "analystRatings": [
+      "Sell",
+      "Hold"
+    ],
+    "priceUSD": 316.66
+  },
+  {
+    "title": "MSFT Shares Slid 10% After Guidance Cut",
+    "summary": "MSFT slid amid trading after the company faced regulatory scrutiny. The stock underperformed the broader NASDAQ index.",
+    "published": "November 17, 2026",
+    "exchange": "NASDAQ",
+    "symbol": "MSFT",
+    "id": "STK-293757",
+    "analystRatings": [
+      "Overweight"
+    ],
+    "priceUSD": 238.28
+  },
+  {
+    "title": "MSFT Shares Climbed 13% After Product Announcement",
+    "summary": "MSFT climbed amid trading after the company revised its full-year guidance. The stock underperformed the broader Dow Jones index.",
+    "published": "Mon, 10 Aug 2026 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "MSFT",
+    "id": "STK-374258",
+    "analystRatings": [
+      "Sell",
+      "Hold",
+      "Buy"
+    ],
+    "priceUSD": 429.55
+  },
+  {
+    "title": "XOM Shares Plunged 12% After Earnings Report",
+    "summary": "XOM plunged amid trading after the company revised its full-year guidance. The stock underperformed the broader Dow Jones index.",
+    "published": "08/13/2025",
+    "exchange": "NASDAQ",
+    "symbol": "XOM",
+    "id": "STK-601410",
+    "analystRatings": [
+      "Overweight"
+    ],
+    "priceUSD": 553.05
+  },
+  {
+    "title": "XOM Shares Climbed 13% After M&A Rumor",
+    "summary": "XOM climbed amid trading after the company announced a new product line. The stock outperformed the broader Dow Jones index.",
+    "published": "Tue, 25 Mar 2025 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "XOM",
+    "id": "STK-653829",
+    "analystRatings": [
+      "Sell",
+      "Buy",
+      "Underweight"
+    ]
+  },
+  {
+    "title": "MSFT Shares Held Steady 9% After Analyst Downgrade",
+    "summary": "MSFT held steady amid trading after the company announced a new product line. The stock underperformed the broader Dow Jones index.",
+    "published": "April 30, 2025",
+    "exchange": "NASDAQ",
+    "symbol": "MSFT",
+    "id": "STK-851742",
+    "analystRatings": [
+      "Overweight",
+      "Buy",
+      "Sell"
+    ],
+    "priceUSD": 68.96
+  },
+  {
+    "title": "META Shares Climbed 10% After Earnings Report",
+    "summary": "META climbed amid trading after the company faced regulatory scrutiny. The stock underperformed the broader Dow Jones index.",
+    "published": "02/10/2026",
+    "exchange": "NYSE",
+    "symbol": "META",
+    "id": "STK-956113",
+    "analystRatings": [
+      "Hold"
+    ],
+    "priceUSD": 59.86
+  },
+  {
+    "title": "AAPL Shares Held Steady 1% After Earnings Report",
+    "summary": "AAPL held steady amid trading after the company faced regulatory scrutiny. The stock outperformed the broader S&P 500 index.",
+    "published": "July 04, 2025",
+    "exchange": "NASDAQ",
+    "symbol": "AAPL",
+    "id": "STK-903028",
+    "analystRatings": [
+      "Overweight",
+      "Sell",
+      "Hold"
+    ],
+    "priceUSD": 827.06
+  },
+  {
+    "title": "AAPL Shares Held Steady 3% After Product Announcement",
+    "summary": "AAPL held steady amid trading after the company reported quarterly results. The stock outperformed the broader Dow Jones index.",
+    "published": "June 26, 2026",
+    "exchange": "NASDAQ",
+    "symbol": "AAPL",
+    "id": "STK-863214",
+    "analystRatings": [
+      "Buy"
+    ],
+    "priceUSD": 881.07
+  },
+  {
+    "title": "XOM Shares Climbed 9% After Guidance Cut",
+    "summary": "XOM climbed amid trading after the company announced a new product line. The stock outperformed the broader S&P 500 index.",
+    "published": "June 08, 2025",
+    "exchange": "NYSE",
+    "symbol": "XOM",
+    "id": "STK-297636",
+    "analystRatings": [
+      "Buy",
+      "Underweight",
+      "Sell"
+    ]
+  },
+  {
+    "title": "TSLA Shares Slid 4% After Earnings Report",
+    "summary": "TSLA slid amid trading after the company reported quarterly results. The stock outperformed the broader S&P 500 index.",
+    "published": "Fri, 20 Nov 2026 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "TSLA",
+    "id": "STK-356622",
+    "analystRatings": [
+      "Buy",
+      "Overweight",
+      "Hold"
+    ]
+  },
+  {
+    "title": "TSLA Shares Slid 9% After Product Announcement",
+    "summary": "TSLA slid amid trading after the company announced a new product line. The stock underperformed the broader Dow Jones index.",
+    "published": "Fri, 20 Nov 2026 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "TSLA",
+    "id": "STK-348411",
+    "analystRatings": [
+      "Hold",
+      "Underweight"
+    ],
+    "priceUSD": 262.14
+  },
+  {
+    "title": "WMT Shares Slid 11% After Guidance Cut",
+    "summary": "WMT slid amid trading after the company faced regulatory scrutiny. The stock outperformed the broader S&P 500 index.",
+    "published": "Thu, 19 Nov 2026 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "WMT",
+    "id": "STK-923975",
+    "analystRatings": [
+      "Sell",
+      "Overweight",
+      "Hold"
+    ],
+    "priceUSD": 351.28
+  },
+  {
+    "title": "JPM Shares Slid 14% After Analyst Downgrade",
+    "summary": "JPM slid amid trading after the company revised its full-year guidance. The stock outperformed the broader S&P 500 index.",
+    "published": "07/30/2026",
+    "exchange": "NYSE",
+    "symbol": "JPM",
+    "id": "STK-536740",
+    "analystRatings": [
+      "Underweight",
+      "Hold",
+      "Overweight"
+    ],
+    "priceUSD": 198.94
+  },
+  {
+    "title": "JPM Shares Plunged 2% After M&A Rumor",
+    "summary": "JPM plunged amid trading after the company announced a new product line. The stock outperformed the broader S&P 500 index.",
+    "published": "November 21, 2026",
+    "exchange": "NASDAQ",
+    "symbol": "JPM",
+    "id": "STK-176319",
+    "analystRatings": [
+      "Underweight"
+    ],
+    "priceUSD": 511.79
+  },
+  {
+    "title": "GOOGL Shares Plunged 15% After Earnings Report",
+    "summary": "GOOGL plunged amid trading after the company announced a new product line. The stock outperformed the broader Dow Jones index.",
+    "published": "05/06/2026",
+    "exchange": "NASDAQ",
+    "symbol": "GOOGL",
+    "id": "STK-829417",
+    "analystRatings": [
+      "Hold",
+      "Overweight",
+      "Buy"
+    ],
+    "priceUSD": 702.45
+  },
+  {
+    "title": "XOM Shares Plunged 5% After Product Announcement",
+    "summary": "XOM plunged amid trading after the company revised its full-year guidance. The stock underperformed the broader S&P 500 index.",
+    "published": "04/26/2026",
+    "exchange": "NYSE",
+    "symbol": "XOM",
+    "id": "STK-312994",
+    "analystRatings": [
+      "Sell",
+      "Overweight"
+    ],
+    "priceUSD": 780.39
+  },
+  {
+    "title": "TSLA Shares Plunged 9% After M&A Rumor",
+    "summary": "TSLA plunged amid trading after the company faced regulatory scrutiny. The stock underperformed the broader NASDAQ index.",
+    "published": "12/04/2025",
+    "exchange": "NASDAQ",
+    "symbol": "TSLA",
+    "id": "STK-498290",
+    "analystRatings": [
+      "Hold",
+      "Overweight",
+      "Sell"
+    ],
+    "priceUSD": 622.67
+  },
+  {
+    "title": "JPM Shares Climbed 8% After Analyst Downgrade",
+    "summary": "JPM climbed amid trading after the company revised its full-year guidance. The stock outperformed the broader NASDAQ index.",
+    "published": "Tue, 14 Jul 2026 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "JPM",
+    "id": "STK-292988",
+    "priceUSD": 608.03
+  },
+  {
+    "title": "META Shares Slid 14% After Analyst Downgrade",
+    "summary": "META slid amid trading after the company reported quarterly results. The stock outperformed the broader NASDAQ index.",
+    "published": "06/02/2026",
+    "exchange": "NYSE",
+    "symbol": "META",
+    "id": "STK-491329",
+    "analystRatings": [
+      "Underweight"
+    ]
+  },
+  {
+    "title": "JPM Shares Jumped 1% After M&A Rumor",
+    "summary": "JPM jumped amid trading after the company faced regulatory scrutiny. The stock outperformed the broader NASDAQ index.",
+    "published": "Thu, 09 Oct 2025 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "JPM",
+    "id": "STK-117975",
+    "priceUSD": 481.46
+  },
+  {
+    "title": "WMT Shares Held Steady 5% After Product Announcement",
+    "summary": "WMT held steady amid trading after the company revised its full-year guidance. The stock underperformed the broader NASDAQ index.",
+    "published": "February 20, 2026",
+    "exchange": "NYSE",
+    "symbol": "WMT",
+    "id": "STK-692447",
+    "analystRatings": [
+      "Hold"
+    ],
+    "priceUSD": 748.69
+  },
+  {
+    "title": "TSLA Shares Jumped 7% After Guidance Cut",
+    "summary": "TSLA jumped amid trading after the company faced regulatory scrutiny. The stock underperformed the broader NASDAQ index.",
+    "published": "Fri, 10 Jan 2025 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "TSLA",
+    "id": "STK-186702",
+    "analystRatings": [
+      "Overweight",
+      "Sell"
+    ],
+    "priceUSD": 775.01
+  },
+  {
+    "title": "XOM Shares Jumped 4% After Analyst Downgrade",
+    "summary": "XOM jumped amid trading after the company faced regulatory scrutiny. The stock underperformed the broader NASDAQ index.",
+    "published": "12/02/2026",
+    "exchange": "NYSE",
+    "symbol": "XOM",
+    "id": "STK-669408",
+    "analystRatings": [
+      "Buy",
+      "Hold",
+      "Overweight"
+    ],
+    "priceUSD": 202.3
+  },
+  {
+    "title": "META Shares Jumped 5% After Analyst Downgrade",
+    "summary": "META jumped amid trading after the company announced a new product line. The stock underperformed the broader Dow Jones index.",
+    "published": "Sat, 06 Dec 2025 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "META",
+    "id": "STK-892313",
+    "analystRatings": [
+      "Hold",
+      "Buy",
+      "Sell"
+    ],
+    "priceUSD": 324.36
+  },
+  {
+    "title": "MSFT Shares Jumped 6% After M&A Rumor",
+    "summary": "MSFT jumped amid trading after the company faced regulatory scrutiny. The stock underperformed the broader NASDAQ index.",
+    "published": "Tue, 07 Oct 2025 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "MSFT",
+    "id": "STK-614435",
+    "analystRatings": [
+      "Sell"
+    ],
+    "priceUSD": 350.38
+  },
+  {
+    "title": "WMT Shares Climbed 2% After M&A Rumor",
+    "summary": "WMT climbed amid trading after the company revised its full-year guidance. The stock outperformed the broader Dow Jones index.",
+    "published": "03/26/2025",
+    "exchange": "NYSE",
+    "symbol": "WMT",
+    "id": "STK-261712",
+    "analystRatings": [
+      "Hold",
+      "Overweight"
+    ],
+    "priceUSD": 113.76
+  },
+  {
+    "title": "AMZN Shares Climbed 6% After Product Announcement",
+    "summary": "AMZN climbed amid trading after the company reported quarterly results. The stock outperformed the broader NASDAQ index.",
+    "published": "03/18/2026",
+    "exchange": "NYSE",
+    "symbol": "AMZN",
+    "id": "STK-684041",
+    "analystRatings": [
+      "Underweight",
+      "Overweight",
+      "Buy"
+    ],
+    "priceUSD": 331.44
+  },
+  {
+    "title": "WMT Shares Plunged 14% After Guidance Cut",
+    "summary": "WMT plunged amid trading after the company reported quarterly results. The stock underperformed the broader S&P 500 index.",
+    "published": "March 28, 2025",
+    "exchange": "NASDAQ",
+    "symbol": "WMT",
+    "id": "STK-699743",
+    "analystRatings": [
+      "Hold",
+      "Overweight",
+      "Buy"
+    ],
+    "priceUSD": 285.0
+  },
+  {
+    "title": "AAPL Shares Slid 7% After Product Announcement",
+    "summary": "AAPL slid amid trading after the company faced regulatory scrutiny. The stock underperformed the broader S&P 500 index.",
+    "published": "01/05/2026",
+    "exchange": "NYSE",
+    "symbol": "AAPL",
+    "id": "STK-358568",
+    "analystRatings": [
+      "Overweight",
+      "Hold",
+      "Underweight"
+    ]
+  },
+  {
+    "title": "GOOGL Shares Held Steady 7% After Product Announcement",
+    "summary": "GOOGL held steady amid trading after the company faced regulatory scrutiny. The stock underperformed the broader S&P 500 index.",
+    "published": "Tue, 01 Sep 2026 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "GOOGL",
+    "id": "STK-415029",
+    "analystRatings": [
+      "Underweight",
+      "Hold"
+    ],
+    "priceUSD": 176.32
+  },
+  {
+    "title": "GOOGL Shares Plunged 12% After Guidance Cut",
+    "summary": "GOOGL plunged amid trading after the company announced a new product line. The stock underperformed the broader S&P 500 index.",
+    "published": "February 07, 2026",
+    "exchange": "NYSE",
+    "symbol": "GOOGL",
+    "id": "STK-219420",
+    "analystRatings": [
+      "Hold",
+      "Underweight",
+      "Sell"
+    ],
+    "priceUSD": 43.69
+  },
+  {
+    "title": "MSFT Shares Climbed 13% After Product Announcement",
+    "summary": "MSFT climbed amid trading after the company reported quarterly results. The stock underperformed the broader Dow Jones index.",
+    "published": "May 23, 2025",
+    "exchange": "NYSE",
+    "symbol": "MSFT",
+    "id": "STK-353777",
+    "analystRatings": [
+      "Hold",
+      "Overweight"
+    ]
+  },
+  {
+    "title": "JPM Shares Held Steady 7% After M&A Rumor",
+    "summary": "JPM held steady amid trading after the company faced regulatory scrutiny. The stock outperformed the broader S&P 500 index.",
+    "published": "Sat, 04 Jul 2026 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "JPM",
+    "id": "STK-214682",
+    "analystRatings": [
+      "Sell"
+    ],
+    "priceUSD": 559.16
+  },
+  {
+    "title": "META Shares Plunged 13% After Guidance Cut",
+    "summary": "META plunged amid trading after the company reported quarterly results. The stock outperformed the broader NASDAQ index.",
+    "published": "August 16, 2025",
+    "exchange": "NASDAQ",
+    "symbol": "META",
+    "id": "STK-567432",
+    "analystRatings": [
+      "Overweight",
+      "Underweight"
+    ],
+    "priceUSD": 537.96
+  },
+  {
+    "title": "GOOGL Shares Jumped 8% After Earnings Report",
+    "summary": "GOOGL jumped amid trading after the company revised its full-year guidance. The stock underperformed the broader NASDAQ index.",
+    "published": "05/26/2025",
+    "exchange": "NYSE",
+    "symbol": "GOOGL",
+    "id": "STK-427040",
+    "analystRatings": [
+      "Overweight",
+      "Hold"
+    ],
+    "priceUSD": 326.5
+  },
+  {
+    "title": "JPM Shares Plunged 2% After Product Announcement",
+    "summary": "JPM plunged amid trading after the company reported quarterly results. The stock outperformed the broader NASDAQ index.",
+    "published": "October 26, 2026",
+    "exchange": "NASDAQ",
+    "symbol": "JPM",
+    "id": "STK-810032",
+    "analystRatings": [
+      "Hold"
+    ],
+    "priceUSD": 505.68
+  },
+  {
+    "title": "META Shares Climbed 4% After Guidance Cut",
+    "summary": "META climbed amid trading after the company announced a new product line. The stock outperformed the broader Dow Jones index.",
+    "published": "Thu, 19 Mar 2026 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "META",
+    "id": "STK-130610",
+    "analystRatings": [
+      "Underweight",
+      "Hold",
+      "Overweight"
+    ],
+    "priceUSD": 362.18
+  },
+  {
+    "title": "MSFT Shares Plunged 13% After Earnings Report",
+    "summary": "MSFT plunged amid trading after the company reported quarterly results. The stock outperformed the broader S&P 500 index.",
+    "published": "July 21, 2025",
+    "exchange": "NYSE",
+    "symbol": "MSFT",
+    "id": "STK-219490",
+    "analystRatings": [
+      "Overweight",
+      "Sell"
+    ],
+    "priceUSD": 557.95
+  },
+  {
+    "title": "GOOGL Shares Plunged 14% After Guidance Cut",
+    "summary": "GOOGL plunged amid trading after the company announced a new product line. The stock underperformed the broader Dow Jones index.",
+    "published": "Fri, 28 Mar 2025 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "GOOGL",
+    "id": "STK-428399",
+    "analystRatings": [
+      "Hold"
+    ],
+    "priceUSD": 181.08
+  },
+  {
+    "title": "XOM Shares Climbed 7% After M&A Rumor",
+    "summary": "XOM climbed amid trading after the company announced a new product line. The stock underperformed the broader S&P 500 index.",
+    "published": "05/14/2026",
+    "exchange": "NASDAQ",
+    "symbol": "XOM",
+    "id": "STK-681868",
+    "analystRatings": [
+      "Overweight"
+    ],
+    "priceUSD": 184.65
+  },
+  {
+    "title": "WMT Shares Jumped 14% After Product Announcement",
+    "summary": "WMT jumped amid trading after the company reported quarterly results. The stock underperformed the broader NASDAQ index.",
+    "published": "01/29/2026",
+    "exchange": "NYSE",
+    "symbol": "WMT",
+    "id": "STK-529008",
+    "analystRatings": [
+      "Overweight",
+      "Underweight",
+      "Sell"
+    ],
+    "priceUSD": 450.06
+  },
+  {
+    "title": "TSLA Shares Slid 5% After Earnings Report",
+    "summary": "TSLA slid amid trading after the company revised its full-year guidance. The stock outperformed the broader Dow Jones index.",
+    "published": "June 22, 2025",
+    "exchange": "NYSE",
+    "symbol": "TSLA",
+    "id": "STK-693127",
+    "analystRatings": [
+      "Overweight",
+      "Buy",
+      "Sell"
+    ],
+    "priceUSD": 702.1
+  },
+  {
+    "title": "GOOGL Shares Held Steady 14% After Earnings Report",
+    "summary": "GOOGL held steady amid trading after the company faced regulatory scrutiny. The stock outperformed the broader S&P 500 index.",
+    "published": "11/01/2026",
+    "exchange": "NASDAQ",
+    "symbol": "GOOGL",
+    "id": "STK-412170",
+    "analystRatings": [
+      "Overweight"
+    ],
+    "priceUSD": 778.74
+  },
+  {
+    "title": "AAPL Shares Slid 4% After M&A Rumor",
+    "summary": "AAPL slid amid trading after the company revised its full-year guidance. The stock underperformed the broader NASDAQ index.",
+    "published": "Fri, 23 May 2025 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "AAPL",
+    "id": "STK-953047",
+    "analystRatings": [
+      "Buy"
+    ],
+    "priceUSD": 488.41
+  },
+  {
+    "title": "NVDA Shares Plunged 12% After Product Announcement",
+    "summary": "NVDA plunged amid trading after the company revised its full-year guidance. The stock underperformed the broader Dow Jones index.",
+    "published": "Tue, 08 Apr 2025 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "NVDA",
+    "id": "STK-886530"
+  },
+  {
+    "title": "MSFT Shares Slid 12% After Product Announcement",
+    "summary": "MSFT slid amid trading after the company announced a new product line. The stock underperformed the broader S&P 500 index.",
+    "published": "08/15/2026",
+    "exchange": "NYSE",
+    "symbol": "MSFT",
+    "id": "STK-758309",
+    "analystRatings": [
+      "Overweight",
+      "Underweight"
+    ],
+    "priceUSD": 719.25
+  },
+  {
+    "title": "META Shares Held Steady 12% After Product Announcement",
+    "summary": "META held steady amid trading after the company revised its full-year guidance. The stock underperformed the broader S&P 500 index.",
+    "published": "August 19, 2026",
+    "exchange": "NASDAQ",
+    "symbol": "META",
+    "id": "STK-911739",
+    "analystRatings": [
+      "Buy",
+      "Overweight",
+      "Sell"
+    ],
+    "priceUSD": 335.24
+  },
+  {
+    "title": "XOM Shares Climbed 4% After Guidance Cut",
+    "summary": "XOM climbed amid trading after the company announced a new product line. The stock underperformed the broader S&P 500 index.",
+    "published": "October 18, 2025",
+    "exchange": "NYSE",
+    "symbol": "XOM",
+    "id": "STK-673896",
+    "priceUSD": 690.78
+  },
+  {
+    "title": "JPM Shares Jumped 2% After Analyst Downgrade",
+    "summary": "JPM jumped amid trading after the company faced regulatory scrutiny. The stock underperformed the broader NASDAQ index.",
+    "published": "July 27, 2025",
+    "exchange": "NASDAQ",
+    "symbol": "JPM",
+    "id": "STK-781571",
+    "analystRatings": [
+      "Hold",
+      "Sell"
+    ],
+    "priceUSD": 337.18
+  },
+  {
+    "title": "NVDA Shares Jumped 7% After Product Announcement",
+    "summary": "NVDA jumped amid trading after the company announced a new product line. The stock underperformed the broader Dow Jones index.",
+    "published": "12/22/2026",
+    "exchange": "NASDAQ",
+    "symbol": "NVDA",
+    "id": "STK-101139",
+    "analystRatings": [
+      "Overweight"
+    ],
+    "priceUSD": 542.44
+  },
+  {
+    "title": "JPM Shares Jumped 1% After Product Announcement",
+    "summary": "JPM jumped amid trading after the company reported quarterly results. The stock underperformed the broader Dow Jones index.",
+    "published": "05/05/2026",
+    "exchange": "NASDAQ",
+    "symbol": "JPM",
+    "id": "STK-340068",
+    "analystRatings": [
+      "Buy",
+      "Underweight"
+    ],
+    "priceUSD": 343.45
+  },
+  {
+    "title": "META Shares Slid 11% After Analyst Downgrade",
+    "summary": "META slid amid trading after the company reported quarterly results. The stock outperformed the broader Dow Jones index.",
+    "published": "Wed, 18 Jun 2025 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "META",
+    "id": "STK-468247",
+    "analystRatings": [
+      "Hold",
+      "Underweight",
+      "Overweight"
+    ],
+    "priceUSD": 409.3
+  },
+  {
+    "title": "AAPL Shares Slid 13% After Earnings Report",
+    "summary": "AAPL slid amid trading after the company faced regulatory scrutiny. The stock underperformed the broader S&P 500 index.",
+    "published": "May 24, 2025",
+    "exchange": "NASDAQ",
+    "symbol": "AAPL",
+    "id": "STK-390421",
+    "analystRatings": [
+      "Buy",
+      "Hold",
+      "Sell"
+    ],
+    "priceUSD": 654.64
+  },
+  {
+    "title": "TSLA Shares Plunged 4% After M&A Rumor",
+    "summary": "TSLA plunged amid trading after the company announced a new product line. The stock underperformed the broader S&P 500 index.",
+    "published": "Tue, 25 Feb 2025 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "TSLA",
+    "id": "STK-618927",
+    "analystRatings": [
+      "Buy",
+      "Hold"
+    ],
+    "priceUSD": 542.66
+  },
+  {
+    "title": "TSLA Shares Plunged 15% After Product Announcement",
+    "summary": "TSLA plunged amid trading after the company announced a new product line. The stock underperformed the broader Dow Jones index.",
+    "published": "January 10, 2026",
+    "exchange": "NASDAQ",
+    "symbol": "TSLA",
+    "id": "STK-899776",
+    "analystRatings": [
+      "Buy",
+      "Underweight"
+    ],
+    "priceUSD": 32.14
+  },
+  {
+    "title": "TSLA Shares Climbed 9% After Product Announcement",
+    "summary": "TSLA climbed amid trading after the company faced regulatory scrutiny. The stock underperformed the broader Dow Jones index.",
+    "published": "March 26, 2025",
+    "exchange": "NASDAQ",
+    "symbol": "TSLA",
+    "id": "STK-390946",
+    "analystRatings": [
+      "Sell"
+    ]
+  },
+  {
+    "title": "NVDA Shares Held Steady 6% After Guidance Cut",
+    "summary": "NVDA held steady amid trading after the company reported quarterly results. The stock underperformed the broader Dow Jones index.",
+    "published": "September 02, 2025",
+    "exchange": "NASDAQ",
+    "symbol": "NVDA",
+    "id": "STK-356355",
+    "analystRatings": [
+      "Overweight"
+    ],
+    "priceUSD": 558.82
+  },
+  {
+    "title": "NVDA Shares Jumped 1% After Analyst Downgrade",
+    "summary": "NVDA jumped amid trading after the company reported quarterly results. The stock outperformed the broader S&P 500 index.",
+    "published": "June 20, 2026",
+    "exchange": "NYSE",
+    "symbol": "NVDA",
+    "id": "STK-275073",
+    "analystRatings": [
+      "Hold",
+      "Sell"
+    ]
+  },
+  {
+    "title": "GOOGL Shares Climbed 5% After M&A Rumor",
+    "summary": "GOOGL climbed amid trading after the company reported quarterly results. The stock underperformed the broader Dow Jones index.",
+    "published": "Mon, 05 Oct 2026 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "GOOGL",
+    "id": "STK-620248",
+    "analystRatings": [
+      "Underweight",
+      "Sell"
+    ],
+    "priceUSD": 776.24
+  },
+  {
+    "title": "NVDA Shares Plunged 13% After Earnings Report",
+    "summary": "NVDA plunged amid trading after the company reported quarterly results. The stock outperformed the broader Dow Jones index.",
+    "published": "Fri, 03 Jan 2025 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "NVDA",
+    "id": "STK-112884",
+    "analystRatings": [
+      "Buy"
+    ],
+    "priceUSD": 357.02
+  },
+  {
+    "title": "TSLA Shares Held Steady 13% After Guidance Cut",
+    "summary": "TSLA held steady amid trading after the company announced a new product line. The stock underperformed the broader NASDAQ index.",
+    "published": "November 24, 2025",
+    "exchange": "NYSE",
+    "symbol": "TSLA",
+    "id": "STK-966120",
+    "analystRatings": [
+      "Underweight"
+    ]
+  },
+  {
+    "title": "NVDA Shares Slid 13% After M&A Rumor",
+    "summary": "NVDA slid amid trading after the company reported quarterly results. The stock underperformed the broader NASDAQ index.",
+    "published": "October 17, 2025",
+    "exchange": "NYSE",
+    "symbol": "NVDA",
+    "id": "STK-443199",
+    "analystRatings": [
+      "Underweight"
+    ],
+    "priceUSD": 344.65
+  },
+  {
+    "title": "AMZN Shares Held Steady 4% After Guidance Cut",
+    "summary": "AMZN held steady amid trading after the company revised its full-year guidance. The stock underperformed the broader NASDAQ index.",
+    "published": "Tue, 14 Jul 2026 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "AMZN",
+    "id": "STK-257880",
+    "analystRatings": [
+      "Overweight"
+    ],
+    "priceUSD": 496.56
+  },
+  {
+    "title": "TSLA Shares Plunged 1% After Guidance Cut",
+    "summary": "TSLA plunged amid trading after the company revised its full-year guidance. The stock outperformed the broader NASDAQ index.",
+    "published": "Mon, 01 Sep 2025 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "TSLA",
+    "id": "STK-615929",
+    "analystRatings": [
+      "Hold"
+    ]
+  },
+  {
+    "title": "XOM Shares Climbed 12% After Product Announcement",
+    "summary": "XOM climbed amid trading after the company faced regulatory scrutiny. The stock outperformed the broader Dow Jones index.",
+    "published": "06/02/2026",
+    "exchange": "NASDAQ",
+    "symbol": "XOM",
+    "id": "STK-768169",
+    "analystRatings": [
+      "Buy",
+      "Underweight"
+    ],
+    "priceUSD": 868.51
+  },
+  {
+    "title": "AMZN Shares Plunged 15% After Guidance Cut",
+    "summary": "AMZN plunged amid trading after the company revised its full-year guidance. The stock underperformed the broader S&P 500 index.",
+    "published": "August 28, 2025",
+    "exchange": "NASDAQ",
+    "symbol": "AMZN",
+    "id": "STK-312559",
+    "analystRatings": [
+      "Underweight"
+    ],
+    "priceUSD": 112.98
+  },
+  {
+    "title": "GOOGL Shares Climbed 2% After M&A Rumor",
+    "summary": "GOOGL climbed amid trading after the company revised its full-year guidance. The stock outperformed the broader S&P 500 index.",
+    "published": "April 20, 2026",
+    "exchange": "NYSE",
+    "symbol": "GOOGL",
+    "id": "STK-993892",
+    "analystRatings": [
+      "Buy"
+    ],
+    "priceUSD": 623.73
+  },
+  {
+    "title": "WMT Shares Jumped 4% After Product Announcement",
+    "summary": "WMT jumped amid trading after the company announced a new product line. The stock outperformed the broader Dow Jones index.",
+    "published": "12/31/2025",
+    "exchange": "NYSE",
+    "symbol": "WMT",
+    "id": "STK-638401",
+    "analystRatings": [
+      "Sell"
+    ],
+    "priceUSD": 891.8
+  },
+  {
+    "title": "META Shares Climbed 9% After M&A Rumor",
+    "summary": "META climbed amid trading after the company announced a new product line. The stock outperformed the broader S&P 500 index.",
+    "published": "05/24/2025",
+    "exchange": "NASDAQ",
+    "symbol": "META",
+    "id": "STK-112537",
+    "analystRatings": [
+      "Hold"
+    ],
+    "priceUSD": 744.83
+  },
+  {
+    "title": "AAPL Shares Held Steady 10% After Product Announcement",
+    "summary": "AAPL held steady amid trading after the company reported quarterly results. The stock outperformed the broader NASDAQ index.",
+    "published": "10/24/2026",
+    "exchange": "NYSE",
+    "symbol": "AAPL",
+    "id": "STK-948611",
+    "priceUSD": 749.83
+  },
+  {
+    "title": "TSLA Shares Climbed 1% After Analyst Downgrade",
+    "summary": "TSLA climbed amid trading after the company faced regulatory scrutiny. The stock underperformed the broader S&P 500 index.",
+    "published": "01/27/2026",
+    "exchange": "NYSE",
+    "symbol": "TSLA",
+    "id": "STK-281201",
+    "analystRatings": [
+      "Hold",
+      "Underweight"
+    ],
+    "priceUSD": 412.49
+  },
+  {
+    "title": "WMT Shares Held Steady 10% After Analyst Downgrade",
+    "summary": "WMT held steady amid trading after the company revised its full-year guidance. The stock underperformed the broader S&P 500 index.",
+    "published": "Wed, 06 May 2026 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "WMT",
+    "id": "STK-191982",
+    "analystRatings": [
+      "Overweight",
+      "Hold"
+    ],
+    "priceUSD": 585.53
+  },
+  {
+    "title": "MSFT Shares Held Steady 13% After Earnings Report",
+    "summary": "MSFT held steady amid trading after the company faced regulatory scrutiny. The stock underperformed the broader S&P 500 index.",
+    "published": "Tue, 12 May 2026 00:00:00 GMT",
+    "exchange": "NYSE",
+    "symbol": "MSFT",
+    "id": "STK-693128",
+    "analystRatings": [
+      "Sell",
+      "Overweight",
+      "Hold"
+    ],
+    "priceUSD": 300.61
+  },
+  {
+    "title": "AMZN Shares Jumped 13% After Guidance Cut",
+    "summary": "AMZN jumped amid trading after the company revised its full-year guidance. The stock outperformed the broader NASDAQ index.",
+    "published": "09/11/2025",
+    "exchange": "NASDAQ",
+    "symbol": "AMZN",
+    "id": "STK-379473",
+    "analystRatings": [
+      "Buy",
+      "Hold",
+      "Sell"
+    ],
+    "priceUSD": 721.7
+  },
+  {
+    "title": "NVDA Shares Slid 4% After M&A Rumor",
+    "summary": "NVDA slid amid trading after the company revised its full-year guidance. The stock underperformed the broader Dow Jones index.",
+    "published": "12/22/2026",
+    "exchange": "NYSE",
+    "symbol": "NVDA",
+    "id": "STK-695225",
+    "analystRatings": [
+      "Hold",
+      "Underweight",
+      "Overweight"
+    ],
+    "priceUSD": 174.49
+  },
+  {
+    "title": "TSLA Shares Slid 10% After Analyst Downgrade",
+    "summary": "TSLA slid amid trading after the company reported quarterly results. The stock underperformed the broader NASDAQ index.",
+    "published": "September 21, 2026",
+    "exchange": "NASDAQ",
+    "symbol": "TSLA",
+    "id": "STK-945619",
+    "analystRatings": [
+      "Sell"
+    ],
+    "priceUSD": 828.53
+  },
+  {
+    "title": "GOOGL Shares Jumped 1% After Analyst Downgrade",
+    "summary": "GOOGL jumped amid trading after the company announced a new product line. The stock outperformed the broader Dow Jones index.",
+    "published": "March 16, 2025",
+    "exchange": "NYSE",
+    "symbol": "GOOGL",
+    "id": "STK-838761",
+    "analystRatings": [
+      "Overweight",
+      "Buy",
+      "Hold"
+    ],
+    "priceUSD": 140.08
+  },
+  {
+    "title": "META Shares Climbed 11% After Product Announcement",
+    "summary": "META climbed amid trading after the company announced a new product line. The stock underperformed the broader NASDAQ index.",
+    "published": "Thu, 27 Aug 2026 00:00:00 GMT",
+    "exchange": "NASDAQ",
+    "symbol": "META",
+    "id": "STK-496764",
+    "analystRatings": [
+      "Sell",
+      "Hold"
+    ],
+    "priceUSD": 21.58
+  }
+]

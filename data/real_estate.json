@@ -1,0 +1,1102 @@
+[
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Estates",
+      "developer": "Tidewater Shipping",
+      "narrative": "Brandt Automotive AG broke ground on a $2461M mixed-use development featuring 1 office buildings. Completion is slated for 2030.",
+      "location": "Cairo, Egypt",
+      "totalUnits": 244,
+      "investmentUSD": 225549456,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Estates",
+      "developer": "Lumina Pharma",
+      "narrative": "Marlow & Co. completed a $2806M mixed-use development featuring 2 office buildings. Completion is slated for 2030.",
+      "location": "Austin, TX",
+      "totalUnits": 852,
+      "investmentUSD": 889249949,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Estates",
+      "developer": "Solace Health",
+      "narrative": "Granite Capital completed a $195M mixed-use development featuring 4 residential towers. Completion is slated for 2029.",
+      "location": "Lisbon, Portugal",
+      "totalUnits": 252,
+      "investmentUSD": 1953991075,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Towers",
+      "developer": "Granite Capital",
+      "narrative": "GlobalBank broke ground on a $807M mixed-use development featuring 1 residential towers. Completion is slated for late 2028.",
+      "location": "Seoul, South Korea",
+      "totalUnits": 955,
+      "investmentUSD": 1185988536,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Towers",
+      "developer": "Falcon Robotics",
+      "narrative": "Tidewater Shipping completed a $2048M mixed-use development featuring 2 residential towers. Completion is slated for 2029.",
+      "location": "Mumbai, India",
+      "totalUnits": 402,
+      "investmentUSD": 2467527779,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Residences",
+      "developer": "Lumina Pharma",
+      "narrative": "RouteSense completed a $397M mixed-use development featuring 2 retail complexes. Completion is slated for 2029.",
+      "location": "Lisbon, Portugal",
+      "totalUnits": 700,
+      "investmentUSD": 583076047,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Residences",
+      "developer": "Nexora Inc.",
+      "narrative": "Crestview Properties broke ground on a $753M mixed-use development featuring 2 office buildings. Completion is slated for late 2028.",
+      "location": "Lagos, Nigeria",
+      "totalUnits": 2390,
+      "investmentUSD": 640836611,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Residences",
+      "developer": "Meridian Financial",
+      "narrative": "Falcon Robotics announced plans for a $1245M mixed-use development featuring 2 office buildings. Completion is slated for late 2028.",
+      "location": "Shanghai, CN",
+      "totalUnits": 1271,
+      "investmentUSD": 2764780355,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Estates",
+      "developer": "Helios Grid",
+      "narrative": "Orbital Dynamics completed a $695M mixed-use development featuring 1 office buildings. Completion is slated for late 2028.",
+      "location": "Barcelona, Spain",
+      "totalUnits": 750,
+      "investmentUSD": 2935682575,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Residences",
+      "developer": "Tidewater Shipping",
+      "narrative": "Lumina Pharma completed a $317M mixed-use development featuring 3 office buildings. Completion is slated for 2029.",
+      "location": "Cairo, Egypt",
+      "totalUnits": 1597,
+      "investmentUSD": 2261525746,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Plaza",
+      "developer": "Crestview Properties",
+      "narrative": "Tidewater Shipping broke ground on a $2425M mixed-use development featuring 4 retail complexes. Completion is slated for late 2028.",
+      "location": "Cairo, Egypt",
+      "totalUnits": 1186,
+      "investmentUSD": 1989616865,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Plaza",
+      "developer": "Orbital Dynamics",
+      "narrative": "Solace Health announced plans for a $990M mixed-use development featuring 4 retail complexes. Completion is slated for 2029.",
+      "location": "Lafayette, LA",
+      "totalUnits": 2022,
+      "investmentUSD": 2225227306,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Estates",
+      "developer": "Nexora Inc.",
+      "narrative": "Helios Grid completed a $2963M mixed-use development featuring 3 office buildings. Completion is slated for 2029.",
+      "location": "Toronto, Canada",
+      "totalUnits": 2017,
+      "investmentUSD": 2067731534,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Towers",
+      "developer": "Helios Energy",
+      "narrative": "Innotech Semiconductor completed a $2205M mixed-use development featuring 4 residential towers. Completion is slated for 2030.",
+      "location": "Stuttgart, Germany",
+      "totalUnits": 735,
+      "investmentUSD": 1813200292,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Residences",
+      "developer": "Northgate Retail",
+      "narrative": "Helios Grid broke ground on a $1742M mixed-use development featuring 1 retail complexes. Completion is slated for 2030.",
+      "location": "Manchester, UK",
+      "totalUnits": 1153,
+      "investmentUSD": 613361793,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Towers",
+      "developer": "Granite Capital",
+      "narrative": "Cedarwood Group announced plans for a $405M mixed-use development featuring 4 residential towers. Completion is slated for 2029.",
+      "location": "Manchester, UK",
+      "totalUnits": 1729,
+      "investmentUSD": 2431088102,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Towers",
+      "developer": "Apex Pharmaceuticals",
+      "narrative": "TechGiant Corp completed a $1744M mixed-use development featuring 4 office buildings. Completion is slated for 2029.",
+      "location": "Seoul, South Korea",
+      "totalUnits": 1606,
+      "investmentUSD": 2831502219,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Estates",
+      "developer": "Lumina Pharma",
+      "narrative": "Northgate Retail broke ground on a $604M mixed-use development featuring 2 office buildings. Completion is slated for late 2028.",
+      "location": "Nairobi, Kenya",
+      "totalUnits": 2904,
+      "investmentUSD": 1650327378,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Plaza",
+      "developer": "Brightline Corp",
+      "narrative": "TechGiant Corp announced plans for a $173M mixed-use development featuring 1 retail complexes. Completion is slated for 2030.",
+      "location": "Rotterdam, NL",
+      "totalUnits": 2626,
+      "investmentUSD": 2489577622,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Towers",
+      "developer": "Northgate Retail",
+      "narrative": "Falcon Robotics broke ground on a $2977M mixed-use development featuring 1 office buildings. Completion is slated for late 2028.",
+      "location": "Sydney, Australia",
+      "totalUnits": 2906,
+      "investmentUSD": 1819645532,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Plaza",
+      "developer": "Orbital Dynamics",
+      "narrative": "Vertex Holdings announced plans for a $2014M mixed-use development featuring 1 retail complexes. Completion is slated for late 2028.",
+      "location": "Toronto, Canada",
+      "totalUnits": 1268,
+      "investmentUSD": 350032222,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Residences",
+      "developer": "Tidewater Shipping",
+      "narrative": "Ironclad Defense completed a $1627M mixed-use development featuring 4 retail complexes. Completion is slated for 2029.",
+      "location": "Sao Paulo, Brazil",
+      "totalUnits": 2964,
+      "investmentUSD": 751401566,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Towers",
+      "developer": "GlobalBank",
+      "narrative": "Vertex Holdings announced plans for a $375M mixed-use development featuring 1 residential towers. Completion is slated for 2030.",
+      "location": "Austin, TX",
+      "totalUnits": 309,
+      "investmentUSD": 2114261634,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Estates",
+      "developer": "Ironclad Defense",
+      "narrative": "RouteSense announced plans for a $215M mixed-use development featuring 2 residential towers. Completion is slated for 2029.",
+      "location": "Lagos, Nigeria",
+      "totalUnits": 708,
+      "investmentUSD": 1594715524,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Estates",
+      "developer": "Orbital Dynamics",
+      "narrative": "GlobalBank completed a $1040M mixed-use development featuring 2 residential towers. Completion is slated for late 2028.",
+      "location": "Austin, TX",
+      "totalUnits": 2863,
+      "investmentUSD": 839372654,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Estates",
+      "developer": "Aurora Biotech",
+      "narrative": "Meridian Financial announced plans for a $2862M mixed-use development featuring 3 retail complexes. Completion is slated for late 2028.",
+      "location": "Lisbon, Portugal",
+      "totalUnits": 1829,
+      "investmentUSD": 1479934787,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Plaza",
+      "developer": "TechGiant Corp",
+      "narrative": "NeuroLeap broke ground on a $1519M mixed-use development featuring 2 office buildings. Completion is slated for 2030.",
+      "location": "Lisbon, Portugal",
+      "totalUnits": 1156,
+      "investmentUSD": 2973114327,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Plaza",
+      "developer": "Brightline Corp",
+      "narrative": "Marlow & Co. announced plans for a $562M mixed-use development featuring 3 retail complexes. Completion is slated for late 2028.",
+      "location": "Sao Paulo, Brazil",
+      "totalUnits": 1294,
+      "investmentUSD": 269004262,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Residences",
+      "developer": "Pinnacle Mutual",
+      "narrative": "Falcon Robotics completed a $1041M mixed-use development featuring 4 office buildings. Completion is slated for 2029.",
+      "location": "Seoul, South Korea",
+      "totalUnits": 2912,
+      "investmentUSD": 2711017339,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Towers",
+      "developer": "RouteSense",
+      "narrative": "GlobalBank announced plans for a $119M mixed-use development featuring 3 office buildings. Completion is slated for 2029.",
+      "location": "Rotterdam, NL",
+      "totalUnits": 1975,
+      "investmentUSD": 1393552375,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Plaza",
+      "developer": "Vantix Corp",
+      "narrative": "RouteSense announced plans for a $2214M mixed-use development featuring 1 office buildings. Completion is slated for 2029.",
+      "location": "Seoul, South Korea",
+      "totalUnits": 2607,
+      "investmentUSD": 249723034,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Plaza",
+      "developer": "Northgate Retail",
+      "narrative": "Marlow & Co. broke ground on a $1260M mixed-use development featuring 1 retail complexes. Completion is slated for 2029.",
+      "location": "Sao Paulo, Brazil",
+      "totalUnits": 1146,
+      "investmentUSD": 1240456859,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Estates",
+      "developer": "Cedarwood Group",
+      "narrative": "Orbital Dynamics announced plans for a $1631M mixed-use development featuring 2 office buildings. Completion is slated for late 2028.",
+      "location": "Sao Paulo, Brazil",
+      "totalUnits": 2521,
+      "investmentUSD": 569355414,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Towers",
+      "developer": "Apex Pharmaceuticals",
+      "narrative": "Vertex Holdings completed a $2222M mixed-use development featuring 3 retail complexes. Completion is slated for late 2028.",
+      "location": "Nairobi, Kenya",
+      "totalUnits": 1125,
+      "investmentUSD": 1862476209,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Plaza",
+      "developer": "Vantix Corp",
+      "narrative": "Pinnacle Mutual broke ground on a $412M mixed-use development featuring 2 office buildings. Completion is slated for 2030.",
+      "location": "Cairo, Egypt",
+      "totalUnits": 582,
+      "investmentUSD": 2247827659,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Estates",
+      "developer": "RouteSense",
+      "narrative": "Apex Pharmaceuticals broke ground on a $2765M mixed-use development featuring 3 retail complexes. Completion is slated for 2030.",
+      "location": "Austin, TX",
+      "totalUnits": 263,
+      "investmentUSD": 770859500,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Plaza",
+      "developer": "Helios Energy",
+      "narrative": "Solace Health completed a $2128M mixed-use development featuring 2 residential towers. Completion is slated for 2029.",
+      "location": "Shanghai, CN",
+      "totalUnits": 1314,
+      "investmentUSD": 2447839267,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Estates",
+      "developer": "Oceanic Carriers Ltd.",
+      "narrative": "Helios Grid completed a $517M mixed-use development featuring 2 residential towers. Completion is slated for 2029.",
+      "location": "Toronto, Canada",
+      "totalUnits": 2897,
+      "investmentUSD": 1196869327,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Plaza",
+      "developer": "Marlow & Co.",
+      "narrative": "Nexora Inc. announced plans for a $814M mixed-use development featuring 2 office buildings. Completion is slated for late 2028.",
+      "location": "Toronto, Canada",
+      "totalUnits": 2343,
+      "investmentUSD": 1182632281,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Towers",
+      "developer": "Aurora Biotech",
+      "narrative": "Tidewater Shipping broke ground on a $1976M mixed-use development featuring 2 office buildings. Completion is slated for 2029.",
+      "location": "Nairobi, Kenya",
+      "totalUnits": 294,
+      "investmentUSD": 1265756479,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Residences",
+      "developer": "Tidewater Shipping",
+      "narrative": "Falcon Robotics announced plans for a $2638M mixed-use development featuring 4 retail complexes. Completion is slated for 2030.",
+      "location": "Sydney, Australia",
+      "totalUnits": 1988,
+      "investmentUSD": 2121371073,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Plaza",
+      "developer": "Granite Capital",
+      "narrative": "Northgate Retail announced plans for a $1951M mixed-use development featuring 3 residential towers. Completion is slated for late 2028.",
+      "location": "Lafayette, LA",
+      "totalUnits": 117,
+      "investmentUSD": 596269161,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Residences",
+      "developer": "Tidewater Shipping",
+      "narrative": "Innotech Semiconductor broke ground on a $2931M mixed-use development featuring 3 retail complexes. Completion is slated for 2029.",
+      "location": "Mumbai, India",
+      "totalUnits": 2948,
+      "investmentUSD": 2048534016,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Residences",
+      "developer": "Aurora Biotech",
+      "narrative": "Marlow & Co. broke ground on a $2213M mixed-use development featuring 1 residential towers. Completion is slated for late 2028.",
+      "location": "Lafayette, LA",
+      "totalUnits": 2262,
+      "investmentUSD": 1329832778,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Residences",
+      "developer": "Tidewater Shipping",
+      "narrative": "RouteSense completed a $1531M mixed-use development featuring 4 residential towers. Completion is slated for late 2028.",
+      "location": "Dubai, UAE",
+      "totalUnits": 1777,
+      "investmentUSD": 2481062911,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Residences",
+      "developer": "Apex Pharmaceuticals",
+      "narrative": "Oceanic Carriers Ltd. broke ground on a $354M mixed-use development featuring 4 residential towers. Completion is slated for 2030.",
+      "location": "Cairo, Egypt",
+      "totalUnits": 1473,
+      "investmentUSD": 2734056734,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Towers",
+      "developer": "Brandt Automotive AG",
+      "narrative": "Granite Capital broke ground on a $518M mixed-use development featuring 4 residential towers. Completion is slated for late 2028.",
+      "location": "Barcelona, Spain",
+      "totalUnits": 1941,
+      "investmentUSD": 2830163134,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Residences",
+      "developer": "Vertex Holdings",
+      "narrative": "Cedarwood Group announced plans for a $2865M mixed-use development featuring 2 retail complexes. Completion is slated for 2030.",
+      "location": "Toronto, Canada",
+      "totalUnits": 376,
+      "investmentUSD": 2405949511,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Plaza",
+      "developer": "Stratos Logistics",
+      "narrative": "Falcon Robotics announced plans for a $1813M mixed-use development featuring 2 residential towers. Completion is slated for late 2028.",
+      "location": "Barcelona, Spain",
+      "totalUnits": 2662,
+      "investmentUSD": 428556143,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Towers",
+      "developer": "Crestview Properties",
+      "narrative": "Ironclad Defense broke ground on a $2383M mixed-use development featuring 4 retail complexes. Completion is slated for late 2028.",
+      "location": "Manchester, UK",
+      "totalUnits": 1804,
+      "investmentUSD": 433178914,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Plaza",
+      "developer": "Vantix Corp",
+      "narrative": "Brandt Automotive AG completed a $1457M mixed-use development featuring 4 office buildings. Completion is slated for late 2028.",
+      "location": "Dubai, UAE",
+      "totalUnits": 1873,
+      "investmentUSD": 1500603702,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Towers",
+      "developer": "Orbital Dynamics",
+      "narrative": "Meridian Financial completed a $2887M mixed-use development featuring 2 office buildings. Completion is slated for late 2028.",
+      "location": "Rotterdam, NL",
+      "totalUnits": 801,
+      "investmentUSD": 2946585601,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Towers",
+      "developer": "Oceanic Carriers Ltd.",
+      "narrative": "Oceanic Carriers Ltd. announced plans for a $2612M mixed-use development featuring 3 office buildings. Completion is slated for 2030.",
+      "location": "Lisbon, Portugal",
+      "totalUnits": 2254,
+      "investmentUSD": 1432136758,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Residences",
+      "developer": "Apex Pharmaceuticals",
+      "narrative": "TechGiant Corp completed a $1273M mixed-use development featuring 4 residential towers. Completion is slated for 2029.",
+      "location": "Barcelona, Spain",
+      "totalUnits": 282,
+      "investmentUSD": 1141696689,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Residences",
+      "developer": "TechGiant Corp",
+      "narrative": "Vantix Corp completed a $2375M mixed-use development featuring 4 residential towers. Completion is slated for 2030.",
+      "location": "Mumbai, India",
+      "totalUnits": 958,
+      "investmentUSD": 784369005,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Estates",
+      "developer": "Marlow & Co.",
+      "narrative": "Northgate Retail announced plans for a $1300M mixed-use development featuring 2 office buildings. Completion is slated for 2030.",
+      "location": "Toronto, Canada",
+      "totalUnits": 2332,
+      "investmentUSD": 1771596829,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Plaza",
+      "developer": "Orbital Dynamics",
+      "narrative": "Crestview Properties broke ground on a $2267M mixed-use development featuring 4 retail complexes. Completion is slated for 2029.",
+      "location": "Austin, TX",
+      "totalUnits": 1096,
+      "investmentUSD": 742283279,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Estates",
+      "developer": "Falcon Robotics",
+      "narrative": "Ironclad Defense broke ground on a $1200M mixed-use development featuring 4 residential towers. Completion is slated for 2030.",
+      "location": "Austin, TX",
+      "totalUnits": 1765,
+      "investmentUSD": 881669892,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Plaza",
+      "developer": "Meridian Financial",
+      "narrative": "Meridian Financial announced plans for a $2707M mixed-use development featuring 3 office buildings. Completion is slated for late 2028.",
+      "location": "Shanghai, CN",
+      "totalUnits": 1841,
+      "investmentUSD": 845109233,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Estates",
+      "developer": "Crestview Properties",
+      "narrative": "Meridian Financial completed a $249M mixed-use development featuring 1 office buildings. Completion is slated for 2029.",
+      "location": "Tokyo, Japan",
+      "totalUnits": 1491,
+      "investmentUSD": 2379513269,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Estates",
+      "developer": "Cedarwood Group",
+      "narrative": "Vertex Holdings broke ground on a $1993M mixed-use development featuring 2 retail complexes. Completion is slated for 2030.",
+      "location": "Barcelona, Spain",
+      "totalUnits": 797,
+      "investmentUSD": 2465456925,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Towers",
+      "developer": "Stratos Logistics",
+      "narrative": "Apex Pharmaceuticals broke ground on a $1142M mixed-use development featuring 1 retail complexes. Completion is slated for late 2028.",
+      "location": "Shanghai, CN",
+      "totalUnits": 1501,
+      "investmentUSD": 1550630146,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Residences",
+      "developer": "Lumina Pharma",
+      "narrative": "Helios Grid announced plans for a $1976M mixed-use development featuring 1 office buildings. Completion is slated for late 2028.",
+      "location": "Singapore",
+      "totalUnits": 1802,
+      "investmentUSD": 2147308338,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Estates",
+      "developer": "Meridian Financial",
+      "narrative": "Helios Grid announced plans for a $1737M mixed-use development featuring 4 residential towers. Completion is slated for 2030.",
+      "location": "Manchester, UK",
+      "totalUnits": 1506,
+      "investmentUSD": 1732575618,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Plaza",
+      "developer": "Northgate Retail",
+      "narrative": "GlobalBank announced plans for a $2848M mixed-use development featuring 4 office buildings. Completion is slated for 2030.",
+      "location": "Denver, CO",
+      "totalUnits": 948,
+      "investmentUSD": 904929783,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Towers",
+      "developer": "Apex Pharmaceuticals",
+      "narrative": "Orbital Dynamics announced plans for a $2329M mixed-use development featuring 3 office buildings. Completion is slated for 2030.",
+      "location": "Sao Paulo, Brazil",
+      "totalUnits": 2924,
+      "investmentUSD": 1979921272,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Estates",
+      "developer": "Innotech Semiconductor",
+      "narrative": "Orbital Dynamics broke ground on a $2874M mixed-use development featuring 3 office buildings. Completion is slated for 2030.",
+      "location": "Seoul, South Korea",
+      "totalUnits": 2874,
+      "investmentUSD": 1298499541,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Plaza",
+      "developer": "Vertex Holdings",
+      "narrative": "Crestview Properties announced plans for a $198M mixed-use development featuring 3 residential towers. Completion is slated for late 2028.",
+      "location": "Rotterdam, NL",
+      "totalUnits": 627,
+      "investmentUSD": 302715908,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Towers",
+      "developer": "Apex Pharmaceuticals",
+      "narrative": "Quantix Systems broke ground on a $2166M mixed-use development featuring 4 residential towers. Completion is slated for 2029.",
+      "location": "Barcelona, Spain",
+      "totalUnits": 2329,
+      "investmentUSD": 1061409737,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Estates",
+      "developer": "Ironclad Defense",
+      "narrative": "Vantix Corp broke ground on a $1412M mixed-use development featuring 1 residential towers. Completion is slated for 2030.",
+      "location": "Austin, TX",
+      "totalUnits": 579,
+      "investmentUSD": 1671852001,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Estates",
+      "developer": "Aurora Biotech",
+      "narrative": "TechGiant Corp broke ground on a $1435M mixed-use development featuring 4 office buildings. Completion is slated for late 2028.",
+      "location": "Barcelona, Spain",
+      "totalUnits": 2704,
+      "investmentUSD": 2917228069,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Residences",
+      "developer": "Northgate Retail",
+      "narrative": "NeuroLeap announced plans for a $390M mixed-use development featuring 3 office buildings. Completion is slated for 2029.",
+      "location": "Lisbon, Portugal",
+      "totalUnits": 1867,
+      "investmentUSD": 2934894222,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Plaza",
+      "developer": "Solace Health",
+      "narrative": "Crestview Properties announced plans for a $2427M mixed-use development featuring 3 retail complexes. Completion is slated for 2030.",
+      "location": "Dubai, UAE",
+      "totalUnits": 1606,
+      "investmentUSD": 209169664,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Residences",
+      "developer": "Apex Pharmaceuticals",
+      "narrative": "Meridian Financial announced plans for a $648M mixed-use development featuring 1 office buildings. Completion is slated for late 2028.",
+      "location": "Stuttgart, Germany",
+      "totalUnits": 2205,
+      "investmentUSD": 1665729765,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Residences",
+      "developer": "Vantix Corp",
+      "narrative": "Solace Health broke ground on a $2924M mixed-use development featuring 3 residential towers. Completion is slated for 2030.",
+      "location": "Dubai, UAE",
+      "totalUnits": 687,
+      "investmentUSD": 365012271,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Residences",
+      "developer": "NeuroLeap",
+      "narrative": "NeuroLeap broke ground on a $1715M mixed-use development featuring 3 residential towers. Completion is slated for late 2028.",
+      "location": "Lisbon, Portugal",
+      "totalUnits": 2677,
+      "investmentUSD": 894457454,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Plaza",
+      "developer": "Crestview Properties",
+      "narrative": "Stratos Logistics completed a $1311M mixed-use development featuring 3 residential towers. Completion is slated for late 2028.",
+      "location": "Tokyo, Japan",
+      "totalUnits": 265,
+      "investmentUSD": 2955341792,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Estates",
+      "developer": "NeuroLeap",
+      "narrative": "Vantix Corp announced plans for a $1997M mixed-use development featuring 2 residential towers. Completion is slated for 2030.",
+      "location": "Nairobi, Kenya",
+      "totalUnits": 679,
+      "investmentUSD": 1389286961,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Plaza",
+      "developer": "GlobalBank",
+      "narrative": "Brandt Automotive AG broke ground on a $805M mixed-use development featuring 1 residential towers. Completion is slated for 2030.",
+      "location": "Stuttgart, Germany",
+      "totalUnits": 1270,
+      "investmentUSD": 141261412,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Residences",
+      "developer": "NeuroLeap",
+      "narrative": "Tidewater Shipping broke ground on a $1286M mixed-use development featuring 1 retail complexes. Completion is slated for 2029.",
+      "location": "Rotterdam, NL",
+      "totalUnits": 821,
+      "investmentUSD": 480306851,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Residences",
+      "developer": "Solace Health",
+      "narrative": "Crestview Properties completed a $1398M mixed-use development featuring 1 retail complexes. Completion is slated for late 2028.",
+      "location": "Stuttgart, Germany",
+      "totalUnits": 2059,
+      "investmentUSD": 2710404391,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Residences",
+      "developer": "Helios Grid",
+      "narrative": "Oceanic Carriers Ltd. completed a $1069M mixed-use development featuring 2 office buildings. Completion is slated for 2029.",
+      "location": "Cairo, Egypt",
+      "totalUnits": 133,
+      "investmentUSD": 470844163,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Residences",
+      "developer": "Helios Grid",
+      "narrative": "Stratos Logistics completed a $1055M mixed-use development featuring 3 retail complexes. Completion is slated for 2030.",
+      "location": "Dubai, UAE",
+      "totalUnits": 2037,
+      "investmentUSD": 394881102,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Estates",
+      "developer": "Apex Pharmaceuticals",
+      "narrative": "Orbital Dynamics announced plans for a $1851M mixed-use development featuring 4 residential towers. Completion is slated for late 2028.",
+      "location": "Toronto, Canada",
+      "totalUnits": 1079,
+      "investmentUSD": 1347061491,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Towers",
+      "developer": "Helios Energy",
+      "narrative": "Nexora Inc. broke ground on a $2636M mixed-use development featuring 1 retail complexes. Completion is slated for 2030.",
+      "location": "Tokyo, Japan",
+      "totalUnits": 2158,
+      "investmentUSD": 458986267,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Towers",
+      "developer": "Stratos Logistics",
+      "narrative": "Lumina Pharma announced plans for a $2395M mixed-use development featuring 1 residential towers. Completion is slated for 2030.",
+      "location": "Sydney, Australia",
+      "totalUnits": 2567,
+      "investmentUSD": 317923596,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Estates",
+      "developer": "GlobalBank",
+      "narrative": "Tidewater Shipping announced plans for a $1576M mixed-use development featuring 2 residential towers. Completion is slated for late 2028.",
+      "location": "Seoul, South Korea",
+      "totalUnits": 541,
+      "investmentUSD": 2572675701,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Residences",
+      "developer": "Brightline Corp",
+      "narrative": "GlobalBank broke ground on a $887M mixed-use development featuring 3 office buildings. Completion is slated for 2030.",
+      "location": "Tokyo, Japan",
+      "totalUnits": 485,
+      "investmentUSD": 1999529436,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Estates",
+      "developer": "Innotech Semiconductor",
+      "narrative": "Brandt Automotive AG completed a $1733M mixed-use development featuring 4 residential towers. Completion is slated for 2029.",
+      "location": "Rotterdam, NL",
+      "totalUnits": 2083,
+      "investmentUSD": 465399243,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Towers",
+      "developer": "Vantix Corp",
+      "narrative": "Quantix Systems completed a $2062M mixed-use development featuring 3 residential towers. Completion is slated for 2029.",
+      "location": "Austin, TX",
+      "totalUnits": 558,
+      "investmentUSD": 1127260602,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Towers",
+      "developer": "NeuroLeap",
+      "narrative": "Innotech Semiconductor broke ground on a $1215M mixed-use development featuring 3 retail complexes. Completion is slated for 2029.",
+      "location": "Cairo, Egypt",
+      "totalUnits": 213,
+      "investmentUSD": 2217817163,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Estates",
+      "developer": "NeuroLeap",
+      "narrative": "Marlow & Co. announced plans for a $337M mixed-use development featuring 4 office buildings. Completion is slated for 2029.",
+      "location": "Barcelona, Spain",
+      "totalUnits": 1566,
+      "investmentUSD": 2904694359,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Residences",
+      "developer": "Brightline Corp",
+      "narrative": "TechGiant Corp announced plans for a $955M mixed-use development featuring 1 office buildings. Completion is slated for late 2028.",
+      "location": "Tokyo, Japan",
+      "totalUnits": 2812,
+      "investmentUSD": 2236587831,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Marina Bay Towers",
+      "developer": "Granite Capital",
+      "narrative": "NeuroLeap completed a $1900M mixed-use development featuring 1 residential towers. Completion is slated for 2030.",
+      "location": "Lisbon, Portugal",
+      "totalUnits": 1652,
+      "investmentUSD": 983793757,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Estates",
+      "developer": "Brandt Automotive AG",
+      "narrative": "Falcon Robotics broke ground on a $155M mixed-use development featuring 3 retail complexes. Completion is slated for 2030.",
+      "location": "Lafayette, LA",
+      "totalUnits": 1749,
+      "investmentUSD": 2664937026,
+      "expectedCompletion": "2029-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Crescent Park Residences",
+      "developer": "Brandt Automotive AG",
+      "narrative": "Apex Pharmaceuticals broke ground on a $1115M mixed-use development featuring 2 retail complexes. Completion is slated for 2029.",
+      "location": "Lagos, Nigeria",
+      "totalUnits": 219,
+      "investmentUSD": 2218072872,
+      "expectedCompletion": "2028-Q4"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Harbor View Towers",
+      "developer": "Helios Grid",
+      "narrative": "Nexora Inc. completed a $2129M mixed-use development featuring 1 office buildings. Completion is slated for 2030.",
+      "location": "Lagos, Nigeria",
+      "totalUnits": 2391,
+      "investmentUSD": 1907563598,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Skyline Residences",
+      "developer": "Cedarwood Group",
+      "narrative": "Stratos Logistics broke ground on a $225M mixed-use development featuring 4 office buildings. Completion is slated for 2030.",
+      "location": "Toronto, Canada",
+      "totalUnits": 1300,
+      "investmentUSD": 1325414980,
+      "expectedCompletion": "2029-Q2"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Residences",
+      "developer": "Pinnacle Mutual",
+      "narrative": "Falcon Robotics announced plans for a $2556M mixed-use development featuring 1 retail complexes. Completion is slated for 2029.",
+      "location": "Mumbai, India",
+      "totalUnits": 682,
+      "investmentUSD": 2353135207,
+      "expectedCompletion": "2030-Q1"
+    }
+  },
+  {
+    "realEstateProject": {
+      "developmentName": "Riverfront Residences",
+      "developer": "GlobalBank",
+      "narrative": "Solace Health completed a $1483M mixed-use development featuring 3 office buildings. Completion is slated for 2029.",
+      "location": "Singapore",
+      "totalUnits": 966,
+      "investmentUSD": 2763765034,
+      "expectedCompletion": "2028-Q4"
+    }
+  }
+]

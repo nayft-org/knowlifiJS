@@ -1,0 +1,1102 @@
+[
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 1",
+      "location": "Manchester, UK",
+      "developer": "\u00d8rsted",
+      "details": "A consortium announced FID on a $2.1B project expected to produce 189,000 tonnes of green hydrogen annually once operational by 2029.",
+      "investmentUSD": 5968754009,
+      "capacityGW": 0.3,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 1",
+      "location": "Rotterdam, NL",
+      "developer": "Iberdrola",
+      "details": "A consortium received final regulatory approval for a $8.9B project expected to produce 247,000 tonnes of green hydrogen annually once operational by 2028.",
+      "investmentUSD": 7358520704,
+      "capacityGW": 0.5,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 3",
+      "location": "Seoul, South Korea",
+      "developer": "NextEra Energy",
+      "details": "A consortium broke ground on a $10.9B project expected to power over 1 million homes once operational by 2032.",
+      "investmentUSD": 5539266004,
+      "capacityGW": 1.6,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 1",
+      "location": "Toronto, Canada",
+      "developer": "ACWA Power",
+      "details": "A consortium received final regulatory approval for a $5.8B project expected to produce 268,000 tonnes of green hydrogen annually once operational by 2030.",
+      "investmentUSD": 9537728221,
+      "capacityGW": 2.8,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 5",
+      "location": "Lisbon, Portugal",
+      "developer": "Iberdrola",
+      "details": "A consortium announced FID on a $2.0B project expected to add 1.6GW of capacity once operational by 2031.",
+      "investmentUSD": 6640937370,
+      "capacityGW": 1.6,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 2",
+      "location": "Singapore",
+      "developer": "\u00d8rsted",
+      "details": "A consortium announced FID on a $8.5B project expected to produce 263,000 tonnes of green hydrogen annually once operational by 2031.",
+      "investmentUSD": 4513180596,
+      "capacityGW": 0.4,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 3",
+      "location": "Lisbon, Portugal",
+      "developer": "NextEra Energy",
+      "details": "A consortium received final regulatory approval for a $8.8B project expected to add 0.4GW of capacity once operational by 2028.",
+      "investmentUSD": 4829551639,
+      "capacityGW": 0.4,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 5",
+      "location": "Seoul, South Korea",
+      "developer": "ACWA Power",
+      "details": "A consortium broke ground on a $9.2B project expected to add 2.6GW of capacity once operational by 2028.",
+      "investmentUSD": 4279679147,
+      "capacityGW": 2.6,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 4",
+      "location": "Dubai, UAE",
+      "developer": "\u00d8rsted",
+      "details": "A consortium announced FID on a $3.1B project expected to add 1.5GW of capacity once operational by 2029.",
+      "investmentUSD": 4597372574,
+      "capacityGW": 1.5,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 3",
+      "location": "Lafayette, LA",
+      "developer": "Iberdrola",
+      "details": "A consortium received final regulatory approval for a $1.4B project expected to power over 1 million homes once operational by 2028.",
+      "investmentUSD": 6337238225,
+      "capacityGW": 1.5,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 3",
+      "location": "Sydney, Australia",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium announced FID on a $4.5B project expected to produce 227,000 tonnes of green hydrogen annually once operational by 2029.",
+      "investmentUSD": 4568538165,
+      "capacityGW": 1.8,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 2",
+      "location": "Lisbon, Portugal",
+      "developer": "\u00d8rsted",
+      "details": "A consortium received final regulatory approval for a $6.5B project expected to produce 77,000 tonnes of green hydrogen annually once operational by 2030.",
+      "investmentUSD": 4177273646,
+      "capacityGW": 1.5,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 3",
+      "location": "Toronto, Canada",
+      "developer": "NextEra Energy",
+      "details": "A consortium received final regulatory approval for a $2.2B project expected to add 1.7GW of capacity once operational by 2031.",
+      "investmentUSD": 4483639802,
+      "capacityGW": 1.7,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 2",
+      "location": "Seoul, South Korea",
+      "developer": "Iberdrola",
+      "details": "A consortium broke ground on a $6.4B project expected to add 2.1GW of capacity once operational by 2032.",
+      "investmentUSD": 6375963846,
+      "capacityGW": 2.1,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 2",
+      "location": "Lagos, Nigeria",
+      "developer": "Iberdrola",
+      "details": "A consortium received final regulatory approval for a $1.7B project expected to produce 203,000 tonnes of green hydrogen annually once operational by 2032.",
+      "investmentUSD": 9788110644,
+      "capacityGW": 0.4,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 3",
+      "location": "Seoul, South Korea",
+      "developer": "Iberdrola",
+      "details": "A consortium broke ground on a $3.4B project expected to power over 1 million homes once operational by 2028.",
+      "investmentUSD": 5757153610,
+      "capacityGW": 1.3,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 3",
+      "location": "Rotterdam, NL",
+      "developer": "NextEra Energy",
+      "details": "A consortium broke ground on a $9.1B project expected to add 1.9GW of capacity once operational by 2029.",
+      "investmentUSD": 3020646988,
+      "capacityGW": 1.9,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 2",
+      "location": "Singapore",
+      "developer": "NextEra Energy",
+      "details": "A consortium announced FID on a $4.4B project expected to add 1.4GW of capacity once operational by 2029.",
+      "investmentUSD": 2312670490,
+      "capacityGW": 1.4,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 1",
+      "location": "Lisbon, Portugal",
+      "developer": "Iberdrola",
+      "details": "A consortium announced FID on a $4.0B project expected to power over 1 million homes once operational by 2029.",
+      "investmentUSD": 6302946647,
+      "capacityGW": 2.0,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 1",
+      "location": "Nairobi, Kenya",
+      "developer": "ACWA Power",
+      "details": "A consortium announced FID on a $5.4B project expected to add 1.0GW of capacity once operational by 2030.",
+      "investmentUSD": 8958602837,
+      "capacityGW": 1.0,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 2",
+      "location": "Lafayette, LA",
+      "developer": "\u00d8rsted",
+      "details": "A consortium broke ground on a $1.9B project expected to produce 128,000 tonnes of green hydrogen annually once operational by 2031.",
+      "investmentUSD": 1390246482,
+      "capacityGW": 2.0,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 3",
+      "location": "Cairo, Egypt",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium received final regulatory approval for a $10.9B project expected to add 1.3GW of capacity once operational by 2030.",
+      "investmentUSD": 7420945161,
+      "capacityGW": 1.3,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 1",
+      "location": "Tokyo, Japan",
+      "developer": "NextEra Energy",
+      "details": "A consortium received final regulatory approval for a $6.4B project expected to power over 1 million homes once operational by 2029.",
+      "investmentUSD": 9990821261,
+      "capacityGW": 1.9,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 4",
+      "location": "Rotterdam, NL",
+      "developer": "ACWA Power",
+      "details": "A consortium received final regulatory approval for a $4.5B project expected to produce 148,000 tonnes of green hydrogen annually once operational by 2032.",
+      "investmentUSD": 2147476965,
+      "capacityGW": 0.3,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 1",
+      "location": "Mumbai, India",
+      "developer": "\u00d8rsted",
+      "details": "A consortium broke ground on a $7.6B project expected to power over 1 million homes once operational by 2031.",
+      "investmentUSD": 3576758687,
+      "capacityGW": 1.8,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 2",
+      "location": "Nairobi, Kenya",
+      "developer": "NextEra Energy",
+      "details": "A consortium received final regulatory approval for a $10.4B project expected to add 1.8GW of capacity once operational by 2032.",
+      "investmentUSD": 3906865197,
+      "capacityGW": 1.8,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 2",
+      "location": "Lafayette, LA",
+      "developer": "\u00d8rsted",
+      "details": "A consortium broke ground on a $1.6B project expected to power over 1 million homes once operational by 2029.",
+      "investmentUSD": 6101650926,
+      "capacityGW": 2.4,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 5",
+      "location": "Nairobi, Kenya",
+      "developer": "Iberdrola",
+      "details": "A consortium received final regulatory approval for a $4.4B project expected to produce 103,000 tonnes of green hydrogen annually once operational by 2030.",
+      "investmentUSD": 7557599634,
+      "capacityGW": 0.7,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 1",
+      "location": "Sydney, Australia",
+      "developer": "NextEra Energy",
+      "details": "A consortium broke ground on a $5.2B project expected to add 2.7GW of capacity once operational by 2032.",
+      "investmentUSD": 6053437271,
+      "capacityGW": 2.7,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 3",
+      "location": "Shanghai, CN",
+      "developer": "ACWA Power",
+      "details": "A consortium broke ground on a $5.3B project expected to add 2.8GW of capacity once operational by 2032.",
+      "investmentUSD": 8997095219,
+      "capacityGW": 2.8,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 5",
+      "location": "Lisbon, Portugal",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium announced FID on a $5.7B project expected to power over 1 million homes once operational by 2028.",
+      "investmentUSD": 7107226324,
+      "capacityGW": 2.9,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 1",
+      "location": "Toronto, Canada",
+      "developer": "NextEra Energy",
+      "details": "A consortium broke ground on a $1.4B project expected to add 0.7GW of capacity once operational by 2032.",
+      "investmentUSD": 3246412560,
+      "capacityGW": 0.7,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 5",
+      "location": "Shanghai, CN",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium received final regulatory approval for a $9.8B project expected to produce 293,000 tonnes of green hydrogen annually once operational by 2029.",
+      "investmentUSD": 9308878234,
+      "capacityGW": 0.2,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 4",
+      "location": "Manchester, UK",
+      "developer": "Iberdrola",
+      "details": "A consortium broke ground on a $7.7B project expected to power over 1 million homes once operational by 2032.",
+      "investmentUSD": 7783431578,
+      "capacityGW": 2.2,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 4",
+      "location": "Austin, TX",
+      "developer": "NextEra Energy",
+      "details": "A consortium announced FID on a $1.1B project expected to produce 266,000 tonnes of green hydrogen annually once operational by 2032.",
+      "investmentUSD": 1352339683,
+      "capacityGW": 0.1,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 5",
+      "location": "Lafayette, LA",
+      "developer": "NextEra Energy",
+      "details": "A consortium received final regulatory approval for a $6.6B project expected to produce 172,000 tonnes of green hydrogen annually once operational by 2031.",
+      "investmentUSD": 2399267596,
+      "capacityGW": 2.9,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 4",
+      "location": "Austin, TX",
+      "developer": "ACWA Power",
+      "details": "A consortium broke ground on a $8.4B project expected to power over 1 million homes once operational by 2029.",
+      "investmentUSD": 6172902399,
+      "capacityGW": 0.3,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 5",
+      "location": "Cairo, Egypt",
+      "developer": "Iberdrola",
+      "details": "A consortium announced FID on a $6.0B project expected to produce 276,000 tonnes of green hydrogen annually once operational by 2030.",
+      "investmentUSD": 9661397875,
+      "capacityGW": 2.9,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 5",
+      "location": "Denver, CO",
+      "developer": "NextEra Energy",
+      "details": "A consortium broke ground on a $5.0B project expected to power over 1 million homes once operational by 2030.",
+      "investmentUSD": 4870800863,
+      "capacityGW": 2.4,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 5",
+      "location": "Seoul, South Korea",
+      "developer": "\u00d8rsted",
+      "details": "A consortium broke ground on a $8.1B project expected to add 1.4GW of capacity once operational by 2029.",
+      "investmentUSD": 2419222174,
+      "capacityGW": 1.4,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 4",
+      "location": "Mumbai, India",
+      "developer": "NextEra Energy",
+      "details": "A consortium broke ground on a $9.1B project expected to produce 211,000 tonnes of green hydrogen annually once operational by 2029.",
+      "investmentUSD": 8510416166,
+      "capacityGW": 1.7,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 2",
+      "location": "Shanghai, CN",
+      "developer": "Iberdrola",
+      "details": "A consortium broke ground on a $4.0B project expected to add 2.6GW of capacity once operational by 2028.",
+      "investmentUSD": 4306182044,
+      "capacityGW": 2.6,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 4",
+      "location": "Lisbon, Portugal",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium received final regulatory approval for a $10.3B project expected to produce 50,000 tonnes of green hydrogen annually once operational by 2032.",
+      "investmentUSD": 8987154756,
+      "capacityGW": 1.4,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 4",
+      "location": "Dubai, UAE",
+      "developer": "Iberdrola",
+      "details": "A consortium broke ground on a $8.0B project expected to add 2.7GW of capacity once operational by 2031.",
+      "investmentUSD": 6701774824,
+      "capacityGW": 2.7,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 4",
+      "location": "Tokyo, Japan",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium broke ground on a $5.3B project expected to power over 1 million homes once operational by 2030.",
+      "investmentUSD": 2050571152,
+      "capacityGW": 0.2,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 2",
+      "location": "Denver, CO",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium broke ground on a $7.1B project expected to power over 1 million homes once operational by 2028.",
+      "investmentUSD": 7212672798,
+      "capacityGW": 1.7,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 4",
+      "location": "Cairo, Egypt",
+      "developer": "\u00d8rsted",
+      "details": "A consortium announced FID on a $7.2B project expected to add 2.6GW of capacity once operational by 2031.",
+      "investmentUSD": 9766630194,
+      "capacityGW": 2.6,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 5",
+      "location": "Toronto, Canada",
+      "developer": "NextEra Energy",
+      "details": "A consortium broke ground on a $8.5B project expected to produce 206,000 tonnes of green hydrogen annually once operational by 2030.",
+      "investmentUSD": 3792000344,
+      "capacityGW": 2.7,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 2",
+      "location": "Seoul, South Korea",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium received final regulatory approval for a $8.7B project expected to produce 251,000 tonnes of green hydrogen annually once operational by 2028.",
+      "investmentUSD": 4367289409,
+      "capacityGW": 2.5,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 5",
+      "location": "Toronto, Canada",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium received final regulatory approval for a $5.2B project expected to produce 55,000 tonnes of green hydrogen annually once operational by 2031.",
+      "investmentUSD": 7301773105,
+      "capacityGW": 1.2,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 3",
+      "location": "Tokyo, Japan",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium received final regulatory approval for a $2.5B project expected to produce 243,000 tonnes of green hydrogen annually once operational by 2029.",
+      "investmentUSD": 1893185372,
+      "capacityGW": 1.0,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 1",
+      "location": "Seoul, South Korea",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium announced FID on a $1.6B project expected to produce 145,000 tonnes of green hydrogen annually once operational by 2030.",
+      "investmentUSD": 1644310097,
+      "capacityGW": 1.8,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 2",
+      "location": "Sydney, Australia",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium announced FID on a $7.5B project expected to produce 112,000 tonnes of green hydrogen annually once operational by 2029.",
+      "investmentUSD": 4924690014,
+      "capacityGW": 2.2,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 1",
+      "location": "Austin, TX",
+      "developer": "ACWA Power",
+      "details": "A consortium broke ground on a $8.0B project expected to power over 1 million homes once operational by 2028.",
+      "investmentUSD": 1301247223,
+      "capacityGW": 2.8,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 3",
+      "location": "Cairo, Egypt",
+      "developer": "ACWA Power",
+      "details": "A consortium received final regulatory approval for a $10.9B project expected to power over 1 million homes once operational by 2032.",
+      "investmentUSD": 8454337824,
+      "capacityGW": 2.5,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 5",
+      "location": "Singapore",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium announced FID on a $4.7B project expected to produce 251,000 tonnes of green hydrogen annually once operational by 2031.",
+      "investmentUSD": 2831310616,
+      "capacityGW": 3.0,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 4",
+      "location": "Cairo, Egypt",
+      "developer": "ACWA Power",
+      "details": "A consortium announced FID on a $7.8B project expected to power over 1 million homes once operational by 2028.",
+      "investmentUSD": 7801297060,
+      "capacityGW": 2.2,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 5",
+      "location": "Barcelona, Spain",
+      "developer": "Iberdrola",
+      "details": "A consortium received final regulatory approval for a $6.2B project expected to produce 144,000 tonnes of green hydrogen annually once operational by 2030.",
+      "investmentUSD": 7812534964,
+      "capacityGW": 2.0,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 1",
+      "location": "Lafayette, LA",
+      "developer": "\u00d8rsted",
+      "details": "A consortium announced FID on a $4.3B project expected to power over 1 million homes once operational by 2029.",
+      "investmentUSD": 6093555532,
+      "capacityGW": 1.6,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 3",
+      "location": "Lafayette, LA",
+      "developer": "NextEra Energy",
+      "details": "A consortium announced FID on a $4.9B project expected to produce 186,000 tonnes of green hydrogen annually once operational by 2029.",
+      "investmentUSD": 4928287802,
+      "capacityGW": 2.7,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 1",
+      "location": "Tokyo, Japan",
+      "developer": "ACWA Power",
+      "details": "A consortium announced FID on a $7.6B project expected to produce 58,000 tonnes of green hydrogen annually once operational by 2031.",
+      "investmentUSD": 6615791394,
+      "capacityGW": 0.8,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 1",
+      "location": "Lafayette, LA",
+      "developer": "NextEra Energy",
+      "details": "A consortium announced FID on a $9.5B project expected to produce 92,000 tonnes of green hydrogen annually once operational by 2031.",
+      "investmentUSD": 1550624593,
+      "capacityGW": 0.7,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 3",
+      "location": "Singapore",
+      "developer": "ACWA Power",
+      "details": "A consortium announced FID on a $3.3B project expected to power over 1 million homes once operational by 2031.",
+      "investmentUSD": 3770853935,
+      "capacityGW": 1.0,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 4",
+      "location": "Cairo, Egypt",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium broke ground on a $8.4B project expected to add 3.0GW of capacity once operational by 2028.",
+      "investmentUSD": 5163431856,
+      "capacityGW": 3.0,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 1",
+      "location": "Barcelona, Spain",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium announced FID on a $6.3B project expected to produce 118,000 tonnes of green hydrogen annually once operational by 2030.",
+      "investmentUSD": 5632271702,
+      "capacityGW": 0.3,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 5",
+      "location": "Dubai, UAE",
+      "developer": "\u00d8rsted",
+      "details": "A consortium announced FID on a $2.7B project expected to power over 1 million homes once operational by 2030.",
+      "investmentUSD": 3662350253,
+      "capacityGW": 2.9,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 2",
+      "location": "Nairobi, Kenya",
+      "developer": "NextEra Energy",
+      "details": "A consortium broke ground on a $6.8B project expected to add 1.6GW of capacity once operational by 2031.",
+      "investmentUSD": 7273725488,
+      "capacityGW": 1.6,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 2",
+      "location": "Singapore",
+      "developer": "Iberdrola",
+      "details": "A consortium received final regulatory approval for a $5.8B project expected to power over 1 million homes once operational by 2028.",
+      "investmentUSD": 9766252977,
+      "capacityGW": 0.6,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 1",
+      "location": "Lafayette, LA",
+      "developer": "NextEra Energy",
+      "details": "A consortium received final regulatory approval for a $5.2B project expected to power over 1 million homes once operational by 2029.",
+      "investmentUSD": 1674250569,
+      "capacityGW": 3.0,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 4",
+      "location": "Denver, CO",
+      "developer": "ACWA Power",
+      "details": "A consortium announced FID on a $2.2B project expected to power over 1 million homes once operational by 2030.",
+      "investmentUSD": 5959560401,
+      "capacityGW": 2.6,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 3",
+      "location": "Manchester, UK",
+      "developer": "ACWA Power",
+      "details": "A consortium received final regulatory approval for a $4.1B project expected to power over 1 million homes once operational by 2030.",
+      "investmentUSD": 2556681746,
+      "capacityGW": 1.0,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 2",
+      "location": "Lagos, Nigeria",
+      "developer": "\u00d8rsted",
+      "details": "A consortium received final regulatory approval for a $5.4B project expected to produce 52,000 tonnes of green hydrogen annually once operational by 2031.",
+      "investmentUSD": 3288461325,
+      "capacityGW": 2.9,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 4",
+      "location": "Dubai, UAE",
+      "developer": "Iberdrola",
+      "details": "A consortium announced FID on a $5.5B project expected to produce 131,000 tonnes of green hydrogen annually once operational by 2031.",
+      "investmentUSD": 8335462339,
+      "capacityGW": 2.7,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 3",
+      "location": "Stuttgart, Germany",
+      "developer": "ACWA Power",
+      "details": "A consortium announced FID on a $3.9B project expected to add 2.3GW of capacity once operational by 2029.",
+      "investmentUSD": 6441296979,
+      "capacityGW": 2.3,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 1",
+      "location": "Lisbon, Portugal",
+      "developer": "ACWA Power",
+      "details": "A consortium received final regulatory approval for a $7.1B project expected to power over 1 million homes once operational by 2031.",
+      "investmentUSD": 3645096320,
+      "capacityGW": 0.3,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 2",
+      "location": "Mumbai, India",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium received final regulatory approval for a $2.6B project expected to add 0.3GW of capacity once operational by 2031.",
+      "investmentUSD": 4973081946,
+      "capacityGW": 0.3,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 3",
+      "location": "Manchester, UK",
+      "developer": "\u00d8rsted",
+      "details": "A consortium announced FID on a $7.9B project expected to produce 195,000 tonnes of green hydrogen annually once operational by 2029.",
+      "investmentUSD": 9720832262,
+      "capacityGW": 2.1,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 5",
+      "location": "Rotterdam, NL",
+      "developer": "ACWA Power",
+      "details": "A consortium received final regulatory approval for a $6.9B project expected to add 1.9GW of capacity once operational by 2030.",
+      "investmentUSD": 3114311975,
+      "capacityGW": 1.9,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 1",
+      "location": "Tokyo, Japan",
+      "developer": "\u00d8rsted",
+      "details": "A consortium received final regulatory approval for a $1.0B project expected to power over 1 million homes once operational by 2031.",
+      "investmentUSD": 5848235872,
+      "capacityGW": 1.7,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 2",
+      "location": "Lisbon, Portugal",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium received final regulatory approval for a $5.5B project expected to power over 1 million homes once operational by 2028.",
+      "investmentUSD": 9689011033,
+      "capacityGW": 1.7,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 4",
+      "location": "Austin, TX",
+      "developer": "NextEra Energy",
+      "details": "A consortium received final regulatory approval for a $5.8B project expected to add 2.7GW of capacity once operational by 2029.",
+      "investmentUSD": 2125914550,
+      "capacityGW": 2.7,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 4",
+      "location": "Lafayette, LA",
+      "developer": "NextEra Energy",
+      "details": "A consortium broke ground on a $10.5B project expected to power over 1 million homes once operational by 2032.",
+      "investmentUSD": 5395013320,
+      "capacityGW": 2.4,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 5",
+      "location": "Shanghai, CN",
+      "developer": "NextEra Energy",
+      "details": "A consortium broke ground on a $5.3B project expected to add 1.9GW of capacity once operational by 2031.",
+      "investmentUSD": 8907024618,
+      "capacityGW": 1.9,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 5",
+      "location": "Nairobi, Kenya",
+      "developer": "NextEra Energy",
+      "details": "A consortium announced FID on a $9.8B project expected to power over 1 million homes once operational by 2031.",
+      "investmentUSD": 6787875271,
+      "capacityGW": 2.4,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 1",
+      "location": "Tokyo, Japan",
+      "developer": "NextEra Energy",
+      "details": "A consortium announced FID on a $1.6B project expected to add 1.9GW of capacity once operational by 2029.",
+      "investmentUSD": 2641495985,
+      "capacityGW": 1.9,
+      "expectedOperational": 2030
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 3",
+      "location": "Sao Paulo, Brazil",
+      "developer": "ACWA Power",
+      "details": "A consortium announced FID on a $10.0B project expected to power over 1 million homes once operational by 2028.",
+      "investmentUSD": 6185376299,
+      "capacityGW": 1.5,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 5",
+      "location": "Seoul, South Korea",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium announced FID on a $4.8B project expected to power over 1 million homes once operational by 2032.",
+      "investmentUSD": 6539856155,
+      "capacityGW": 2.3,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 3",
+      "location": "Sao Paulo, Brazil",
+      "developer": "Iberdrola",
+      "details": "A consortium announced FID on a $1.5B project expected to produce 109,000 tonnes of green hydrogen annually once operational by 2031.",
+      "investmentUSD": 8453557375,
+      "capacityGW": 1.8,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 5",
+      "location": "Shanghai, CN",
+      "developer": "\u00d8rsted",
+      "details": "A consortium received final regulatory approval for a $7.7B project expected to power over 1 million homes once operational by 2030.",
+      "investmentUSD": 8729545019,
+      "capacityGW": 0.7,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Hornsea - Phase 5",
+      "location": "Mumbai, India",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium announced FID on a $9.2B project expected to add 2.1GW of capacity once operational by 2032.",
+      "investmentUSD": 4892242047,
+      "capacityGW": 2.1,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 5",
+      "location": "Tokyo, Japan",
+      "developer": "\u00d8rsted",
+      "details": "A consortium received final regulatory approval for a $6.3B project expected to produce 60,000 tonnes of green hydrogen annually once operational by 2032.",
+      "investmentUSD": 7503607945,
+      "capacityGW": 2.7,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 4",
+      "location": "Toronto, Canada",
+      "developer": "NextEra Energy",
+      "details": "A consortium announced FID on a $8.8B project expected to power over 1 million homes once operational by 2031.",
+      "investmentUSD": 6491295575,
+      "capacityGW": 1.7,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 3",
+      "location": "Seoul, South Korea",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium announced FID on a $8.5B project expected to add 0.7GW of capacity once operational by 2029.",
+      "investmentUSD": 1861854373,
+      "capacityGW": 0.7,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 3",
+      "location": "Lisbon, Portugal",
+      "developer": "\u00d8rsted",
+      "details": "A consortium announced FID on a $10.7B project expected to power over 1 million homes once operational by 2031.",
+      "investmentUSD": 9441191167,
+      "capacityGW": 1.0,
+      "expectedOperational": 2028
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 3",
+      "location": "Sydney, Australia",
+      "developer": "NextEra Energy",
+      "details": "A consortium announced FID on a $3.6B project expected to produce 163,000 tonnes of green hydrogen annually once operational by 2028.",
+      "investmentUSD": 3799948106,
+      "capacityGW": 2.9,
+      "expectedOperational": 2032
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "North Sea Wind Array - Phase 3",
+      "location": "Shanghai, CN",
+      "developer": "\u00d8rsted",
+      "details": "A consortium broke ground on a $10.6B project expected to produce 141,000 tonnes of green hydrogen annually once operational by 2028.",
+      "investmentUSD": 8591368160,
+      "capacityGW": 1.9,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 5",
+      "location": "Manchester, UK",
+      "developer": "NextEra Energy",
+      "details": "A consortium announced FID on a $10.6B project expected to power over 1 million homes once operational by 2028.",
+      "investmentUSD": 9803911486,
+      "capacityGW": 1.0,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Atacama Solar Park - Phase 2",
+      "location": "Lagos, Nigeria",
+      "developer": "ACWA Power",
+      "details": "A consortium broke ground on a $4.0B project expected to power over 1 million homes once operational by 2030.",
+      "investmentUSD": 7767181379,
+      "capacityGW": 1.1,
+      "expectedOperational": 2029
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Pilbara Green Hydrogen Hub - Phase 2",
+      "location": "Barcelona, Spain",
+      "developer": "Iberdrola",
+      "details": "A consortium broke ground on a $9.3B project expected to power over 1 million homes once operational by 2032.",
+      "investmentUSD": 6013914695,
+      "capacityGW": 0.6,
+      "expectedOperational": 2031
+    }
+  },
+  {
+    "renewableProject": {
+      "name": "Sahara Solar Corridor - Phase 5",
+      "location": "Sydney, Australia",
+      "developer": "Fortescue Future Industries",
+      "details": "A consortium broke ground on a $1.1B project expected to power over 1 million homes once operational by 2032.",
+      "investmentUSD": 5169675781,
+      "capacityGW": 1.3,
+      "expectedOperational": 2030
+    }
+  }
+]

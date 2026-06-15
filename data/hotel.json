@@ -1,0 +1,614 @@
+[
+  {
+    "hotelNews": "Hyatt announced an 6-month renovation of its flagship property, set to debut in 2029. The announcement comes as part of Hyatt's broader push into emerging tourism markets.",
+    "brand": "Hyatt",
+    "rooms": 299,
+    "id": "HTL-612794"
+  },
+  {
+    "hotelNews": "Hilton announced an 24-month renovation of its flagship property, set to complete by 2027. The announcement comes as part of Hilton's broader push into emerging tourism markets.",
+    "brand": "Hilton",
+    "rooms": 96,
+    "expectedOpening": "2028",
+    "id": "HTL-560299"
+  },
+  {
+    "hotelNews": "Marriott announced the closure of one of its properties, set to complete by 2028. The announcement comes as part of Marriott's broader push into luxury conference business.",
+    "brand": "Marriott",
+    "expectedOpening": "2029",
+    "id": "HTL-342103"
+  },
+  {
+    "hotelNews": "Four Seasons announced plans to open its first property in UK, set to debut in 2030. The announcement comes as part of Four Seasons's broader push into luxury conference business.",
+    "brand": "Four Seasons",
+    "rooms": 250,
+    "id": "HTL-604140"
+  },
+  {
+    "hotelNews": "Four Seasons announced a new loyalty program partnership, set to begin next quarter. The announcement comes as part of Four Seasons's broader push into emerging tourism markets.",
+    "brand": "Four Seasons",
+    "rooms": 342,
+    "expectedOpening": "2029",
+    "id": "HTL-183331"
+  },
+  {
+    "hotelNews": "Marriott announced plans to open its first property in Australia, set to debut in 2029. The announcement comes as part of Marriott's broader push into sustainable hospitality.",
+    "brand": "Marriott",
+    "expectedOpening": "2027",
+    "id": "HTL-499726"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced the closure of one of its properties, set to begin next quarter. The announcement comes as part of Ritz-Carlton's broader push into emerging tourism markets.",
+    "brand": "Ritz-Carlton",
+    "rooms": 125,
+    "expectedOpening": "2028",
+    "id": "HTL-884693"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced a new loyalty program partnership, set to begin next quarter. The announcement comes as part of Ritz-Carlton's broader push into luxury conference business.",
+    "brand": "Ritz-Carlton",
+    "expectedOpening": "2028",
+    "id": "HTL-889640"
+  },
+  {
+    "hotelNews": "Marriott announced the closure of one of its properties, set to debut in 2027. The announcement comes as part of Marriott's broader push into emerging tourism markets.",
+    "brand": "Marriott",
+    "id": "HTL-430050"
+  },
+  {
+    "hotelNews": "Marriott announced a new loyalty program partnership, set to debut in 2030. The announcement comes as part of Marriott's broader push into emerging tourism markets.",
+    "brand": "Marriott",
+    "expectedOpening": "2027",
+    "id": "HTL-533756"
+  },
+  {
+    "hotelNews": "InterContinental announced the closure of one of its properties, set to complete by 2027. The announcement comes as part of InterContinental's broader push into luxury conference business.",
+    "brand": "InterContinental",
+    "rooms": 380,
+    "id": "HTL-824005"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced an 20-month renovation of its flagship property, set to debut in 2030. The announcement comes as part of Ritz-Carlton's broader push into sustainable hospitality.",
+    "brand": "Ritz-Carlton",
+    "id": "HTL-440623"
+  },
+  {
+    "hotelNews": "InterContinental announced plans to open its first property in France, set to debut in 2028. The announcement comes as part of InterContinental's broader push into sustainable hospitality.",
+    "brand": "InterContinental",
+    "rooms": 389,
+    "id": "HTL-478233"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced plans to open its first property in Japan, set to complete by 2028. The announcement comes as part of Ritz-Carlton's broader push into luxury conference business.",
+    "brand": "Ritz-Carlton",
+    "rooms": 89,
+    "id": "HTL-297991"
+  },
+  {
+    "hotelNews": "InterContinental announced plans to open its first property in Australia, set to begin next quarter. The announcement comes as part of InterContinental's broader push into emerging tourism markets.",
+    "brand": "InterContinental",
+    "id": "HTL-704400"
+  },
+  {
+    "hotelNews": "Marriott announced a new loyalty program partnership, set to begin next quarter. The announcement comes as part of Marriott's broader push into luxury conference business.",
+    "brand": "Marriott",
+    "expectedOpening": "2030",
+    "id": "HTL-445299"
+  },
+  {
+    "hotelNews": "Marriott announced the closure of one of its properties, set to debut in 2029. The announcement comes as part of Marriott's broader push into luxury conference business.",
+    "brand": "Marriott",
+    "rooms": 255,
+    "id": "HTL-217698"
+  },
+  {
+    "hotelNews": "Four Seasons announced the closure of one of its properties, set to begin next quarter. The announcement comes as part of Four Seasons's broader push into luxury conference business.",
+    "brand": "Four Seasons",
+    "id": "HTL-434416"
+  },
+  {
+    "hotelNews": "Hyatt announced a new loyalty program partnership, set to complete by 2028. The announcement comes as part of Hyatt's broader push into emerging tourism markets.",
+    "brand": "Hyatt",
+    "rooms": 362,
+    "expectedOpening": "2028",
+    "id": "HTL-867854"
+  },
+  {
+    "hotelNews": "Hyatt announced plans to open its first property in South Korea, set to debut in 2027. The announcement comes as part of Hyatt's broader push into luxury conference business.",
+    "brand": "Hyatt",
+    "rooms": 86,
+    "expectedOpening": "2027",
+    "id": "HTL-846693"
+  },
+  {
+    "hotelNews": "Hyatt announced the closure of one of its properties, set to complete by 2027. The announcement comes as part of Hyatt's broader push into sustainable hospitality.",
+    "brand": "Hyatt",
+    "rooms": 202,
+    "id": "HTL-915987"
+  },
+  {
+    "hotelNews": "Hyatt announced a new loyalty program partnership, set to begin next quarter. The announcement comes as part of Hyatt's broader push into emerging tourism markets.",
+    "brand": "Hyatt",
+    "expectedOpening": "2028",
+    "id": "HTL-467635"
+  },
+  {
+    "hotelNews": "Hilton announced an 12-month renovation of its flagship property, set to complete by 2027. The announcement comes as part of Hilton's broader push into sustainable hospitality.",
+    "brand": "Hilton",
+    "id": "HTL-701650"
+  },
+  {
+    "hotelNews": "Hyatt announced plans to open its first property in UK, set to begin next quarter. The announcement comes as part of Hyatt's broader push into luxury conference business.",
+    "brand": "Hyatt",
+    "expectedOpening": "2030",
+    "id": "HTL-186809"
+  },
+  {
+    "hotelNews": "Marriott announced an 23-month renovation of its flagship property, set to begin next quarter. The announcement comes as part of Marriott's broader push into emerging tourism markets.",
+    "brand": "Marriott",
+    "expectedOpening": "2029",
+    "id": "HTL-856582"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced plans to open its first property in Australia, set to debut in 2027. The announcement comes as part of Ritz-Carlton's broader push into emerging tourism markets.",
+    "brand": "Ritz-Carlton",
+    "expectedOpening": "2029",
+    "id": "HTL-847177"
+  },
+  {
+    "hotelNews": "InterContinental announced an 9-month renovation of its flagship property, set to begin next quarter. The announcement comes as part of InterContinental's broader push into luxury conference business.",
+    "brand": "InterContinental",
+    "rooms": 235,
+    "id": "HTL-613249"
+  },
+  {
+    "hotelNews": "Hilton announced a new loyalty program partnership, set to begin next quarter. The announcement comes as part of Hilton's broader push into sustainable hospitality.",
+    "brand": "Hilton",
+    "expectedOpening": "2030",
+    "id": "HTL-159250"
+  },
+  {
+    "hotelNews": "Four Seasons announced plans to open its first property in Japan, set to debut in 2028. The announcement comes as part of Four Seasons's broader push into emerging tourism markets.",
+    "brand": "Four Seasons",
+    "expectedOpening": "2028",
+    "id": "HTL-781366"
+  },
+  {
+    "hotelNews": "InterContinental announced an 6-month renovation of its flagship property, set to begin next quarter. The announcement comes as part of InterContinental's broader push into sustainable hospitality.",
+    "brand": "InterContinental",
+    "rooms": 379,
+    "id": "HTL-531944"
+  },
+  {
+    "hotelNews": "InterContinental announced the closure of one of its properties, set to debut in 2029. The announcement comes as part of InterContinental's broader push into sustainable hospitality.",
+    "brand": "InterContinental",
+    "expectedOpening": "2029",
+    "id": "HTL-529776"
+  },
+  {
+    "hotelNews": "Marriott announced an 22-month renovation of its flagship property, set to debut in 2027. The announcement comes as part of Marriott's broader push into emerging tourism markets.",
+    "brand": "Marriott",
+    "expectedOpening": "2030",
+    "id": "HTL-893785"
+  },
+  {
+    "hotelNews": "InterContinental announced the closure of one of its properties, set to begin next quarter. The announcement comes as part of InterContinental's broader push into sustainable hospitality.",
+    "brand": "InterContinental",
+    "rooms": 111,
+    "id": "HTL-839297"
+  },
+  {
+    "hotelNews": "Four Seasons announced an 13-month renovation of its flagship property, set to complete by 2028. The announcement comes as part of Four Seasons's broader push into emerging tourism markets.",
+    "brand": "Four Seasons",
+    "expectedOpening": "2028",
+    "id": "HTL-384499"
+  },
+  {
+    "hotelNews": "Hyatt announced the closure of one of its properties, set to begin next quarter. The announcement comes as part of Hyatt's broader push into luxury conference business.",
+    "brand": "Hyatt",
+    "expectedOpening": "2029",
+    "id": "HTL-597834"
+  },
+  {
+    "hotelNews": "Marriott announced a new loyalty program partnership, set to begin next quarter. The announcement comes as part of Marriott's broader push into emerging tourism markets.",
+    "brand": "Marriott",
+    "rooms": 298,
+    "id": "HTL-194174"
+  },
+  {
+    "hotelNews": "Hyatt announced plans to open its first property in Japan, set to begin next quarter. The announcement comes as part of Hyatt's broader push into luxury conference business.",
+    "brand": "Hyatt",
+    "rooms": 324,
+    "id": "HTL-945640"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced a new loyalty program partnership, set to debut in 2028. The announcement comes as part of Ritz-Carlton's broader push into emerging tourism markets.",
+    "brand": "Ritz-Carlton",
+    "id": "HTL-336735"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced the closure of one of its properties, set to debut in 2029. The announcement comes as part of Ritz-Carlton's broader push into luxury conference business.",
+    "brand": "Ritz-Carlton",
+    "rooms": 306,
+    "id": "HTL-850515"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced plans to open its first property in Australia, set to begin next quarter. The announcement comes as part of Ritz-Carlton's broader push into emerging tourism markets.",
+    "brand": "Ritz-Carlton",
+    "rooms": 301,
+    "id": "HTL-384964"
+  },
+  {
+    "hotelNews": "Four Seasons announced a new loyalty program partnership, set to begin next quarter. The announcement comes as part of Four Seasons's broader push into sustainable hospitality.",
+    "brand": "Four Seasons",
+    "rooms": 365,
+    "expectedOpening": "2027",
+    "id": "HTL-937343"
+  },
+  {
+    "hotelNews": "Marriott announced the closure of one of its properties, set to debut in 2028. The announcement comes as part of Marriott's broader push into luxury conference business.",
+    "brand": "Marriott",
+    "rooms": 302,
+    "expectedOpening": "2029",
+    "id": "HTL-658671"
+  },
+  {
+    "hotelNews": "Marriott announced an 18-month renovation of its flagship property, set to debut in 2028. The announcement comes as part of Marriott's broader push into emerging tourism markets.",
+    "brand": "Marriott",
+    "expectedOpening": "2028",
+    "id": "HTL-707891"
+  },
+  {
+    "hotelNews": "Hilton announced an 7-month renovation of its flagship property, set to begin next quarter. The announcement comes as part of Hilton's broader push into sustainable hospitality.",
+    "brand": "Hilton",
+    "rooms": 107,
+    "expectedOpening": "2029",
+    "id": "HTL-317701"
+  },
+  {
+    "hotelNews": "Marriott announced the closure of one of its properties, set to debut in 2027. The announcement comes as part of Marriott's broader push into emerging tourism markets.",
+    "brand": "Marriott",
+    "id": "HTL-762968"
+  },
+  {
+    "hotelNews": "InterContinental announced an 22-month renovation of its flagship property, set to begin next quarter. The announcement comes as part of InterContinental's broader push into sustainable hospitality.",
+    "brand": "InterContinental",
+    "rooms": 122,
+    "id": "HTL-756342"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced an 20-month renovation of its flagship property, set to complete by 2027. The announcement comes as part of Ritz-Carlton's broader push into sustainable hospitality.",
+    "brand": "Ritz-Carlton",
+    "rooms": 400,
+    "expectedOpening": "2027",
+    "id": "HTL-541415"
+  },
+  {
+    "hotelNews": "Hyatt announced plans to open its first property in France, set to begin next quarter. The announcement comes as part of Hyatt's broader push into sustainable hospitality.",
+    "brand": "Hyatt",
+    "rooms": 262,
+    "expectedOpening": "2028",
+    "id": "HTL-613243"
+  },
+  {
+    "hotelNews": "InterContinental announced an 23-month renovation of its flagship property, set to complete by 2029. The announcement comes as part of InterContinental's broader push into emerging tourism markets.",
+    "brand": "InterContinental",
+    "rooms": 302,
+    "expectedOpening": "2029",
+    "id": "HTL-252535"
+  },
+  {
+    "hotelNews": "InterContinental announced the closure of one of its properties, set to debut in 2029. The announcement comes as part of InterContinental's broader push into luxury conference business.",
+    "brand": "InterContinental",
+    "rooms": 147,
+    "id": "HTL-699959"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced the closure of one of its properties, set to debut in 2028. The announcement comes as part of Ritz-Carlton's broader push into emerging tourism markets.",
+    "brand": "Ritz-Carlton",
+    "rooms": 270,
+    "expectedOpening": "2028",
+    "id": "HTL-634573"
+  },
+  {
+    "hotelNews": "Marriott announced a new loyalty program partnership, set to complete by 2027. The announcement comes as part of Marriott's broader push into sustainable hospitality.",
+    "brand": "Marriott",
+    "rooms": 95,
+    "expectedOpening": "2027",
+    "id": "HTL-555503"
+  },
+  {
+    "hotelNews": "InterContinental announced the closure of one of its properties, set to complete by 2028. The announcement comes as part of InterContinental's broader push into luxury conference business.",
+    "brand": "InterContinental",
+    "expectedOpening": "2030",
+    "id": "HTL-198168"
+  },
+  {
+    "hotelNews": "Marriott announced the closure of one of its properties, set to complete by 2027. The announcement comes as part of Marriott's broader push into sustainable hospitality.",
+    "brand": "Marriott",
+    "id": "HTL-101016"
+  },
+  {
+    "hotelNews": "Hilton announced an 16-month renovation of its flagship property, set to begin next quarter. The announcement comes as part of Hilton's broader push into luxury conference business.",
+    "brand": "Hilton",
+    "rooms": 166,
+    "expectedOpening": "2029",
+    "id": "HTL-896259"
+  },
+  {
+    "hotelNews": "Four Seasons announced a new loyalty program partnership, set to complete by 2029. The announcement comes as part of Four Seasons's broader push into luxury conference business.",
+    "brand": "Four Seasons",
+    "rooms": 196,
+    "id": "HTL-725448"
+  },
+  {
+    "hotelNews": "Marriott announced a new loyalty program partnership, set to begin next quarter. The announcement comes as part of Marriott's broader push into luxury conference business.",
+    "brand": "Marriott",
+    "rooms": 265,
+    "expectedOpening": "2029",
+    "id": "HTL-592757"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced an 21-month renovation of its flagship property, set to debut in 2027. The announcement comes as part of Ritz-Carlton's broader push into sustainable hospitality.",
+    "brand": "Ritz-Carlton",
+    "rooms": 126,
+    "id": "HTL-590463"
+  },
+  {
+    "hotelNews": "Hilton announced an 18-month renovation of its flagship property, set to complete by 2028. The announcement comes as part of Hilton's broader push into luxury conference business.",
+    "brand": "Hilton",
+    "rooms": 316,
+    "expectedOpening": "2028",
+    "id": "HTL-865160"
+  },
+  {
+    "hotelNews": "Hilton announced the closure of one of its properties, set to debut in 2029. The announcement comes as part of Hilton's broader push into sustainable hospitality.",
+    "brand": "Hilton",
+    "rooms": 113,
+    "expectedOpening": "2030",
+    "id": "HTL-200703"
+  },
+  {
+    "hotelNews": "Hyatt announced plans to open its first property in UK, set to complete by 2029. The announcement comes as part of Hyatt's broader push into luxury conference business.",
+    "brand": "Hyatt",
+    "id": "HTL-317970"
+  },
+  {
+    "hotelNews": "InterContinental announced a new loyalty program partnership, set to complete by 2028. The announcement comes as part of InterContinental's broader push into sustainable hospitality.",
+    "brand": "InterContinental",
+    "id": "HTL-760708"
+  },
+  {
+    "hotelNews": "Marriott announced the closure of one of its properties, set to complete by 2029. The announcement comes as part of Marriott's broader push into emerging tourism markets.",
+    "brand": "Marriott",
+    "rooms": 386,
+    "id": "HTL-406850"
+  },
+  {
+    "hotelNews": "InterContinental announced plans to open its first property in France, set to begin next quarter. The announcement comes as part of InterContinental's broader push into luxury conference business.",
+    "brand": "InterContinental",
+    "expectedOpening": "2030",
+    "id": "HTL-702562"
+  },
+  {
+    "hotelNews": "Marriott announced an 21-month renovation of its flagship property, set to begin next quarter. The announcement comes as part of Marriott's broader push into sustainable hospitality.",
+    "brand": "Marriott",
+    "expectedOpening": "2029",
+    "id": "HTL-700414"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced the closure of one of its properties, set to debut in 2030. The announcement comes as part of Ritz-Carlton's broader push into sustainable hospitality.",
+    "brand": "Ritz-Carlton",
+    "rooms": 177,
+    "id": "HTL-564039"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced an 22-month renovation of its flagship property, set to debut in 2030. The announcement comes as part of Ritz-Carlton's broader push into luxury conference business.",
+    "brand": "Ritz-Carlton",
+    "rooms": 261,
+    "id": "HTL-749036"
+  },
+  {
+    "hotelNews": "Hilton announced the closure of one of its properties, set to begin next quarter. The announcement comes as part of Hilton's broader push into emerging tourism markets.",
+    "brand": "Hilton",
+    "rooms": 156,
+    "expectedOpening": "2030",
+    "id": "HTL-941183"
+  },
+  {
+    "hotelNews": "Hyatt announced a new loyalty program partnership, set to debut in 2028. The announcement comes as part of Hyatt's broader push into luxury conference business.",
+    "brand": "Hyatt",
+    "rooms": 208,
+    "expectedOpening": "2029",
+    "id": "HTL-217543"
+  },
+  {
+    "hotelNews": "Hilton announced the closure of one of its properties, set to complete by 2027. The announcement comes as part of Hilton's broader push into luxury conference business.",
+    "brand": "Hilton",
+    "rooms": 112,
+    "expectedOpening": "2027",
+    "id": "HTL-425416"
+  },
+  {
+    "hotelNews": "Four Seasons announced the closure of one of its properties, set to begin next quarter. The announcement comes as part of Four Seasons's broader push into sustainable hospitality.",
+    "brand": "Four Seasons",
+    "rooms": 110,
+    "expectedOpening": "2030",
+    "id": "HTL-389621"
+  },
+  {
+    "hotelNews": "Four Seasons announced plans to open its first property in Canada, set to debut in 2027. The announcement comes as part of Four Seasons's broader push into emerging tourism markets.",
+    "brand": "Four Seasons",
+    "rooms": 170,
+    "expectedOpening": "2029",
+    "id": "HTL-891212"
+  },
+  {
+    "hotelNews": "Hilton announced the closure of one of its properties, set to complete by 2028. The announcement comes as part of Hilton's broader push into luxury conference business.",
+    "brand": "Hilton",
+    "id": "HTL-769862"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced plans to open its first property in USA, set to complete by 2029. The announcement comes as part of Ritz-Carlton's broader push into emerging tourism markets.",
+    "brand": "Ritz-Carlton",
+    "rooms": 190,
+    "id": "HTL-536190"
+  },
+  {
+    "hotelNews": "InterContinental announced plans to open its first property in Mexico, set to complete by 2027. The announcement comes as part of InterContinental's broader push into luxury conference business.",
+    "brand": "InterContinental",
+    "expectedOpening": "2027",
+    "id": "HTL-455190"
+  },
+  {
+    "hotelNews": "Four Seasons announced plans to open its first property in Brazil, set to debut in 2027. The announcement comes as part of Four Seasons's broader push into emerging tourism markets.",
+    "brand": "Four Seasons",
+    "expectedOpening": "2030",
+    "id": "HTL-668304"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced plans to open its first property in Nigeria, set to complete by 2029. The announcement comes as part of Ritz-Carlton's broader push into emerging tourism markets.",
+    "brand": "Ritz-Carlton",
+    "rooms": 386,
+    "expectedOpening": "2027",
+    "id": "HTL-520659"
+  },
+  {
+    "hotelNews": "InterContinental announced plans to open its first property in Mexico, set to debut in 2029. The announcement comes as part of InterContinental's broader push into sustainable hospitality.",
+    "brand": "InterContinental",
+    "id": "HTL-704386"
+  },
+  {
+    "hotelNews": "Four Seasons announced plans to open its first property in Japan, set to begin next quarter. The announcement comes as part of Four Seasons's broader push into emerging tourism markets.",
+    "brand": "Four Seasons",
+    "rooms": 327,
+    "id": "HTL-739966"
+  },
+  {
+    "hotelNews": "Hilton announced an 12-month renovation of its flagship property, set to begin next quarter. The announcement comes as part of Hilton's broader push into sustainable hospitality.",
+    "brand": "Hilton",
+    "expectedOpening": "2027",
+    "id": "HTL-719699"
+  },
+  {
+    "hotelNews": "Hilton announced plans to open its first property in Brazil, set to complete by 2028. The announcement comes as part of Hilton's broader push into luxury conference business.",
+    "brand": "Hilton",
+    "id": "HTL-909153"
+  },
+  {
+    "hotelNews": "Marriott announced an 7-month renovation of its flagship property, set to debut in 2030. The announcement comes as part of Marriott's broader push into luxury conference business.",
+    "brand": "Marriott",
+    "rooms": 333,
+    "expectedOpening": "2029",
+    "id": "HTL-851145"
+  },
+  {
+    "hotelNews": "Four Seasons announced plans to open its first property in India, set to debut in 2030. The announcement comes as part of Four Seasons's broader push into emerging tourism markets.",
+    "brand": "Four Seasons",
+    "id": "HTL-781224"
+  },
+  {
+    "hotelNews": "Hilton announced a new loyalty program partnership, set to begin next quarter. The announcement comes as part of Hilton's broader push into luxury conference business.",
+    "brand": "Hilton",
+    "rooms": 127,
+    "id": "HTL-150401"
+  },
+  {
+    "hotelNews": "InterContinental announced plans to open its first property in UK, set to complete by 2029. The announcement comes as part of InterContinental's broader push into emerging tourism markets.",
+    "brand": "InterContinental",
+    "expectedOpening": "2028",
+    "id": "HTL-290955"
+  },
+  {
+    "hotelNews": "Marriott announced the closure of one of its properties, set to begin next quarter. The announcement comes as part of Marriott's broader push into emerging tourism markets.",
+    "brand": "Marriott",
+    "rooms": 193,
+    "id": "HTL-457400"
+  },
+  {
+    "hotelNews": "Hyatt announced plans to open its first property in Canada, set to complete by 2029. The announcement comes as part of Hyatt's broader push into luxury conference business.",
+    "brand": "Hyatt",
+    "rooms": 135,
+    "id": "HTL-150753"
+  },
+  {
+    "hotelNews": "Marriott announced a new loyalty program partnership, set to debut in 2028. The announcement comes as part of Marriott's broader push into emerging tourism markets.",
+    "brand": "Marriott",
+    "expectedOpening": "2030",
+    "id": "HTL-228397"
+  },
+  {
+    "hotelNews": "Four Seasons announced plans to open its first property in India, set to complete by 2028. The announcement comes as part of Four Seasons's broader push into luxury conference business.",
+    "brand": "Four Seasons",
+    "id": "HTL-623829"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced an 7-month renovation of its flagship property, set to complete by 2028. The announcement comes as part of Ritz-Carlton's broader push into luxury conference business.",
+    "brand": "Ritz-Carlton",
+    "rooms": 214,
+    "expectedOpening": "2029",
+    "id": "HTL-523561"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced plans to open its first property in South Korea, set to complete by 2027. The announcement comes as part of Ritz-Carlton's broader push into luxury conference business.",
+    "brand": "Ritz-Carlton",
+    "rooms": 214,
+    "id": "HTL-331146"
+  },
+  {
+    "hotelNews": "InterContinental announced a new loyalty program partnership, set to begin next quarter. The announcement comes as part of InterContinental's broader push into emerging tourism markets.",
+    "brand": "InterContinental",
+    "expectedOpening": "2027",
+    "id": "HTL-797466"
+  },
+  {
+    "hotelNews": "Hyatt announced a new loyalty program partnership, set to complete by 2028. The announcement comes as part of Hyatt's broader push into luxury conference business.",
+    "brand": "Hyatt",
+    "rooms": 300,
+    "id": "HTL-757562"
+  },
+  {
+    "hotelNews": "Hyatt announced the closure of one of its properties, set to debut in 2030. The announcement comes as part of Hyatt's broader push into sustainable hospitality.",
+    "brand": "Hyatt",
+    "rooms": 256,
+    "expectedOpening": "2027",
+    "id": "HTL-998294"
+  },
+  {
+    "hotelNews": "Marriott announced the closure of one of its properties, set to begin next quarter. The announcement comes as part of Marriott's broader push into sustainable hospitality.",
+    "brand": "Marriott",
+    "id": "HTL-115019"
+  },
+  {
+    "hotelNews": "Hilton announced an 18-month renovation of its flagship property, set to debut in 2030. The announcement comes as part of Hilton's broader push into emerging tourism markets.",
+    "brand": "Hilton",
+    "rooms": 279,
+    "expectedOpening": "2030",
+    "id": "HTL-905299"
+  },
+  {
+    "hotelNews": "Hilton announced an 22-month renovation of its flagship property, set to complete by 2028. The announcement comes as part of Hilton's broader push into sustainable hospitality.",
+    "brand": "Hilton",
+    "rooms": 291,
+    "expectedOpening": "2027",
+    "id": "HTL-487530"
+  },
+  {
+    "hotelNews": "Four Seasons announced the closure of one of its properties, set to debut in 2029. The announcement comes as part of Four Seasons's broader push into emerging tourism markets.",
+    "brand": "Four Seasons",
+    "id": "HTL-316302"
+  },
+  {
+    "hotelNews": "Ritz-Carlton announced a new loyalty program partnership, set to debut in 2028. The announcement comes as part of Ritz-Carlton's broader push into emerging tourism markets.",
+    "brand": "Ritz-Carlton",
+    "rooms": 254,
+    "id": "HTL-100721"
+  },
+  {
+    "hotelNews": "Hyatt announced a new loyalty program partnership, set to begin next quarter. The announcement comes as part of Hyatt's broader push into emerging tourism markets.",
+    "brand": "Hyatt",
+    "rooms": 135,
+    "expectedOpening": "2027",
+    "id": "HTL-257494"
+  }
+]

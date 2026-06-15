@@ -1,0 +1,893 @@
+[
+  {
+    "foodReport": "Global coffee prices hit a 4-year high as adverse weather in Brazil reduced yields by an estimated 18%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2025-09-26T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "General Mills",
+      "headline": "General Mills Recalls Canned Soup Products Over Mislabeling",
+      "details": "General Mills has issued a voluntary recall of select products sold in the US and Canada due to possible listeria contamination. No illnesses have been reported.",
+      "recallDate": "2025-11-21",
+      "affectedMarkets": [
+        "FR",
+        "US",
+        "CA"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global wheat prices hit a 2-year high as adverse weather in Brazil reduced yields by an estimated 9%. Major producers including JDE Peet's have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "JDE Peet's"
+    ],
+    "ts": "2025-08-19T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "General Mills",
+      "headline": "General Mills Recalls Packaged Salad Products Over Mislabeling",
+      "details": "General Mills has issued a voluntary recall of select products sold in the US and Canada due to possible listeria contamination. No illnesses have been reported.",
+      "recallDate": "2026-07-01",
+      "affectedMarkets": [
+        "DE"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 8-year high as adverse weather in Brazil reduced yields by an estimated 19%. Major producers including Nestle have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "Nestle"
+    ],
+    "ts": "2026-08-21T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 11-year high as adverse weather in West Africa reduced yields by an estimated 10%. Major producers including PepsiCo have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "PepsiCo"
+    ],
+    "ts": "2025-07-10T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 8-year high as adverse weather in West Africa reduced yields by an estimated 13%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2025-11-05T00:00:00Z"
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 14-year high as adverse weather in Argentina reduced yields by an estimated 22%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2026-03-22T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Tyson Foods",
+      "headline": "Tyson Foods Recalls Frozen Pizza Products Over Undeclared Allergen",
+      "details": "Tyson Foods has issued a voluntary recall of select products sold in Europe due to undeclared milk allergens. No illnesses have been reported.",
+      "recallDate": "2025-02-17",
+      "affectedMarkets": [
+        "UK",
+        "US"
+      ]
+    }
+  },
+  {
+    "foodIndustry": {
+      "company": "Unilever",
+      "headline": "Unilever Recalls Canned Soup Products Over Possible Contamination",
+      "details": "Unilever has issued a voluntary recall of select products sold in the US and Canada due to possible listeria contamination. Several illnesses are under investigation.",
+      "recallDate": "2026-12-21",
+      "affectedMarkets": [
+        "FR",
+        "US"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 14-year high as adverse weather in Argentina reduced yields by an estimated 21%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2026-05-06T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Kraft Heinz",
+      "headline": "Kraft Heinz Recalls Snack Bars Products Over Mislabeling",
+      "details": "Kraft Heinz has issued a voluntary recall of select products sold in the US and Canada due to incorrect labeling. No illnesses have been reported.",
+      "recallDate": "2025-01-17",
+      "affectedMarkets": [
+        "UK",
+        "DE",
+        "US"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global coffee prices hit a 8-year high as adverse weather in Brazil reduced yields by an estimated 17%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2026-02-09T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Kraft Heinz",
+      "headline": "Kraft Heinz Recalls Packaged Salad Products Over Undeclared Allergen",
+      "details": "Kraft Heinz has issued a voluntary recall of select products sold in Europe due to incorrect labeling. Several illnesses are under investigation.",
+      "recallDate": "2025-03-16",
+      "affectedMarkets": [
+        "US",
+        "CA",
+        "UK"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global beef prices hit a 11-year high as adverse weather in Argentina reduced yields by an estimated 19%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2025-08-21T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 5-year high as adverse weather in West Africa reduced yields by an estimated 20%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2026-08-16T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 3-year high as adverse weather in Brazil reduced yields by an estimated 13%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2026-04-08T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 3-year high as adverse weather in Vietnam reduced yields by an estimated 20%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2026-11-23T00:00:00Z"
+  },
+  {
+    "foodReport": "Global sugar prices hit a 2-year high as adverse weather in Brazil reduced yields by an estimated 21%. Major producers including JDE Peet's have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "JDE Peet's"
+    ],
+    "ts": "2026-03-12T00:00:00Z"
+  },
+  {
+    "foodReport": "Global sugar prices hit a 12-year high as adverse weather in Argentina reduced yields by an estimated 18%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2025-04-17T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Kraft Heinz",
+      "headline": "Kraft Heinz Recalls Snack Bars Products Over Mislabeling",
+      "details": "Kraft Heinz has issued a voluntary recall of select products sold in Europe due to incorrect labeling. No illnesses have been reported.",
+      "recallDate": "2025-07-30",
+      "affectedMarkets": [
+        "US"
+      ]
+    }
+  },
+  {
+    "foodIndustry": {
+      "company": "PepsiCo",
+      "headline": "PepsiCo Recalls Frozen Pizza Products Over Possible Contamination",
+      "details": "PepsiCo has issued a voluntary recall of select products sold in Europe due to undeclared milk allergens. No illnesses have been reported.",
+      "recallDate": "2026-06-05",
+      "affectedMarkets": [
+        "CA",
+        "FR",
+        "UK"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global beef prices hit a 4-year high as adverse weather in Argentina reduced yields by an estimated 12%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2025-06-25T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Nestle",
+      "headline": "Nestle Recalls Canned Soup Products Over Mislabeling",
+      "details": "Nestle has issued a voluntary recall of select products sold in multiple countries due to incorrect labeling. No illnesses have been reported.",
+      "recallDate": "2025-03-27",
+      "affectedMarkets": [
+        "DE"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global sugar prices hit a 7-year high as adverse weather in West Africa reduced yields by an estimated 22%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2025-12-24T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 9-year high as adverse weather in Brazil reduced yields by an estimated 5%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2025-03-07T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 10-year high as adverse weather in West Africa reduced yields by an estimated 9%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2026-07-12T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 8-year high as adverse weather in Brazil reduced yields by an estimated 20%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2026-09-20T00:00:00Z"
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 12-year high as adverse weather in Argentina reduced yields by an estimated 15%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2025-03-09T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 7-year high as adverse weather in West Africa reduced yields by an estimated 7%. Major producers including PepsiCo have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "PepsiCo"
+    ],
+    "ts": "2026-12-02T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Nestle",
+      "headline": "Nestle Recalls Snack Bars Products Over Undeclared Allergen",
+      "details": "Nestle has issued a voluntary recall of select products sold in the US and Canada due to incorrect labeling. No illnesses have been reported.",
+      "recallDate": "2026-09-26",
+      "affectedMarkets": [
+        "FR",
+        "UK"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global sugar prices hit a 4-year high as adverse weather in Brazil reduced yields by an estimated 6%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2025-01-14T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 9-year high as adverse weather in Brazil reduced yields by an estimated 9%. Major producers including JDE Peet's have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "JDE Peet's"
+    ],
+    "ts": "2025-09-04T00:00:00Z"
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 13-year high as adverse weather in Brazil reduced yields by an estimated 5%. Major producers including Nestle have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "Nestle"
+    ],
+    "ts": "2026-12-24T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 12-year high as adverse weather in Brazil reduced yields by an estimated 25%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2025-10-09T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 14-year high as adverse weather in Brazil reduced yields by an estimated 23%. Major producers including JDE Peet's have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "JDE Peet's"
+    ],
+    "ts": "2025-04-28T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 4-year high as adverse weather in Vietnam reduced yields by an estimated 24%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2025-04-25T00:00:00Z"
+  },
+  {
+    "foodReport": "Global sugar prices hit a 5-year high as adverse weather in Vietnam reduced yields by an estimated 18%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2026-03-13T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 9-year high as adverse weather in West Africa reduced yields by an estimated 5%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2025-09-12T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 6-year high as adverse weather in West Africa reduced yields by an estimated 13%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2025-09-16T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Nestle",
+      "headline": "Nestle Recalls Canned Soup Products Over Undeclared Allergen",
+      "details": "Nestle has issued a voluntary recall of select products sold in Europe due to possible listeria contamination. Several illnesses are under investigation.",
+      "recallDate": "2026-08-18",
+      "affectedMarkets": [
+        "US",
+        "FR"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global wheat prices hit a 10-year high as adverse weather in Vietnam reduced yields by an estimated 8%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2025-12-04T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "JDE Peet's",
+      "headline": "JDE Peet's Recalls Canned Soup Products Over Possible Contamination",
+      "details": "JDE Peet's has issued a voluntary recall of select products sold in the US and Canada due to incorrect labeling. Several illnesses are under investigation.",
+      "recallDate": "2026-12-11",
+      "affectedMarkets": [
+        "FR"
+      ]
+    }
+  },
+  {
+    "foodIndustry": {
+      "company": "PepsiCo",
+      "headline": "PepsiCo Recalls Packaged Salad Products Over Possible Contamination",
+      "details": "PepsiCo has issued a voluntary recall of select products sold in the US and Canada due to undeclared milk allergens. Several illnesses are under investigation.",
+      "recallDate": "2025-01-07",
+      "affectedMarkets": [
+        "US",
+        "DE"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 3-year high as adverse weather in West Africa reduced yields by an estimated 10%. Major producers including Nestle have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "Nestle"
+    ],
+    "ts": "2026-12-27T00:00:00Z"
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 13-year high as adverse weather in Brazil reduced yields by an estimated 10%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2025-05-17T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Unilever",
+      "headline": "Unilever Recalls Packaged Salad Products Over Possible Contamination",
+      "details": "Unilever has issued a voluntary recall of select products sold in multiple countries due to possible listeria contamination. Several illnesses are under investigation.",
+      "recallDate": "2025-08-29",
+      "affectedMarkets": [
+        "UK",
+        "US"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global sugar prices hit a 4-year high as adverse weather in West Africa reduced yields by an estimated 11%. Major producers including JDE Peet's have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "JDE Peet's"
+    ],
+    "ts": "2026-09-03T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 3-year high as adverse weather in Vietnam reduced yields by an estimated 15%. Major producers including Nestle have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "Nestle"
+    ],
+    "ts": "2025-06-12T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 12-year high as adverse weather in Argentina reduced yields by an estimated 10%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2026-04-20T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 10-year high as adverse weather in Brazil reduced yields by an estimated 17%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2025-02-11T00:00:00Z"
+  },
+  {
+    "foodReport": "Global sugar prices hit a 6-year high as adverse weather in Vietnam reduced yields by an estimated 12%. Major producers including Nestle have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "Nestle"
+    ],
+    "ts": "2025-01-21T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 14-year high as adverse weather in Vietnam reduced yields by an estimated 23%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2026-04-28T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Tyson Foods",
+      "headline": "Tyson Foods Recalls Canned Soup Products Over Undeclared Allergen",
+      "details": "Tyson Foods has issued a voluntary recall of select products sold in Europe due to undeclared milk allergens. No illnesses have been reported.",
+      "recallDate": "2026-09-16",
+      "affectedMarkets": [
+        "UK"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global wheat prices hit a 12-year high as adverse weather in West Africa reduced yields by an estimated 24%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2025-07-05T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Unilever",
+      "headline": "Unilever Recalls Snack Bars Products Over Mislabeling",
+      "details": "Unilever has issued a voluntary recall of select products sold in Europe due to possible listeria contamination. Several illnesses are under investigation.",
+      "recallDate": "2026-04-01",
+      "affectedMarkets": [
+        "FR",
+        "US"
+      ]
+    }
+  },
+  {
+    "foodIndustry": {
+      "company": "General Mills",
+      "headline": "General Mills Recalls Packaged Salad Products Over Possible Contamination",
+      "details": "General Mills has issued a voluntary recall of select products sold in multiple countries due to incorrect labeling. No illnesses have been reported.",
+      "recallDate": "2025-01-19",
+      "affectedMarkets": [
+        "UK",
+        "FR",
+        "CA"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global sugar prices hit a 15-year high as adverse weather in West Africa reduced yields by an estimated 15%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2026-12-01T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Nestle",
+      "headline": "Nestle Recalls Canned Soup Products Over Undeclared Allergen",
+      "details": "Nestle has issued a voluntary recall of select products sold in multiple countries due to incorrect labeling. Several illnesses are under investigation.",
+      "recallDate": "2026-06-28",
+      "affectedMarkets": [
+        "DE",
+        "US",
+        "FR"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 4-year high as adverse weather in Vietnam reduced yields by an estimated 11%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2025-07-26T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 11-year high as adverse weather in Argentina reduced yields by an estimated 6%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2025-01-08T00:00:00Z"
+  },
+  {
+    "foodReport": "Global sugar prices hit a 8-year high as adverse weather in Vietnam reduced yields by an estimated 9%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2026-11-19T00:00:00Z"
+  },
+  {
+    "foodReport": "Global sugar prices hit a 6-year high as adverse weather in Argentina reduced yields by an estimated 8%. Major producers including Nestle have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "Nestle"
+    ],
+    "ts": "2025-04-30T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 11-year high as adverse weather in Argentina reduced yields by an estimated 23%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2026-09-01T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 12-year high as adverse weather in West Africa reduced yields by an estimated 17%. Major producers including JDE Peet's have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "JDE Peet's"
+    ],
+    "ts": "2025-02-19T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 12-year high as adverse weather in Argentina reduced yields by an estimated 22%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2026-06-16T00:00:00Z"
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 10-year high as adverse weather in West Africa reduced yields by an estimated 25%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2026-07-29T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 10-year high as adverse weather in West Africa reduced yields by an estimated 12%. Major producers including PepsiCo have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "PepsiCo"
+    ],
+    "ts": "2026-08-13T00:00:00Z"
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 2-year high as adverse weather in Vietnam reduced yields by an estimated 25%. Major producers including JDE Peet's have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "JDE Peet's"
+    ],
+    "ts": "2025-01-05T00:00:00Z"
+  },
+  {
+    "foodReport": "Global sugar prices hit a 11-year high as adverse weather in West Africa reduced yields by an estimated 24%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2026-08-20T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 7-year high as adverse weather in Argentina reduced yields by an estimated 25%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2026-11-07T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 6-year high as adverse weather in Vietnam reduced yields by an estimated 6%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2026-04-08T00:00:00Z"
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 13-year high as adverse weather in Argentina reduced yields by an estimated 9%. Major producers including PepsiCo have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "PepsiCo"
+    ],
+    "ts": "2026-01-30T00:00:00Z"
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 6-year high as adverse weather in Argentina reduced yields by an estimated 16%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2026-08-05T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "General Mills",
+      "headline": "General Mills Recalls Canned Soup Products Over Undeclared Allergen",
+      "details": "General Mills has issued a voluntary recall of select products sold in multiple countries due to possible listeria contamination. No illnesses have been reported.",
+      "recallDate": "2025-12-16",
+      "affectedMarkets": [
+        "FR",
+        "CA",
+        "UK"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global beef prices hit a 13-year high as adverse weather in Vietnam reduced yields by an estimated 19%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2026-09-13T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 15-year high as adverse weather in West Africa reduced yields by an estimated 19%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2026-06-04T00:00:00Z"
+  },
+  {
+    "foodReport": "Global sugar prices hit a 7-year high as adverse weather in Argentina reduced yields by an estimated 22%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2025-03-15T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 6-year high as adverse weather in Brazil reduced yields by an estimated 14%. Major producers including JDE Peet's have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "JDE Peet's"
+    ],
+    "ts": "2026-11-25T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "JDE Peet's",
+      "headline": "JDE Peet's Recalls Packaged Salad Products Over Undeclared Allergen",
+      "details": "JDE Peet's has issued a voluntary recall of select products sold in Europe due to incorrect labeling. No illnesses have been reported.",
+      "recallDate": "2026-12-05",
+      "affectedMarkets": [
+        "DE",
+        "FR"
+      ]
+    }
+  },
+  {
+    "foodIndustry": {
+      "company": "General Mills",
+      "headline": "General Mills Recalls Packaged Salad Products Over Possible Contamination",
+      "details": "General Mills has issued a voluntary recall of select products sold in multiple countries due to undeclared milk allergens. No illnesses have been reported.",
+      "recallDate": "2026-05-19",
+      "affectedMarkets": [
+        "FR",
+        "CA",
+        "DE"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global cocoa prices hit a 5-year high as adverse weather in West Africa reduced yields by an estimated 14%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Cocoa",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2025-01-14T00:00:00Z"
+  },
+  {
+    "foodReport": "Global sugar prices hit a 11-year high as adverse weather in West Africa reduced yields by an estimated 9%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2026-07-22T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 13-year high as adverse weather in Brazil reduced yields by an estimated 12%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2025-03-31T00:00:00Z"
+  },
+  {
+    "foodReport": "Global sugar prices hit a 7-year high as adverse weather in Brazil reduced yields by an estimated 10%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2026-04-15T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 14-year high as adverse weather in Vietnam reduced yields by an estimated 14%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2026-10-01T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 11-year high as adverse weather in Vietnam reduced yields by an estimated 11%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2025-05-24T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 9-year high as adverse weather in Argentina reduced yields by an estimated 7%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2025-10-27T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 7-year high as adverse weather in Vietnam reduced yields by an estimated 23%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2025-09-06T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 7-year high as adverse weather in Argentina reduced yields by an estimated 6%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2025-06-02T00:00:00Z"
+  },
+  {
+    "foodIndustry": {
+      "company": "Nestle",
+      "headline": "Nestle Recalls Canned Soup Products Over Undeclared Allergen",
+      "details": "Nestle has issued a voluntary recall of select products sold in Europe due to possible listeria contamination. No illnesses have been reported.",
+      "recallDate": "2025-07-19",
+      "affectedMarkets": [
+        "UK",
+        "FR"
+      ]
+    }
+  },
+  {
+    "foodReport": "Global wheat prices hit a 14-year high as adverse weather in Argentina reduced yields by an estimated 17%. Major producers including PepsiCo have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "PepsiCo"
+    ],
+    "ts": "2025-04-24T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 11-year high as adverse weather in Brazil reduced yields by an estimated 24%. Major producers including Nestle have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Nestle"
+    ],
+    "ts": "2025-04-06T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 15-year high as adverse weather in Argentina reduced yields by an estimated 15%. Major producers including JDE Peet's have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "JDE Peet's"
+    ],
+    "ts": "2025-01-31T00:00:00Z"
+  },
+  {
+    "foodReport": "Global sugar prices hit a 3-year high as adverse weather in Brazil reduced yields by an estimated 10%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Sugar",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2025-06-03T00:00:00Z"
+  },
+  {
+    "foodReport": "Global coffee prices hit a 7-year high as adverse weather in Argentina reduced yields by an estimated 14%. Major producers including General Mills have signaled upcoming price changes for consumers.",
+    "commodity": "Coffee",
+    "affectedCompanies": [
+      "General Mills"
+    ],
+    "ts": "2025-10-18T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 5-year high as adverse weather in Vietnam reduced yields by an estimated 13%. Major producers including PepsiCo have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "PepsiCo"
+    ],
+    "ts": "2026-01-15T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 11-year high as adverse weather in West Africa reduced yields by an estimated 6%. Major producers including Unilever have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "Unilever"
+    ],
+    "ts": "2025-05-10T00:00:00Z"
+  },
+  {
+    "foodReport": "Global wheat prices hit a 8-year high as adverse weather in Vietnam reduced yields by an estimated 20%. Major producers including Kraft Heinz have signaled upcoming price changes for consumers.",
+    "commodity": "Wheat",
+    "affectedCompanies": [
+      "Kraft Heinz"
+    ],
+    "ts": "2026-05-26T00:00:00Z"
+  },
+  {
+    "foodReport": "Global beef prices hit a 11-year high as adverse weather in West Africa reduced yields by an estimated 11%. Major producers including Tyson Foods have signaled upcoming price changes for consumers.",
+    "commodity": "Beef",
+    "affectedCompanies": [
+      "Tyson Foods"
+    ],
+    "ts": "2025-08-26T00:00:00Z"
+  }
+]

@@ -1,0 +1,1102 @@
+[
+  {
+    "transferConfirmed": {
+      "league": "Bundesliga",
+      "player": "Marcus Webb",
+      "fromClub": "Real Madrid",
+      "toClub": "PSG",
+      "feeGBP": 101754978,
+      "contractYears": 5,
+      "announcement": "PSG have officially confirmed the signing of Marcus Webb from Real Madrid. The player has signed a 4-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2026-08-24"
+    }
+  },
+  {
+    "transferRumor": "Liverpool are reportedly considering a move for Anh Tran from Manchester City, according to The Athletic. The fee is rumored to be around \u20ac22M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester City",
+      "Liverpool"
+    ],
+    "playerName": "Anh Tran",
+    "credibility": "Tier 1 source",
+    "reportedAt": "April 29, 2026"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Bundesliga",
+      "player": "Tom Reilly",
+      "fromClub": "Manchester City",
+      "toClub": "Chelsea",
+      "feeGBP": 52899710,
+      "contractYears": 5,
+      "announcement": "Chelsea have officially confirmed the signing of Tom Reilly from Manchester City. The player has signed a 3-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2026-05-20"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Novak Djokovic",
+      "fromClub": "Manchester City",
+      "toClub": "Liverpool",
+      "feeGBP": 18850251,
+      "contractYears": 6,
+      "announcement": "Liverpool have officially confirmed the signing of Novak Djokovic from Manchester City. The player has signed a 3-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-02-25"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Casemiro",
+      "fromClub": "Real Madrid",
+      "toClub": "Manchester City",
+      "feeGBP": 18772773,
+      "contractYears": 6,
+      "announcement": "Manchester City have officially confirmed the signing of Casemiro from Real Madrid. The player has signed a 5-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-08-15"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Bundesliga",
+      "player": "Devon Blake",
+      "fromClub": "Manchester City",
+      "toClub": "Chelsea",
+      "feeGBP": 6570055,
+      "contractYears": 6,
+      "announcement": "Chelsea have officially confirmed the signing of Devon Blake from Manchester City. The player has signed a 5-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-10-15"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "La Liga",
+      "player": "Marcus Webb",
+      "fromClub": "Chelsea",
+      "toClub": "PSG",
+      "feeGBP": 87110921,
+      "contractYears": 2,
+      "announcement": "PSG have officially confirmed the signing of Marcus Webb from Chelsea. The player has signed a 2-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2026-09-05"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Bundesliga",
+      "player": "Lena Forsythe",
+      "fromClub": "Juventus",
+      "toClub": "Manchester City",
+      "feeGBP": 77621876,
+      "contractYears": 3,
+      "announcement": "Manchester City have officially confirmed the signing of Lena Forsythe from Juventus. The player has signed a 2-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2025-08-10"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Ligue 1",
+      "player": "Thomas Wexler",
+      "fromClub": "Liverpool",
+      "toClub": "Arsenal",
+      "feeGBP": 35780047,
+      "contractYears": 6,
+      "announcement": "Arsenal have officially confirmed the signing of Thomas Wexler from Liverpool. The player has signed a 4-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-03-14"
+    }
+  },
+  {
+    "transferRumor": "Chelsea are reportedly considering a move for Casemiro from Arsenal, according to Sky Sports. The fee is rumored to be around \u20ac13M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Arsenal",
+      "Chelsea"
+    ],
+    "playerName": "Casemiro",
+    "credibility": "speculative",
+    "reportedAt": "Thu, 10 Apr 2025 00:00:00 GMT"
+  },
+  {
+    "transferConfirmed": {
+      "league": "La Liga",
+      "player": "Anh Tran",
+      "fromClub": "Chelsea",
+      "toClub": "Real Madrid",
+      "feeGBP": 115369120,
+      "contractYears": 3,
+      "announcement": "Real Madrid have officially confirmed the signing of Anh Tran from Chelsea. The player has signed a 3-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-07-03"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Serie A",
+      "player": "Marcus Webb",
+      "fromClub": "Manchester City",
+      "toClub": "Chelsea",
+      "feeGBP": 13224212,
+      "contractYears": 5,
+      "announcement": "Chelsea have officially confirmed the signing of Marcus Webb from Manchester City. The player has signed a 3-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-02-02"
+    }
+  },
+  {
+    "transferRumor": "Manchester City are reportedly considering a move for Devon Blake from Barcelona, according to The Athletic. The fee is rumored to be around \u20ac97M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Barcelona",
+      "Manchester City"
+    ],
+    "playerName": "Devon Blake",
+    "credibility": "Tier 1 source",
+    "reportedAt": "Sat, 07 Jun 2025 00:00:00 GMT"
+  },
+  {
+    "transferConfirmed": {
+      "league": "La Liga",
+      "player": "Joshua Kimmich",
+      "fromClub": "Barcelona",
+      "toClub": "Manchester United",
+      "feeGBP": 55269323,
+      "contractYears": 2,
+      "announcement": "Manchester United have officially confirmed the signing of Joshua Kimmich from Barcelona. The player has signed a 6-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-12-02"
+    }
+  },
+  {
+    "transferRumor": "Barcelona are reportedly considering a move for Priya Anand from Liverpool, according to Sky Sports. The fee is rumored to be around \u20ac19M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Liverpool",
+      "Barcelona"
+    ],
+    "playerName": "Priya Anand",
+    "credibility": "unconfirmed",
+    "reportedAt": "2026-03-02T00:00:00"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Ligue 1",
+      "player": "Kenji Tanaka",
+      "fromClub": "Liverpool",
+      "toClub": "Manchester City",
+      "feeGBP": 100794186,
+      "contractYears": 6,
+      "announcement": "Manchester City have officially confirmed the signing of Kenji Tanaka from Liverpool. The player has signed a 6-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2026-04-09"
+    }
+  },
+  {
+    "transferRumor": "Juventus are reportedly considering a move for Anh Tran from Manchester United, according to Marca. The fee is rumored to be around \u20ac64M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester United",
+      "Juventus"
+    ],
+    "playerName": "Anh Tran",
+    "credibility": "unconfirmed",
+    "reportedAt": "09/18/2026"
+  },
+  {
+    "transferRumor": "Arsenal are reportedly considering a move for Joao Pereira from Bayern Munich, according to Fabrizio Romano. The fee is rumored to be around \u20ac35M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Bayern Munich",
+      "Arsenal"
+    ],
+    "playerName": "Joao Pereira",
+    "credibility": "Tier 1 source",
+    "reportedAt": "10/30/2025"
+  },
+  {
+    "transferRumor": "PSG are reportedly considering a move for Priya Anand from Juventus, according to Fabrizio Romano. The fee is rumored to be around \u20ac98M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Juventus",
+      "PSG"
+    ],
+    "playerName": "Priya Anand",
+    "credibility": "unconfirmed",
+    "reportedAt": "2025-02-25T00:00:00Z"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Ligue 1",
+      "player": "Novak Djokovic",
+      "fromClub": "Juventus",
+      "toClub": "Barcelona",
+      "feeGBP": 100623282,
+      "contractYears": 3,
+      "announcement": "Barcelona have officially confirmed the signing of Novak Djokovic from Juventus. The player has signed a 2-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-07-06"
+    }
+  },
+  {
+    "transferRumor": "Manchester United are reportedly considering a move for Andre Silva from Manchester City, according to Fabrizio Romano. The fee is rumored to be around \u20ac40M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester City",
+      "Manchester United"
+    ],
+    "playerName": "Andre Silva",
+    "credibility": "speculative",
+    "reportedAt": "2026-07-20T00:00:00"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Bundesliga",
+      "player": "Novak Djokovic",
+      "fromClub": "Arsenal",
+      "toClub": "Juventus",
+      "feeGBP": 49570467,
+      "contractYears": 6,
+      "announcement": "Juventus have officially confirmed the signing of Novak Djokovic from Arsenal. The player has signed a 3-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-02-15"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "La Liga",
+      "player": "Marcus Webb",
+      "fromClub": "Liverpool",
+      "toClub": "PSG",
+      "feeGBP": 98788062,
+      "contractYears": 2,
+      "announcement": "PSG have officially confirmed the signing of Marcus Webb from Liverpool. The player has signed a 6-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-10-02"
+    }
+  },
+  {
+    "transferRumor": "Barcelona are reportedly considering a move for LeBron James from PSG, according to Fabrizio Romano. The fee is rumored to be around \u20ac51M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "PSG",
+      "Barcelona"
+    ],
+    "playerName": "LeBron James",
+    "credibility": "Tier 1 source",
+    "reportedAt": "Wed, 18 Jun 2025 00:00:00 GMT"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Marcus Thibodeaux",
+      "fromClub": "Bayern Munich",
+      "toClub": "Arsenal",
+      "feeGBP": 109696211,
+      "contractYears": 2,
+      "announcement": "Arsenal have officially confirmed the signing of Marcus Thibodeaux from Bayern Munich. The player has signed a 2-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-03-27"
+    }
+  },
+  {
+    "transferRumor": "Manchester United are reportedly considering a move for Marcus Lin from Arsenal, according to Fabrizio Romano. The fee is rumored to be around \u20ac98M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Arsenal",
+      "Manchester United"
+    ],
+    "playerName": "Marcus Lin",
+    "credibility": "unconfirmed",
+    "reportedAt": "2026-05-08T00:00:00"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Ligue 1",
+      "player": "Marcus Lin",
+      "fromClub": "PSG",
+      "toClub": "Juventus",
+      "feeGBP": 8468355,
+      "contractYears": 3,
+      "announcement": "Juventus have officially confirmed the signing of Marcus Lin from PSG. The player has signed a 4-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2026-01-24"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Bundesliga",
+      "player": "Marcus Lin",
+      "fromClub": "Barcelona",
+      "toClub": "Juventus",
+      "feeGBP": 40004529,
+      "contractYears": 3,
+      "announcement": "Juventus have officially confirmed the signing of Marcus Lin from Barcelona. The player has signed a 2-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-09-07"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Ligue 1",
+      "player": "Joshua Kimmich",
+      "fromClub": "Chelsea",
+      "toClub": "Juventus",
+      "feeGBP": 108077484,
+      "contractYears": 2,
+      "announcement": "Juventus have officially confirmed the signing of Joshua Kimmich from Chelsea. The player has signed a 3-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-10-23"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Tom Reilly",
+      "fromClub": "Juventus",
+      "toClub": "Real Madrid",
+      "feeGBP": 73067673,
+      "contractYears": 5,
+      "announcement": "Real Madrid have officially confirmed the signing of Tom Reilly from Juventus. The player has signed a 5-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-02-15"
+    }
+  },
+  {
+    "transferRumor": "Real Madrid are reportedly considering a move for Marcus Thibodeaux from Chelsea, according to Sky Sports. The fee is rumored to be around \u20ac58M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Chelsea",
+      "Real Madrid"
+    ],
+    "playerName": "Marcus Thibodeaux",
+    "credibility": "Tier 1 source",
+    "reportedAt": 1791916200
+  },
+  {
+    "transferConfirmed": {
+      "league": "La Liga",
+      "player": "Declan Rice",
+      "fromClub": "Barcelona",
+      "toClub": "Arsenal",
+      "feeGBP": 59382788,
+      "contractYears": 5,
+      "announcement": "Arsenal have officially confirmed the signing of Declan Rice from Barcelona. The player has signed a 6-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-08-30"
+    }
+  },
+  {
+    "transferRumor": "Manchester United are reportedly considering a move for Joao Pereira from Liverpool, according to The Athletic. The fee is rumored to be around \u20ac57M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Liverpool",
+      "Manchester United"
+    ],
+    "playerName": "Joao Pereira",
+    "credibility": "speculative",
+    "reportedAt": 1739989800
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Carlos Alcaraz",
+      "fromClub": "Bayern Munich",
+      "toClub": "Manchester United",
+      "feeGBP": 79161109,
+      "contractYears": 2,
+      "announcement": "Manchester United have officially confirmed the signing of Carlos Alcaraz from Bayern Munich. The player has signed a 5-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-02-21"
+    }
+  },
+  {
+    "transferRumor": "Chelsea are reportedly considering a move for LeBron James from Manchester City, according to Marca. The fee is rumored to be around \u20ac89M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester City",
+      "Chelsea"
+    ],
+    "playerName": "LeBron James",
+    "credibility": "Tier 1 source",
+    "reportedAt": "January 18, 2025"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Bundesliga",
+      "player": "Lin Mei Cheng",
+      "fromClub": "Juventus",
+      "toClub": "Manchester United",
+      "feeGBP": 112641775,
+      "contractYears": 2,
+      "announcement": "Manchester United have officially confirmed the signing of Lin Mei Cheng from Juventus. The player has signed a 2-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2025-09-16"
+    }
+  },
+  {
+    "transferRumor": "Barcelona are reportedly considering a move for Novak Djokovic from Juventus, according to Fabrizio Romano. The fee is rumored to be around \u20ac43M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Juventus",
+      "Barcelona"
+    ],
+    "playerName": "Novak Djokovic",
+    "credibility": "speculative",
+    "reportedAt": "Mon, 22 Sep 2025 00:00:00 GMT"
+  },
+  {
+    "transferConfirmed": {
+      "league": "La Liga",
+      "player": "Joshua Kimmich",
+      "fromClub": "Manchester United",
+      "toClub": "Juventus",
+      "feeGBP": 74211163,
+      "contractYears": 3,
+      "announcement": "Juventus have officially confirmed the signing of Joshua Kimmich from Manchester United. The player has signed a 5-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-06-26"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Joao Pereira",
+      "fromClub": "Barcelona",
+      "toClub": "Liverpool",
+      "feeGBP": 23991936,
+      "contractYears": 5,
+      "announcement": "Liverpool have officially confirmed the signing of Joao Pereira from Barcelona. The player has signed a 6-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2025-06-24"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "LeBron James",
+      "fromClub": "Juventus",
+      "toClub": "Bayern Munich",
+      "feeGBP": 37576819,
+      "contractYears": 5,
+      "announcement": "Bayern Munich have officially confirmed the signing of LeBron James from Juventus. The player has signed a 3-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2026-06-26"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Bundesliga",
+      "player": "Thomas Wexler",
+      "fromClub": "Liverpool",
+      "toClub": "Manchester City",
+      "feeGBP": 16028439,
+      "contractYears": 5,
+      "announcement": "Manchester City have officially confirmed the signing of Thomas Wexler from Liverpool. The player has signed a 2-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2025-10-26"
+    }
+  },
+  {
+    "transferRumor": "Manchester United are reportedly considering a move for Devon Blake from Liverpool, according to The Athletic. The fee is rumored to be around \u20ac47M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Liverpool",
+      "Manchester United"
+    ],
+    "playerName": "Devon Blake",
+    "credibility": "unconfirmed",
+    "reportedAt": "07/11/2025"
+  },
+  {
+    "transferRumor": "Arsenal are reportedly considering a move for Tom Reilly from Manchester City, according to Sky Sports. The fee is rumored to be around \u20ac47M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester City",
+      "Arsenal"
+    ],
+    "playerName": "Tom Reilly",
+    "credibility": "unconfirmed",
+    "reportedAt": "Fri, 24 Jan 2025 00:00:00 GMT"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Bundesliga",
+      "player": "Jayson Tatum",
+      "fromClub": "Barcelona",
+      "toClub": "PSG",
+      "feeGBP": 44003774,
+      "contractYears": 6,
+      "announcement": "PSG have officially confirmed the signing of Jayson Tatum from Barcelona. The player has signed a 6-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-08-20"
+    }
+  },
+  {
+    "transferRumor": "Arsenal are reportedly considering a move for Andre Silva from Barcelona, according to Sky Sports. The fee is rumored to be around \u20ac45M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Barcelona",
+      "Arsenal"
+    ],
+    "playerName": "Andre Silva",
+    "credibility": "Tier 1 source",
+    "reportedAt": "05/18/2025"
+  },
+  {
+    "transferRumor": "Real Madrid are reportedly considering a move for Anh Tran from Chelsea, according to Fabrizio Romano. The fee is rumored to be around \u20ac47M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Chelsea",
+      "Real Madrid"
+    ],
+    "playerName": "Anh Tran",
+    "credibility": "speculative",
+    "reportedAt": "2026-10-17T00:00:00"
+  },
+  {
+    "transferRumor": "Manchester City are reportedly considering a move for Marcus Webb from Bayern Munich, according to Sky Sports. The fee is rumored to be around \u20ac55M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Bayern Munich",
+      "Manchester City"
+    ],
+    "playerName": "Marcus Webb",
+    "credibility": "unconfirmed",
+    "reportedAt": 1782153000
+  },
+  {
+    "transferConfirmed": {
+      "league": "La Liga",
+      "player": "Thomas Wexler",
+      "fromClub": "Chelsea",
+      "toClub": "Arsenal",
+      "feeGBP": 113274111,
+      "contractYears": 3,
+      "announcement": "Arsenal have officially confirmed the signing of Thomas Wexler from Chelsea. The player has signed a 2-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-04-07"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Declan Rice",
+      "fromClub": "Chelsea",
+      "toClub": "PSG",
+      "feeGBP": 78065167,
+      "contractYears": 2,
+      "announcement": "PSG have officially confirmed the signing of Declan Rice from Chelsea. The player has signed a 6-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-09-04"
+    }
+  },
+  {
+    "transferRumor": "Barcelona are reportedly considering a move for Marcus Lin from Chelsea, according to Marca. The fee is rumored to be around \u20ac37M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Chelsea",
+      "Barcelona"
+    ],
+    "playerName": "Marcus Lin",
+    "credibility": "unconfirmed",
+    "reportedAt": "Thu, 19 Feb 2026 00:00:00 GMT"
+  },
+  {
+    "transferRumor": "Manchester City are reportedly considering a move for Lena Forsythe from Arsenal, according to Fabrizio Romano. The fee is rumored to be around \u20ac19M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Arsenal",
+      "Manchester City"
+    ],
+    "playerName": "Lena Forsythe",
+    "credibility": "unconfirmed",
+    "reportedAt": "September 19, 2026"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Ligue 1",
+      "player": "Jayson Tatum",
+      "fromClub": "PSG",
+      "toClub": "Arsenal",
+      "feeGBP": 59653122,
+      "contractYears": 6,
+      "announcement": "Arsenal have officially confirmed the signing of Jayson Tatum from PSG. The player has signed a 6-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-01-11"
+    }
+  },
+  {
+    "transferRumor": "Manchester City are reportedly considering a move for Marcus Thibodeaux from Manchester United, according to Fabrizio Romano. The fee is rumored to be around \u20ac85M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester United",
+      "Manchester City"
+    ],
+    "playerName": "Marcus Thibodeaux",
+    "credibility": "unconfirmed",
+    "reportedAt": "12/09/2025"
+  },
+  {
+    "transferRumor": "Juventus are reportedly considering a move for Lin Mei Cheng from Barcelona, according to Fabrizio Romano. The fee is rumored to be around \u20ac41M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Barcelona",
+      "Juventus"
+    ],
+    "playerName": "Lin Mei Cheng",
+    "credibility": "speculative",
+    "reportedAt": 1769020200
+  },
+  {
+    "transferRumor": "Chelsea are reportedly considering a move for Joao Pereira from PSG, according to Fabrizio Romano. The fee is rumored to be around \u20ac63M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "PSG",
+      "Chelsea"
+    ],
+    "playerName": "Joao Pereira",
+    "credibility": "unconfirmed",
+    "reportedAt": "Mon, 28 Sep 2026 00:00:00 GMT"
+  },
+  {
+    "transferRumor": "Liverpool are reportedly considering a move for Devon Blake from Manchester City, according to The Athletic. The fee is rumored to be around \u20ac27M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester City",
+      "Liverpool"
+    ],
+    "playerName": "Devon Blake",
+    "credibility": "unconfirmed",
+    "reportedAt": 1742409000
+  },
+  {
+    "transferRumor": "Barcelona are reportedly considering a move for Thomas Wexler from Chelsea, according to The Athletic. The fee is rumored to be around \u20ac23M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Chelsea",
+      "Barcelona"
+    ],
+    "playerName": "Thomas Wexler",
+    "credibility": "speculative",
+    "reportedAt": "2025-10-27T00:00:00Z"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Declan Rice",
+      "fromClub": "Manchester City",
+      "toClub": "Liverpool",
+      "feeGBP": 83726359,
+      "contractYears": 3,
+      "announcement": "Liverpool have officially confirmed the signing of Declan Rice from Manchester City. The player has signed a 5-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-06-24"
+    }
+  },
+  {
+    "transferRumor": "Manchester City are reportedly considering a move for J. Reyes from Manchester United, according to Sky Sports. The fee is rumored to be around \u20ac19M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester United",
+      "Manchester City"
+    ],
+    "playerName": "J. Reyes",
+    "credibility": "unconfirmed",
+    "reportedAt": 1775586600
+  },
+  {
+    "transferConfirmed": {
+      "league": "Bundesliga",
+      "player": "LeBron James",
+      "fromClub": "Arsenal",
+      "toClub": "Chelsea",
+      "feeGBP": 9896647,
+      "contractYears": 4,
+      "announcement": "Chelsea have officially confirmed the signing of LeBron James from Arsenal. The player has signed a 3-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2025-02-13"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Serie A",
+      "player": "Tom Reilly",
+      "fromClub": "Arsenal",
+      "toClub": "Real Madrid",
+      "feeGBP": 62535049,
+      "contractYears": 5,
+      "announcement": "Real Madrid have officially confirmed the signing of Tom Reilly from Arsenal. The player has signed a 2-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-04-30"
+    }
+  },
+  {
+    "transferRumor": "Liverpool are reportedly considering a move for Marcus Thibodeaux from Manchester United, according to Sky Sports. The fee is rumored to be around \u20ac17M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester United",
+      "Liverpool"
+    ],
+    "playerName": "Marcus Thibodeaux",
+    "credibility": "speculative",
+    "reportedAt": 1753641000
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "J. Reyes",
+      "fromClub": "Liverpool",
+      "toClub": "Chelsea",
+      "feeGBP": 56846177,
+      "contractYears": 3,
+      "announcement": "Chelsea have officially confirmed the signing of J. Reyes from Liverpool. The player has signed a 5-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2025-11-25"
+    }
+  },
+  {
+    "transferRumor": "Barcelona are reportedly considering a move for Kenji Tanaka from Manchester City, according to The Athletic. The fee is rumored to be around \u20ac53M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester City",
+      "Barcelona"
+    ],
+    "playerName": "Kenji Tanaka",
+    "credibility": "Tier 1 source",
+    "reportedAt": "02/23/2025"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Kenji Tanaka",
+      "fromClub": "Juventus",
+      "toClub": "Chelsea",
+      "feeGBP": 70147422,
+      "contractYears": 5,
+      "announcement": "Chelsea have officially confirmed the signing of Kenji Tanaka from Juventus. The player has signed a 5-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-09-29"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Joao Pereira",
+      "fromClub": "Manchester City",
+      "toClub": "Juventus",
+      "feeGBP": 20546247,
+      "contractYears": 3,
+      "announcement": "Juventus have officially confirmed the signing of Joao Pereira from Manchester City. The player has signed a 4-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-06-25"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Serie A",
+      "player": "Tom Reilly",
+      "fromClub": "PSG",
+      "toClub": "Manchester City",
+      "feeGBP": 94537557,
+      "contractYears": 6,
+      "announcement": "Manchester City have officially confirmed the signing of Tom Reilly from PSG. The player has signed a 6-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-02-22"
+    }
+  },
+  {
+    "transferRumor": "Manchester City are reportedly considering a move for Andre Silva from Real Madrid, according to Fabrizio Romano. The fee is rumored to be around \u20ac16M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Real Madrid",
+      "Manchester City"
+    ],
+    "playerName": "Andre Silva",
+    "credibility": "unconfirmed",
+    "reportedAt": 1794681000
+  },
+  {
+    "transferRumor": "Real Madrid are reportedly considering a move for J. Reyes from PSG, according to The Athletic. The fee is rumored to be around \u20ac82M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "PSG",
+      "Real Madrid"
+    ],
+    "playerName": "J. Reyes",
+    "credibility": "speculative",
+    "reportedAt": "2026-12-26T00:00:00"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Carlos Alcaraz",
+      "fromClub": "Bayern Munich",
+      "toClub": "Chelsea",
+      "feeGBP": 100919070,
+      "contractYears": 5,
+      "announcement": "Chelsea have officially confirmed the signing of Carlos Alcaraz from Bayern Munich. The player has signed a 4-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-02-17"
+    }
+  },
+  {
+    "transferRumor": "Liverpool are reportedly considering a move for J. Reyes from Chelsea, according to Marca. The fee is rumored to be around \u20ac94M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Chelsea",
+      "Liverpool"
+    ],
+    "playerName": "J. Reyes",
+    "credibility": "Tier 1 source",
+    "reportedAt": "Mon, 20 Jul 2026 00:00:00 GMT"
+  },
+  {
+    "transferRumor": "PSG are reportedly considering a move for Priya Anand from Chelsea, according to The Athletic. The fee is rumored to be around \u20ac28M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Chelsea",
+      "PSG"
+    ],
+    "playerName": "Priya Anand",
+    "credibility": "speculative",
+    "reportedAt": "January 10, 2026"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Lin Mei Cheng",
+      "fromClub": "Liverpool",
+      "toClub": "Manchester City",
+      "feeGBP": 44514706,
+      "contractYears": 2,
+      "announcement": "Manchester City have officially confirmed the signing of Lin Mei Cheng from Liverpool. The player has signed a 6-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2026-08-07"
+    }
+  },
+  {
+    "transferRumor": "Manchester City are reportedly considering a move for Kenji Tanaka from Chelsea, according to Fabrizio Romano. The fee is rumored to be around \u20ac33M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Chelsea",
+      "Manchester City"
+    ],
+    "playerName": "Kenji Tanaka",
+    "credibility": "unconfirmed",
+    "reportedAt": "2025-10-29T00:00:00Z"
+  },
+  {
+    "transferRumor": "Chelsea are reportedly considering a move for Carlos Alcaraz from Liverpool, according to Fabrizio Romano. The fee is rumored to be around \u20ac62M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Liverpool",
+      "Chelsea"
+    ],
+    "playerName": "Carlos Alcaraz",
+    "credibility": "speculative",
+    "reportedAt": "2026-12-18T00:00:00"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Lin Mei Cheng",
+      "fromClub": "Juventus",
+      "toClub": "PSG",
+      "feeGBP": 66361861,
+      "contractYears": 5,
+      "announcement": "PSG have officially confirmed the signing of Lin Mei Cheng from Juventus. The player has signed a 2-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2025-06-28"
+    }
+  },
+  {
+    "transferRumor": "Bayern Munich are reportedly considering a move for Novak Djokovic from Manchester City, according to Sky Sports. The fee is rumored to be around \u20ac76M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester City",
+      "Bayern Munich"
+    ],
+    "playerName": "Novak Djokovic",
+    "credibility": "speculative",
+    "reportedAt": 1755109800
+  },
+  {
+    "transferConfirmed": {
+      "league": "Ligue 1",
+      "player": "Marcus Lin",
+      "fromClub": "Chelsea",
+      "toClub": "Arsenal",
+      "feeGBP": 23592250,
+      "contractYears": 6,
+      "announcement": "Arsenal have officially confirmed the signing of Marcus Lin from Chelsea. The player has signed a 2-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2025-01-04"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "La Liga",
+      "player": "Anh Tran",
+      "fromClub": "Arsenal",
+      "toClub": "Liverpool",
+      "feeGBP": 98300520,
+      "contractYears": 6,
+      "announcement": "Liverpool have officially confirmed the signing of Anh Tran from Arsenal. The player has signed a 6-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2025-12-16"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Bundesliga",
+      "player": "Lin Mei Cheng",
+      "fromClub": "Real Madrid",
+      "toClub": "Juventus",
+      "feeGBP": 78081609,
+      "contractYears": 3,
+      "announcement": "Juventus have officially confirmed the signing of Lin Mei Cheng from Real Madrid. The player has signed a 5-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2025-04-06"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Serie A",
+      "player": "Carlos Alcaraz",
+      "fromClub": "Juventus",
+      "toClub": "Liverpool",
+      "feeGBP": 89604525,
+      "contractYears": 2,
+      "announcement": "Liverpool have officially confirmed the signing of Carlos Alcaraz from Juventus. The player has signed a 3-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-07-30"
+    }
+  },
+  {
+    "transferRumor": "Liverpool are reportedly considering a move for Thomas Wexler from PSG, according to Sky Sports. The fee is rumored to be around \u20ac34M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "PSG",
+      "Liverpool"
+    ],
+    "playerName": "Thomas Wexler",
+    "credibility": "speculative",
+    "reportedAt": "November 18, 2025"
+  },
+  {
+    "transferRumor": "Barcelona are reportedly considering a move for Joao Pereira from Arsenal, according to The Athletic. The fee is rumored to be around \u20ac61M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Arsenal",
+      "Barcelona"
+    ],
+    "playerName": "Joao Pereira",
+    "credibility": "speculative",
+    "reportedAt": "2025-06-02T00:00:00Z"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Premier League",
+      "player": "Declan Rice",
+      "fromClub": "Chelsea",
+      "toClub": "Bayern Munich",
+      "feeGBP": 119707426,
+      "contractYears": 2,
+      "announcement": "Bayern Munich have officially confirmed the signing of Declan Rice from Chelsea. The player has signed a 3-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2025-08-18"
+    }
+  },
+  {
+    "transferRumor": "Chelsea are reportedly considering a move for Anh Tran from Real Madrid, according to Marca. The fee is rumored to be around \u20ac86M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Real Madrid",
+      "Chelsea"
+    ],
+    "playerName": "Anh Tran",
+    "credibility": "Tier 1 source",
+    "reportedAt": "2026-02-03T00:00:00"
+  },
+  {
+    "transferRumor": "Barcelona are reportedly considering a move for Jayson Tatum from Real Madrid, according to Fabrizio Romano. The fee is rumored to be around \u20ac20M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Real Madrid",
+      "Barcelona"
+    ],
+    "playerName": "Jayson Tatum",
+    "credibility": "speculative",
+    "reportedAt": "July 17, 2025"
+  },
+  {
+    "transferRumor": "Real Madrid are reportedly considering a move for Lena Forsythe from Arsenal, according to Marca. The fee is rumored to be around \u20ac77M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Arsenal",
+      "Real Madrid"
+    ],
+    "playerName": "Lena Forsythe",
+    "credibility": "unconfirmed",
+    "reportedAt": "Sat, 19 Sep 2026 00:00:00 GMT"
+  },
+  {
+    "transferRumor": "Barcelona are reportedly considering a move for Aisha Carter from Bayern Munich, according to Fabrizio Romano. The fee is rumored to be around \u20ac51M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Bayern Munich",
+      "Barcelona"
+    ],
+    "playerName": "Aisha Carter",
+    "credibility": "unconfirmed",
+    "reportedAt": "04/10/2026"
+  },
+  {
+    "transferRumor": "Juventus are reportedly considering a move for Marcus Webb from Manchester United, according to Marca. The fee is rumored to be around \u20ac92M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester United",
+      "Juventus"
+    ],
+    "playerName": "Marcus Webb",
+    "credibility": "Tier 1 source",
+    "reportedAt": "2026-10-05T00:00:00Z"
+  },
+  {
+    "transferRumor": "Arsenal are reportedly considering a move for Andre Silva from Real Madrid, according to The Athletic. The fee is rumored to be around \u20ac12M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Real Madrid",
+      "Arsenal"
+    ],
+    "playerName": "Andre Silva",
+    "credibility": "Tier 1 source",
+    "reportedAt": "03/28/2026"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Serie A",
+      "player": "Jayson Tatum",
+      "fromClub": "Chelsea",
+      "toClub": "Bayern Munich",
+      "feeGBP": 23754310,
+      "contractYears": 5,
+      "announcement": "Bayern Munich have officially confirmed the signing of Jayson Tatum from Chelsea. The player has signed a 5-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-09-03"
+    }
+  },
+  {
+    "transferRumor": "Arsenal are reportedly considering a move for Marcus Thibodeaux from Manchester United, according to Fabrizio Romano. The fee is rumored to be around \u20ac72M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester United",
+      "Arsenal"
+    ],
+    "playerName": "Marcus Thibodeaux",
+    "credibility": "speculative",
+    "reportedAt": "10/03/2026"
+  },
+  {
+    "transferRumor": "Real Madrid are reportedly considering a move for Kenji Tanaka from Liverpool, according to Fabrizio Romano. The fee is rumored to be around \u20ac43M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Liverpool",
+      "Real Madrid"
+    ],
+    "playerName": "Kenji Tanaka",
+    "credibility": "unconfirmed",
+    "reportedAt": "February 11, 2026"
+  },
+  {
+    "transferRumor": "Bayern Munich are reportedly considering a move for Priya Anand from Juventus, according to Sky Sports. The fee is rumored to be around \u20ac35M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Juventus",
+      "Bayern Munich"
+    ],
+    "playerName": "Priya Anand",
+    "credibility": "Tier 1 source",
+    "reportedAt": "2025-08-26T00:00:00"
+  },
+  {
+    "transferRumor": "Arsenal are reportedly considering a move for Devon Blake from Manchester United, according to Sky Sports. The fee is rumored to be around \u20ac35M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester United",
+      "Arsenal"
+    ],
+    "playerName": "Devon Blake",
+    "credibility": "Tier 1 source",
+    "reportedAt": "2026-02-15T00:00:00"
+  },
+  {
+    "transferConfirmed": {
+      "league": "La Liga",
+      "player": "Priya Anand",
+      "fromClub": "PSG",
+      "toClub": "Juventus",
+      "feeGBP": 119024064,
+      "contractYears": 3,
+      "announcement": "Juventus have officially confirmed the signing of Priya Anand from PSG. The player has signed a 2-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-09-10"
+    }
+  },
+  {
+    "transferConfirmed": {
+      "league": "Serie A",
+      "player": "Jayson Tatum",
+      "fromClub": "Manchester United",
+      "toClub": "Real Madrid",
+      "feeGBP": 36940192,
+      "contractYears": 6,
+      "announcement": "Real Madrid have officially confirmed the signing of Jayson Tatum from Manchester United. The player has signed a 4-year contract and becomes the club's marquee summer addition.",
+      "officialDate": "2026-04-24"
+    }
+  },
+  {
+    "transferRumor": "Juventus are reportedly considering a move for Carlos Alcaraz from PSG, according to Marca. The fee is rumored to be around \u20ac25M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "PSG",
+      "Juventus"
+    ],
+    "playerName": "Carlos Alcaraz",
+    "credibility": "unconfirmed",
+    "reportedAt": "08/12/2025"
+  },
+  {
+    "transferConfirmed": {
+      "league": "Ligue 1",
+      "player": "Aisha Carter",
+      "fromClub": "Barcelona",
+      "toClub": "Juventus",
+      "feeGBP": 11601392,
+      "contractYears": 3,
+      "announcement": "Juventus have officially confirmed the signing of Aisha Carter from Barcelona. The player has signed a 6-year contract and becomes the club's marquee winter addition.",
+      "officialDate": "2025-02-18"
+    }
+  },
+  {
+    "transferRumor": "Liverpool are reportedly considering a move for Aisha Carter from Manchester United, according to Fabrizio Romano. The fee is rumored to be around \u20ac65M, though neither club has commented publicly.",
+    "clubsInvolved": [
+      "Manchester United",
+      "Liverpool"
+    ],
+    "playerName": "Aisha Carter",
+    "credibility": "Tier 1 source",
+    "reportedAt": "2025-10-19T00:00:00"
+  }
+]

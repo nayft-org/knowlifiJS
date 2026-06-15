@@ -1,0 +1,702 @@
+[
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $3.8B contract to Northrop Grumman for the production of advanced fighter jet components. The contract spans 5 years and includes deployment to bases in Okinawa, Guam.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 3811020723,
+    "durationYears": 6,
+    "awardDate": "04/30/2026"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $2.6B contract to Lockheed Martin for the production of autonomous reconnaissance drones. The contract spans 6 years and includes deployment to bases in Ramstein, Guam.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 2559191922,
+    "durationYears": 8,
+    "awardDate": "06/28/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $4.9B contract to BAE Systems for the production of new naval frigates. The contract spans 9 years and includes deployment to bases in Ramstein, Guam.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 4938157754,
+    "durationYears": 9,
+    "awardDate": "03/30/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $9.9B contract to BAE Systems for the production of autonomous reconnaissance drones. The contract spans 8 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 9944424278,
+    "durationYears": 9,
+    "awardDate": "05/02/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $8.8B contract to Northrop Grumman for the production of autonomous reconnaissance drones. The contract spans 6 years and includes deployment to bases in Okinawa, Ramstein.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 8806613605,
+    "durationYears": 4,
+    "awardDate": "01/04/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $6.7B contract to Raytheon for the production of advanced fighter jet components. The contract spans 3 years and includes deployment to bases in Okinawa, Guam.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 6692992983,
+    "durationYears": 5,
+    "awardDate": "12/03/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $2.9B contract to Boeing Defense for the production of advanced fighter jet components. The contract spans 8 years and includes deployment to bases in Ramstein, Diego Garcia.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 2854168451,
+    "durationYears": 5,
+    "awardDate": "08/05/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $1.1B contract to Raytheon for the production of new naval frigates. The contract spans 7 years and includes deployment to bases in Guam, Ramstein.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 1139859220,
+    "durationYears": 7,
+    "awardDate": "03/29/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $8.1B contract to Raytheon for the production of next-generation hypersonic missile defense systems. The contract spans 9 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 8070848162,
+    "durationYears": 4,
+    "awardDate": "03/15/2026"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $4.0B contract to Boeing Defense for the production of advanced fighter jet components. The contract spans 8 years and includes deployment to bases in Diego Garcia, Ramstein.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 4031055077,
+    "durationYears": 4,
+    "awardDate": "08/25/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $1.7B contract to Boeing Defense for the production of autonomous reconnaissance drones. The contract spans 8 years and includes deployment to bases in Guam, Ramstein.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 1722058828,
+    "durationYears": 3,
+    "awardDate": "11/16/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $7.2B contract to Raytheon for the production of new naval frigates. The contract spans 5 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 7165771565,
+    "durationYears": 9,
+    "awardDate": "08/08/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $3.4B contract to General Dynamics for the production of advanced fighter jet components. The contract spans 7 years and includes deployment to bases in Ramstein, Alaska.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 3428184300,
+    "durationYears": 8,
+    "awardDate": "03/24/2026"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $4.6B contract to Boeing Defense for the production of autonomous reconnaissance drones. The contract spans 6 years and includes deployment to bases in Ramstein, Alaska.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 4560606580,
+    "durationYears": 9,
+    "awardDate": "10/27/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $5.5B contract to Northrop Grumman for the production of advanced fighter jet components. The contract spans 4 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 5502532684,
+    "durationYears": 6,
+    "awardDate": "08/30/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $5.6B contract to Raytheon for the production of autonomous reconnaissance drones. The contract spans 9 years and includes deployment to bases in Alaska, Guam.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 5585145810,
+    "durationYears": 3,
+    "awardDate": "02/05/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $2.0B contract to Raytheon for the production of advanced fighter jet components. The contract spans 9 years and includes deployment to bases in Diego Garcia, Alaska.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 2033157115,
+    "durationYears": 8,
+    "awardDate": "04/17/2025"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $9.1B contract to Raytheon for the production of next-generation hypersonic missile defense systems. The contract spans 10 years and includes deployment to bases in Guam, Diego Garcia.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 9133939037,
+    "durationYears": 6,
+    "awardDate": "03/17/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $4.0B contract to Northrop Grumman for the production of autonomous reconnaissance drones. The contract spans 9 years and includes deployment to bases in Ramstein, Guam.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 4041779641,
+    "durationYears": 6,
+    "awardDate": "01/19/2025"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $7.1B contract to BAE Systems for the production of next-generation hypersonic missile defense systems. The contract spans 5 years and includes deployment to bases in Ramstein, Guam.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 7138188121,
+    "durationYears": 8,
+    "awardDate": "02/25/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $6.4B contract to Lockheed Martin for the production of advanced fighter jet components. The contract spans 9 years and includes deployment to bases in Diego Garcia, Alaska.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 6431445122,
+    "durationYears": 8,
+    "awardDate": "03/26/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $1.0B contract to BAE Systems for the production of new naval frigates. The contract spans 9 years and includes deployment to bases in Guam, Alaska.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 979759410,
+    "durationYears": 10,
+    "awardDate": "02/17/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $6.9B contract to General Dynamics for the production of new naval frigates. The contract spans 5 years and includes deployment to bases in Ramstein, Okinawa.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 6944935990,
+    "durationYears": 10,
+    "awardDate": "10/17/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $8.8B contract to General Dynamics for the production of advanced fighter jet components. The contract spans 8 years and includes deployment to bases in Guam, Ramstein.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 8840045453,
+    "durationYears": 10,
+    "awardDate": "05/03/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $4.4B contract to Northrop Grumman for the production of next-generation hypersonic missile defense systems. The contract spans 8 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 4381547090,
+    "durationYears": 9,
+    "awardDate": "02/07/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $5.5B contract to Raytheon for the production of advanced fighter jet components. The contract spans 7 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 5535804720,
+    "durationYears": 9,
+    "awardDate": "12/07/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $8.4B contract to Lockheed Martin for the production of next-generation hypersonic missile defense systems. The contract spans 8 years and includes deployment to bases in Alaska, Diego Garcia.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 8437805036,
+    "durationYears": 7,
+    "awardDate": "10/18/2025"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $3.2B contract to Raytheon for the production of advanced fighter jet components. The contract spans 8 years and includes deployment to bases in Okinawa, Guam.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 3218165558,
+    "durationYears": 4,
+    "awardDate": "08/13/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $8.3B contract to Boeing Defense for the production of advanced fighter jet components. The contract spans 10 years and includes deployment to bases in Diego Garcia, Alaska.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 8307396546,
+    "durationYears": 3,
+    "awardDate": "09/10/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $4.0B contract to BAE Systems for the production of new naval frigates. The contract spans 9 years and includes deployment to bases in Okinawa, Alaska.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 3970223619,
+    "durationYears": 7,
+    "awardDate": "06/27/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $7.7B contract to Northrop Grumman for the production of autonomous reconnaissance drones. The contract spans 7 years and includes deployment to bases in Guam, Okinawa.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 7673099534,
+    "durationYears": 9,
+    "awardDate": "09/25/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $5.5B contract to Raytheon for the production of new naval frigates. The contract spans 8 years and includes deployment to bases in Alaska, Okinawa.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 5526644879,
+    "durationYears": 5,
+    "awardDate": "11/30/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $6.3B contract to Raytheon for the production of new naval frigates. The contract spans 5 years and includes deployment to bases in Diego Garcia, Alaska.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 6261640993,
+    "durationYears": 4,
+    "awardDate": "08/01/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $7.7B contract to General Dynamics for the production of next-generation hypersonic missile defense systems. The contract spans 3 years and includes deployment to bases in Ramstein, Okinawa.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 7749607829,
+    "durationYears": 7,
+    "awardDate": "05/16/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $6.9B contract to Boeing Defense for the production of advanced fighter jet components. The contract spans 9 years and includes deployment to bases in Ramstein, Guam.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 6861889627,
+    "durationYears": 7,
+    "awardDate": "10/25/2026"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $4.5B contract to General Dynamics for the production of autonomous reconnaissance drones. The contract spans 5 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 4462797788,
+    "durationYears": 5,
+    "awardDate": "02/05/2026"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $5.7B contract to BAE Systems for the production of new naval frigates. The contract spans 6 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 5677677784,
+    "durationYears": 6,
+    "awardDate": "06/05/2025"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $2.5B contract to Northrop Grumman for the production of new naval frigates. The contract spans 6 years and includes deployment to bases in Alaska, Diego Garcia.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 2518043033,
+    "durationYears": 5,
+    "awardDate": "04/05/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $6.6B contract to Northrop Grumman for the production of autonomous reconnaissance drones. The contract spans 8 years and includes deployment to bases in Ramstein, Guam.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 6639847287,
+    "durationYears": 7,
+    "awardDate": "01/30/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $9.0B contract to General Dynamics for the production of advanced fighter jet components. The contract spans 5 years and includes deployment to bases in Ramstein, Okinawa.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 8959073107,
+    "durationYears": 7,
+    "awardDate": "09/14/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $0.8B contract to General Dynamics for the production of autonomous reconnaissance drones. The contract spans 8 years and includes deployment to bases in Diego Garcia, Alaska.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 813205221,
+    "durationYears": 9,
+    "awardDate": "02/23/2026"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $7.7B contract to General Dynamics for the production of autonomous reconnaissance drones. The contract spans 9 years and includes deployment to bases in Diego Garcia, Alaska.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 7744514196,
+    "durationYears": 5,
+    "awardDate": "02/02/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $5.1B contract to BAE Systems for the production of new naval frigates. The contract spans 4 years and includes deployment to bases in Diego Garcia, Ramstein.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 5119848573,
+    "durationYears": 3,
+    "awardDate": "12/16/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $1.8B contract to BAE Systems for the production of new naval frigates. The contract spans 6 years and includes deployment to bases in Alaska, Guam.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 1798828421,
+    "durationYears": 8,
+    "awardDate": "11/12/2026"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $9.5B contract to Boeing Defense for the production of next-generation hypersonic missile defense systems. The contract spans 9 years and includes deployment to bases in Diego Garcia, Okinawa.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 9501546532,
+    "durationYears": 3,
+    "awardDate": "06/11/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $2.3B contract to BAE Systems for the production of next-generation hypersonic missile defense systems. The contract spans 6 years and includes deployment to bases in Ramstein, Okinawa.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 2318380415,
+    "durationYears": 6,
+    "awardDate": "03/15/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $6.3B contract to Lockheed Martin for the production of autonomous reconnaissance drones. The contract spans 4 years and includes deployment to bases in Okinawa, Diego Garcia.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 6313716777,
+    "durationYears": 6,
+    "awardDate": "09/24/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $8.5B contract to Lockheed Martin for the production of next-generation hypersonic missile defense systems. The contract spans 9 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 8489734947,
+    "durationYears": 9,
+    "awardDate": "07/07/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $7.9B contract to BAE Systems for the production of next-generation hypersonic missile defense systems. The contract spans 7 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 7868980338,
+    "durationYears": 5,
+    "awardDate": "02/25/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $5.4B contract to Boeing Defense for the production of new naval frigates. The contract spans 5 years and includes deployment to bases in Okinawa, Guam.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 5411516472,
+    "durationYears": 5,
+    "awardDate": "03/13/2026"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $5.8B contract to Boeing Defense for the production of autonomous reconnaissance drones. The contract spans 5 years and includes deployment to bases in Guam, Ramstein.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 5846006704,
+    "durationYears": 7,
+    "awardDate": "02/03/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $7.3B contract to Lockheed Martin for the production of autonomous reconnaissance drones. The contract spans 5 years and includes deployment to bases in Ramstein, Guam.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 7294356685,
+    "durationYears": 3,
+    "awardDate": "08/01/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $2.0B contract to General Dynamics for the production of autonomous reconnaissance drones. The contract spans 9 years and includes deployment to bases in Okinawa, Guam.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 2019636844,
+    "durationYears": 6,
+    "awardDate": "03/05/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $1.2B contract to General Dynamics for the production of next-generation hypersonic missile defense systems. The contract spans 10 years and includes deployment to bases in Alaska, Diego Garcia.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 1204198581,
+    "durationYears": 6,
+    "awardDate": "02/25/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $2.4B contract to General Dynamics for the production of new naval frigates. The contract spans 3 years and includes deployment to bases in Alaska, Guam.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 2447238824,
+    "durationYears": 5,
+    "awardDate": "01/27/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $7.7B contract to Lockheed Martin for the production of autonomous reconnaissance drones. The contract spans 3 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 7650958263,
+    "durationYears": 5,
+    "awardDate": "10/30/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $6.9B contract to Raytheon for the production of autonomous reconnaissance drones. The contract spans 5 years and includes deployment to bases in Guam, Alaska.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 6909971008,
+    "durationYears": 5,
+    "awardDate": "04/18/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $2.8B contract to BAE Systems for the production of new naval frigates. The contract spans 5 years and includes deployment to bases in Ramstein, Alaska.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 2789000429,
+    "durationYears": 5,
+    "awardDate": "05/19/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $3.4B contract to General Dynamics for the production of advanced fighter jet components. The contract spans 3 years and includes deployment to bases in Guam, Okinawa.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 3416289369,
+    "durationYears": 6,
+    "awardDate": "07/18/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $8.6B contract to Boeing Defense for the production of advanced fighter jet components. The contract spans 7 years and includes deployment to bases in Alaska, Guam.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 8630021383,
+    "durationYears": 9,
+    "awardDate": "11/15/2025"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $7.4B contract to Raytheon for the production of next-generation hypersonic missile defense systems. The contract spans 3 years and includes deployment to bases in Diego Garcia, Alaska.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 7372609079,
+    "durationYears": 7,
+    "awardDate": "03/15/2026"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $6.5B contract to BAE Systems for the production of autonomous reconnaissance drones. The contract spans 8 years and includes deployment to bases in Okinawa, Ramstein.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 6512023265,
+    "durationYears": 3,
+    "awardDate": "10/14/2025"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $2.8B contract to Raytheon for the production of advanced fighter jet components. The contract spans 3 years and includes deployment to bases in Guam, Diego Garcia.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 2837126108,
+    "durationYears": 10,
+    "awardDate": "02/02/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $3.0B contract to General Dynamics for the production of next-generation hypersonic missile defense systems. The contract spans 10 years and includes deployment to bases in Alaska, Guam.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 2995621663,
+    "durationYears": 4,
+    "awardDate": "08/21/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $4.8B contract to Raytheon for the production of new naval frigates. The contract spans 6 years and includes deployment to bases in Guam, Okinawa.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 4805123770,
+    "durationYears": 9,
+    "awardDate": "08/18/2026"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $1.6B contract to Northrop Grumman for the production of next-generation hypersonic missile defense systems. The contract spans 4 years and includes deployment to bases in Okinawa, Diego Garcia.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 1636629027,
+    "durationYears": 3,
+    "awardDate": "04/03/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $3.4B contract to General Dynamics for the production of advanced fighter jet components. The contract spans 5 years and includes deployment to bases in Guam, Diego Garcia.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 3408457895,
+    "durationYears": 5,
+    "awardDate": "06/28/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $9.3B contract to Northrop Grumman for the production of next-generation hypersonic missile defense systems. The contract spans 9 years and includes deployment to bases in Okinawa, Alaska.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 9324261783,
+    "durationYears": 9,
+    "awardDate": "02/13/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $1.5B contract to BAE Systems for the production of next-generation hypersonic missile defense systems. The contract spans 7 years and includes deployment to bases in Guam, Alaska.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 1492578905,
+    "durationYears": 6,
+    "awardDate": "04/18/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $5.1B contract to Lockheed Martin for the production of autonomous reconnaissance drones. The contract spans 4 years and includes deployment to bases in Ramstein, Okinawa.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 5069014541,
+    "durationYears": 8,
+    "awardDate": "04/22/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $1.6B contract to Boeing Defense for the production of next-generation hypersonic missile defense systems. The contract spans 8 years and includes deployment to bases in Guam, Ramstein.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 1573950934,
+    "durationYears": 3,
+    "awardDate": "01/06/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $4.0B contract to Raytheon for the production of new naval frigates. The contract spans 9 years and includes deployment to bases in Alaska, Okinawa.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 3972885329,
+    "durationYears": 8,
+    "awardDate": "03/31/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $8.2B contract to Northrop Grumman for the production of advanced fighter jet components. The contract spans 5 years and includes deployment to bases in Okinawa, Guam.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 8229973568,
+    "durationYears": 6,
+    "awardDate": "10/30/2026"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $9.7B contract to Lockheed Martin for the production of autonomous reconnaissance drones. The contract spans 10 years and includes deployment to bases in Guam, Ramstein.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 9734490522,
+    "durationYears": 9,
+    "awardDate": "03/01/2026"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $8.0B contract to Raytheon for the production of new naval frigates. The contract spans 7 years and includes deployment to bases in Ramstein, Alaska.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 7983941665,
+    "durationYears": 6,
+    "awardDate": "01/11/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $6.7B contract to Northrop Grumman for the production of next-generation hypersonic missile defense systems. The contract spans 7 years and includes deployment to bases in Ramstein, Guam.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 6686043029,
+    "durationYears": 8,
+    "awardDate": "04/28/2026"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $6.9B contract to Lockheed Martin for the production of new naval frigates. The contract spans 5 years and includes deployment to bases in Diego Garcia, Ramstein.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 6935474631,
+    "durationYears": 8,
+    "awardDate": "06/17/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $4.7B contract to Northrop Grumman for the production of autonomous reconnaissance drones. The contract spans 4 years and includes deployment to bases in Diego Garcia, Alaska.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 4730667674,
+    "durationYears": 4,
+    "awardDate": "05/04/2026"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $4.6B contract to Lockheed Martin for the production of next-generation hypersonic missile defense systems. The contract spans 7 years and includes deployment to bases in Alaska, Okinawa.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 4610715721,
+    "durationYears": 4,
+    "awardDate": "06/10/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $6.9B contract to Raytheon for the production of advanced fighter jet components. The contract spans 9 years and includes deployment to bases in Diego Garcia, Alaska.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 6945676932,
+    "durationYears": 4,
+    "awardDate": "11/20/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $2.4B contract to BAE Systems for the production of advanced fighter jet components. The contract spans 4 years and includes deployment to bases in Ramstein, Guam.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 2405544388,
+    "durationYears": 9,
+    "awardDate": "02/16/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $6.2B contract to General Dynamics for the production of next-generation hypersonic missile defense systems. The contract spans 8 years and includes deployment to bases in Diego Garcia, Guam.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 6174409688,
+    "durationYears": 6,
+    "awardDate": "09/18/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $4.3B contract to Lockheed Martin for the production of autonomous reconnaissance drones. The contract spans 9 years and includes deployment to bases in Guam, Diego Garcia.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 4334464625,
+    "durationYears": 3,
+    "awardDate": "02/01/2026"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $10.0B contract to Lockheed Martin for the production of next-generation hypersonic missile defense systems. The contract spans 4 years and includes deployment to bases in Alaska, Diego Garcia.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 9975970993,
+    "durationYears": 6,
+    "awardDate": "06/30/2026"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $4.2B contract to BAE Systems for the production of autonomous reconnaissance drones. The contract spans 5 years and includes deployment to bases in Guam, Alaska.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 4181153378,
+    "durationYears": 8,
+    "awardDate": "04/27/2026"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $6.4B contract to General Dynamics for the production of advanced fighter jet components. The contract spans 3 years and includes deployment to bases in Guam, Ramstein.",
+    "contractor": "General Dynamics",
+    "contractValueUSD": 6429978222,
+    "durationYears": 4,
+    "awardDate": "11/13/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $8.7B contract to Boeing Defense for the production of new naval frigates. The contract spans 9 years and includes deployment to bases in Guam, Diego Garcia.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 8707418808,
+    "durationYears": 5,
+    "awardDate": "10/25/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $5.3B contract to Lockheed Martin for the production of new naval frigates. The contract spans 7 years and includes deployment to bases in Alaska, Okinawa.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 5323128922,
+    "durationYears": 4,
+    "awardDate": "05/06/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $6.8B contract to Raytheon for the production of autonomous reconnaissance drones. The contract spans 9 years and includes deployment to bases in Alaska, Okinawa.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 6826600971,
+    "durationYears": 5,
+    "awardDate": "05/10/2025"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $9.4B contract to BAE Systems for the production of advanced fighter jet components. The contract spans 5 years and includes deployment to bases in Guam, Ramstein.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 9358142501,
+    "durationYears": 9,
+    "awardDate": "06/08/2026"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $2.2B contract to Raytheon for the production of advanced fighter jet components. The contract spans 4 years and includes deployment to bases in Okinawa, Alaska.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 2219410167,
+    "durationYears": 6,
+    "awardDate": "10/13/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $6.6B contract to Boeing Defense for the production of new naval frigates. The contract spans 4 years and includes deployment to bases in Diego Garcia, Okinawa.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 6609889332,
+    "durationYears": 9,
+    "awardDate": "09/21/2025"
+  },
+  {
+    "defenseUpdate": "The U.S. Department of Defense awarded a $4.5B contract to Raytheon for the production of autonomous reconnaissance drones. The contract spans 7 years and includes deployment to bases in Ramstein, Okinawa.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 4474699078,
+    "durationYears": 3,
+    "awardDate": "03/17/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $8.1B contract to Lockheed Martin for the production of next-generation hypersonic missile defense systems. The contract spans 4 years and includes deployment to bases in Alaska, Diego Garcia.",
+    "contractor": "Lockheed Martin",
+    "contractValueUSD": 8141297188,
+    "durationYears": 4,
+    "awardDate": "08/18/2025"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $7.7B contract to Boeing Defense for the production of new naval frigates. The contract spans 4 years and includes deployment to bases in Guam, Diego Garcia.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 7691053485,
+    "durationYears": 3,
+    "awardDate": "10/17/2026"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $7.1B contract to Northrop Grumman for the production of autonomous reconnaissance drones. The contract spans 9 years and includes deployment to bases in Guam, Ramstein.",
+    "contractor": "Northrop Grumman",
+    "contractValueUSD": 7095045611,
+    "durationYears": 6,
+    "awardDate": "01/15/2025"
+  },
+  {
+    "defenseUpdate": "The Indian Ministry of Defence awarded a $9.5B contract to Raytheon for the production of advanced fighter jet components. The contract spans 7 years and includes deployment to bases in Diego Garcia, Okinawa.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 9547253005,
+    "durationYears": 10,
+    "awardDate": "09/04/2025"
+  },
+  {
+    "defenseUpdate": "The German Bundeswehr awarded a $5.8B contract to BAE Systems for the production of new naval frigates. The contract spans 9 years and includes deployment to bases in Ramstein, Diego Garcia.",
+    "contractor": "BAE Systems",
+    "contractValueUSD": 5752300497,
+    "durationYears": 3,
+    "awardDate": "04/07/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $8.1B contract to Boeing Defense for the production of advanced fighter jet components. The contract spans 6 years and includes deployment to bases in Guam, Diego Garcia.",
+    "contractor": "Boeing Defense",
+    "contractValueUSD": 8109673166,
+    "durationYears": 8,
+    "awardDate": "02/19/2025"
+  },
+  {
+    "defenseUpdate": "The UK Ministry of Defence awarded a $4.7B contract to Raytheon for the production of autonomous reconnaissance drones. The contract spans 3 years and includes deployment to bases in Guam, Ramstein.",
+    "contractor": "Raytheon",
+    "contractValueUSD": 4724053969,
+    "durationYears": 8,
+    "awardDate": "09/29/2026"
+  }
+]

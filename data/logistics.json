@@ -1,0 +1,1502 @@
+[
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-704586-ML",
+      "carrier": "DHL",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2026-02-22T00:00:00Z",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-09-12",
+      "origin": "Shanghai, CN",
+      "destination": "Seoul, South Korea"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-494187-XJ",
+      "carrier": "UPS",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "Thu, 22 May 2025 00:00:00 GMT",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-07-02",
+      "origin": "Stuttgart, Germany",
+      "destination": "Austin, TX"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-236042-ML",
+      "carrier": "DHL",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2025-01-07T00:00:00Z",
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2026-02-15",
+      "origin": "Lagos, Nigeria",
+      "destination": "Shanghai, CN"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-952073-XJ",
+      "carrier": "DHL",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "02/10/2026",
+        "note": "Container loaded onto truck, en route to final destination"
+      },
+      "estimatedArrival": "2025-01-09",
+      "origin": "Dubai, UAE",
+      "destination": "Lagos, Nigeria"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-235544-XJ",
+      "carrier": "CMA CGM",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "January 09, 2025",
+        "note": "Container offloaded from vessel, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-08-10",
+      "origin": "Seoul, South Korea",
+      "destination": "Lagos, Nigeria"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-721139-XJ",
+      "carrier": "FedEx",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": "2026-10-17T00:00:00",
+        "note": "Container loaded onto truck, en route to final destination"
+      },
+      "estimatedArrival": "2025-05-19",
+      "origin": "Austin, TX",
+      "destination": "Lisbon, Portugal"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-375033-ML",
+      "carrier": "FedEx",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "January 15, 2026",
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2026-09-04",
+      "origin": "Dubai, UAE",
+      "destination": "Denver, CO"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-999120-XJ",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2025-02-12T00:00:00",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-05-17",
+      "origin": "Sao Paulo, Brazil",
+      "destination": "Dubai, UAE"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-954303-RT",
+      "carrier": "UPS",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "Tue, 07 Oct 2025 00:00:00 GMT",
+        "note": "Container loaded onto truck, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-11-23",
+      "origin": "Stuttgart, Germany",
+      "destination": "Nairobi, Kenya"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-734362-ML",
+      "carrier": "CMA CGM",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "August 19, 2025",
+        "note": "Container offloaded from vessel, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-07-25",
+      "origin": "Austin, TX",
+      "destination": "Nairobi, Kenya"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-226642-RT",
+      "carrier": "UPS",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": 1754332200,
+        "note": "Container cleared customs, en route to final destination"
+      },
+      "estimatedArrival": "2026-02-12",
+      "origin": "Manchester, UK",
+      "destination": "Mumbai, India"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-276028-ML",
+      "carrier": "FedEx",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "09/24/2026",
+        "note": "Container offloaded from vessel, en route to final destination"
+      },
+      "estimatedArrival": "2026-12-18",
+      "origin": "Cairo, Egypt",
+      "destination": "Manchester, UK"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-112658-QT",
+      "carrier": "DHL",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": 1747938600,
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-04-04",
+      "origin": "Austin, TX",
+      "destination": "Stuttgart, Germany"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-570715-QT",
+      "carrier": "DHL",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "2025-05-15T00:00:00Z",
+        "note": "Container cleared customs, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-01-10",
+      "origin": "Sydney, Australia",
+      "destination": "Dubai, UAE"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-128493-XJ",
+      "carrier": "UPS",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "03/11/2025",
+        "note": "Container loaded onto truck, pending documentation"
+      },
+      "estimatedArrival": "2026-10-13",
+      "origin": "Rotterdam, NL",
+      "destination": "Cairo, Egypt"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-621195-XJ",
+      "carrier": "UPS",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "December 22, 2025",
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2025-03-05",
+      "origin": "Dubai, UAE",
+      "destination": "Barcelona, Spain"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-287949-ML",
+      "carrier": "UPS",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": "September 09, 2025",
+        "note": "Container cleared customs, en route to final destination"
+      },
+      "estimatedArrival": "2026-03-29",
+      "origin": "Seoul, South Korea",
+      "destination": "Lafayette, LA"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-159364-RT",
+      "carrier": "UPS",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": "Thu, 10 Apr 2025 00:00:00 GMT",
+        "note": "Container cleared customs, pending documentation"
+      },
+      "estimatedArrival": "2026-04-24",
+      "origin": "Seoul, South Korea",
+      "destination": "Lagos, Nigeria"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-434829-RT",
+      "carrier": "Maersk",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "October 21, 2026",
+        "note": "Container flagged for inspection, en route to final destination"
+      },
+      "estimatedArrival": "2025-11-04",
+      "origin": "Manchester, UK",
+      "destination": "Seoul, South Korea"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-325242-RT",
+      "carrier": "UPS",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "2026-07-22T00:00:00Z",
+        "note": "Container loaded onto truck, en route to final destination"
+      },
+      "estimatedArrival": "2026-09-14",
+      "origin": "Toronto, Canada",
+      "destination": "Lafayette, LA"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-757668-RT",
+      "carrier": "DHL",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "Mon, 19 Jan 2026 00:00:00 GMT",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-07-10",
+      "origin": "Denver, CO",
+      "destination": "Toronto, Canada"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-988736-RT",
+      "carrier": "CMA CGM",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "2025-09-29T00:00:00Z",
+        "note": "Container offloaded from vessel, pending documentation"
+      },
+      "estimatedArrival": "2025-04-13",
+      "origin": "Seoul, South Korea",
+      "destination": "Mumbai, India"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-271906-XJ",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2026-05-16T00:00:00Z",
+        "note": "Container loaded onto truck, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-05-28",
+      "origin": "Lisbon, Portugal",
+      "destination": "Toronto, Canada"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-323033-QT",
+      "carrier": "FedEx",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": 1761244200,
+        "note": "Container offloaded from vessel, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-07-29",
+      "origin": "Barcelona, Spain",
+      "destination": "Shanghai, CN"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-351734-QT",
+      "carrier": "DHL",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "September 25, 2026",
+        "note": "Container loaded onto truck, en route to final destination"
+      },
+      "estimatedArrival": "2025-06-19",
+      "origin": "Sao Paulo, Brazil",
+      "destination": "Toronto, Canada"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-348257-QT",
+      "carrier": "FedEx",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "2026-10-30T00:00:00Z",
+        "note": "Container offloaded from vessel, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-09-02",
+      "origin": "Mumbai, India",
+      "destination": "Austin, TX"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-703174-XJ",
+      "carrier": "UPS",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "March 10, 2026",
+        "note": "Container loaded onto truck, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-06-29",
+      "origin": "Sydney, Australia",
+      "destination": "Lafayette, LA"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-407584-QT",
+      "carrier": "FedEx",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2026-11-07T00:00:00",
+        "note": "Container loaded onto truck, pending documentation"
+      },
+      "estimatedArrival": "2025-01-10",
+      "origin": "Toronto, Canada",
+      "destination": "Shanghai, CN"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-959704-ML",
+      "carrier": "Maersk",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": 1796668200,
+        "note": "Container loaded onto truck, en route to final destination"
+      },
+      "estimatedArrival": "2025-02-28",
+      "origin": "Sao Paulo, Brazil",
+      "destination": "Shanghai, CN"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-557616-XJ",
+      "carrier": "FedEx",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": "2025-05-08T00:00:00",
+        "note": "Container offloaded from vessel, pending documentation"
+      },
+      "estimatedArrival": "2026-02-07",
+      "origin": "Stuttgart, Germany",
+      "destination": "Denver, CO"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-323812-QT",
+      "carrier": "FedEx",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": "05/12/2025",
+        "note": "Container flagged for inspection, en route to final destination"
+      },
+      "estimatedArrival": "2026-04-24",
+      "origin": "Tokyo, Japan",
+      "destination": "Tokyo, Japan"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-179096-RT",
+      "carrier": "CMA CGM",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "02/12/2026",
+        "note": "Container cleared customs, pending documentation"
+      },
+      "estimatedArrival": "2026-05-05",
+      "origin": "Austin, TX",
+      "destination": "Sao Paulo, Brazil"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-103616-QT",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "09/01/2025",
+        "note": "Container offloaded from vessel, en route to final destination"
+      },
+      "estimatedArrival": "2026-09-22",
+      "origin": "Shanghai, CN",
+      "destination": "Mumbai, India"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-754211-ML",
+      "carrier": "FedEx",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "Sat, 08 Feb 2025 00:00:00 GMT",
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2025-11-01",
+      "origin": "Lagos, Nigeria",
+      "destination": "Barcelona, Spain"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-620155-ML",
+      "carrier": "Maersk",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "January 11, 2026",
+        "note": "Container loaded onto truck, en route to final destination"
+      },
+      "estimatedArrival": "2026-04-10",
+      "origin": "Cairo, Egypt",
+      "destination": "Barcelona, Spain"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-489284-XJ",
+      "carrier": "DHL",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "2025-02-10T00:00:00Z",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-06-05",
+      "origin": "Dubai, UAE",
+      "destination": "Manchester, UK"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-934103-ML",
+      "carrier": "DHL",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "08/11/2026",
+        "note": "Container cleared customs, en route to final destination"
+      },
+      "estimatedArrival": "2026-09-02",
+      "origin": "Toronto, Canada",
+      "destination": "Seoul, South Korea"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-319011-XJ",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "December 17, 2026",
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2026-08-12",
+      "origin": "Nairobi, Kenya",
+      "destination": "Lafayette, LA"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-983020-XJ",
+      "carrier": "UPS",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "2026-03-14T00:00:00",
+        "note": "Container cleared customs, en route to final destination"
+      },
+      "estimatedArrival": "2025-01-15",
+      "origin": "Stuttgart, Germany",
+      "destination": "Lisbon, Portugal"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-836310-QT",
+      "carrier": "FedEx",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2025-10-31T00:00:00Z",
+        "note": "Container loaded onto truck, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-08-16",
+      "origin": "Seoul, South Korea",
+      "destination": "Lafayette, LA"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-499513-XJ",
+      "carrier": "FedEx",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": "July 16, 2026",
+        "note": "Container offloaded from vessel, pending documentation"
+      },
+      "estimatedArrival": "2025-04-17",
+      "origin": "Shanghai, CN",
+      "destination": "Lisbon, Portugal"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-402321-ML",
+      "carrier": "FedEx",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "Sun, 05 Jan 2025 00:00:00 GMT",
+        "note": "Container offloaded from vessel, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-12-03",
+      "origin": "Sao Paulo, Brazil",
+      "destination": "Cairo, Egypt"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-877322-QT",
+      "carrier": "FedEx",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "Sun, 28 Jun 2026 00:00:00 GMT",
+        "note": "Container cleared customs, en route to final destination"
+      },
+      "estimatedArrival": "2025-11-04",
+      "origin": "Mumbai, India",
+      "destination": "Mumbai, India"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-457572-RT",
+      "carrier": "CMA CGM",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "12/14/2026",
+        "note": "Container offloaded from vessel, pending documentation"
+      },
+      "estimatedArrival": "2026-05-29",
+      "origin": "Sydney, Australia",
+      "destination": "Barcelona, Spain"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-235022-QT",
+      "carrier": "DHL",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "10/27/2026",
+        "note": "Container offloaded from vessel, en route to final destination"
+      },
+      "estimatedArrival": "2026-11-05",
+      "origin": "Nairobi, Kenya",
+      "destination": "Stuttgart, Germany"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-170666-RT",
+      "carrier": "XPO Logistics",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2026-12-16T00:00:00",
+        "note": "Container loaded onto truck, pending documentation"
+      },
+      "estimatedArrival": "2025-09-19",
+      "origin": "Seoul, South Korea",
+      "destination": "Dubai, UAE"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-520283-ML",
+      "carrier": "DHL",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": 1783103400,
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-11-27",
+      "origin": "Shanghai, CN",
+      "destination": "Sydney, Australia"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-549190-RT",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "2026-02-01T00:00:00Z",
+        "note": "Container loaded onto truck, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-09-28",
+      "origin": "Sao Paulo, Brazil",
+      "destination": "Barcelona, Spain"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-311110-RT",
+      "carrier": "Maersk",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "March 02, 2025",
+        "note": "Container loaded onto truck, en route to final destination"
+      },
+      "estimatedArrival": "2025-03-27",
+      "origin": "Manchester, UK",
+      "destination": "Manchester, UK"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-238840-XJ",
+      "carrier": "Maersk",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": 1767119400,
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2026-06-03",
+      "origin": "Cairo, Egypt",
+      "destination": "Lafayette, LA"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-446600-RT",
+      "carrier": "CMA CGM",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": 1764181800,
+        "note": "Container cleared customs, en route to final destination"
+      },
+      "estimatedArrival": "2025-12-27",
+      "origin": "Singapore",
+      "destination": "Mumbai, India"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-367141-RT",
+      "carrier": "DHL",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "2025-01-08T00:00:00",
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2026-04-03",
+      "origin": "Shanghai, CN",
+      "destination": "Sydney, Australia"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-925120-RT",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "2026-12-01T00:00:00",
+        "note": "Container cleared customs, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-03-01",
+      "origin": "Manchester, UK",
+      "destination": "Dubai, UAE"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-367758-ML",
+      "carrier": "Maersk",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": 1758306600,
+        "note": "Container cleared customs, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-06-09",
+      "origin": "Seoul, South Korea",
+      "destination": "Lisbon, Portugal"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-595252-ML",
+      "carrier": "Maersk",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": "July 26, 2025",
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2026-03-13",
+      "origin": "Austin, TX",
+      "destination": "Sydney, Australia"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-913203-QT",
+      "carrier": "UPS",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "03/07/2025",
+        "note": "Container offloaded from vessel, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-02-23",
+      "origin": "Tokyo, Japan",
+      "destination": "Lagos, Nigeria"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-752435-ML",
+      "carrier": "UPS",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": "Tue, 09 Jun 2026 00:00:00 GMT",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-06-27",
+      "origin": "Lagos, Nigeria",
+      "destination": "Shanghai, CN"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-866846-XJ",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "2025-08-17T00:00:00",
+        "note": "Container cleared customs, pending documentation"
+      },
+      "estimatedArrival": "2025-03-12",
+      "origin": "Tokyo, Japan",
+      "destination": "Lafayette, LA"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-800420-XJ",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "09/14/2026",
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2026-05-14",
+      "origin": "Barcelona, Spain",
+      "destination": "Lafayette, LA"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-452987-QT",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": 1754159400,
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2025-10-04",
+      "origin": "Sydney, Australia",
+      "destination": "Austin, TX"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-413339-ML",
+      "carrier": "Maersk",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": "12/29/2025",
+        "note": "Container flagged for inspection, en route to final destination"
+      },
+      "estimatedArrival": "2026-06-06",
+      "origin": "Austin, TX",
+      "destination": "Seoul, South Korea"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-437503-RT",
+      "carrier": "CMA CGM",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "Mon, 15 Sep 2025 00:00:00 GMT",
+        "note": "Container offloaded from vessel, en route to final destination"
+      },
+      "estimatedArrival": "2026-08-22",
+      "origin": "Nairobi, Kenya",
+      "destination": "Lagos, Nigeria"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-247173-RT",
+      "carrier": "Maersk",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": 1757788200,
+        "note": "Container loaded onto truck, pending documentation"
+      },
+      "estimatedArrival": "2025-02-15",
+      "origin": "Denver, CO",
+      "destination": "Rotterdam, NL"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-470959-QT",
+      "carrier": "UPS",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "2026-09-18T00:00:00",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-11-16",
+      "origin": "Barcelona, Spain",
+      "destination": "Lagos, Nigeria"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-338401-XJ",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": 1777314600,
+        "note": "Container flagged for inspection, en route to final destination"
+      },
+      "estimatedArrival": "2026-01-07",
+      "origin": "Lisbon, Portugal",
+      "destination": "Dubai, UAE"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-219200-ML",
+      "carrier": "Maersk",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "Wed, 01 Oct 2025 00:00:00 GMT",
+        "note": "Container loaded onto truck, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-01-04",
+      "origin": "Sydney, Australia",
+      "destination": "Sydney, Australia"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-891270-QT",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "Tue, 10 Feb 2026 00:00:00 GMT",
+        "note": "Container cleared customs, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-08-08",
+      "origin": "Cairo, Egypt",
+      "destination": "Mumbai, India"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-356578-QT",
+      "carrier": "FedEx",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": 1792521000,
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2026-09-30",
+      "origin": "Lafayette, LA",
+      "destination": "Mumbai, India"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-581554-RT",
+      "carrier": "DHL",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "2025-08-03T00:00:00",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-12-18",
+      "origin": "Austin, TX",
+      "destination": "Manchester, UK"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-522424-QT",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "2026-01-16T00:00:00",
+        "note": "Container offloaded from vessel, en route to final destination"
+      },
+      "estimatedArrival": "2026-07-08",
+      "origin": "Sydney, Australia",
+      "destination": "Barcelona, Spain"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-409226-QT",
+      "carrier": "DHL",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": 1785436200,
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2026-07-16",
+      "origin": "Seoul, South Korea",
+      "destination": "Austin, TX"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-540830-QT",
+      "carrier": "FedEx",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2025-05-28T00:00:00Z",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-04-07",
+      "origin": "Lisbon, Portugal",
+      "destination": "Sydney, Australia"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-707410-XJ",
+      "carrier": "FedEx",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": "Tue, 28 Apr 2026 00:00:00 GMT",
+        "note": "Container offloaded from vessel, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-12-27",
+      "origin": "Cairo, Egypt",
+      "destination": "Shanghai, CN"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-963944-ML",
+      "carrier": "CMA CGM",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "Wed, 26 Feb 2025 00:00:00 GMT",
+        "note": "Container cleared customs, en route to final destination"
+      },
+      "estimatedArrival": "2026-04-03",
+      "origin": "Seoul, South Korea",
+      "destination": "Shanghai, CN"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-837428-ML",
+      "carrier": "Maersk",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": 1779561000,
+        "note": "Container cleared customs, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-08-31",
+      "origin": "Sydney, Australia",
+      "destination": "Rotterdam, NL"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-958304-XJ",
+      "carrier": "DHL",
+      "currentStatus": "Delivered",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2026-06-11T00:00:00",
+        "note": "Container cleared customs, pending documentation"
+      },
+      "estimatedArrival": "2025-03-08",
+      "origin": "Shanghai, CN",
+      "destination": "Toronto, Canada"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-731796-XJ",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "January 14, 2026",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-02-19",
+      "origin": "Nairobi, Kenya",
+      "destination": "Tokyo, Japan"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-630084-ML",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2026-02-25T00:00:00Z",
+        "note": "Container offloaded from vessel, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-01-18",
+      "origin": "Toronto, Canada",
+      "destination": "Manchester, UK"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-183124-QT",
+      "carrier": "FedEx",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2026-11-29T00:00:00",
+        "note": "Container loaded onto truck, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-10-09",
+      "origin": "Lisbon, Portugal",
+      "destination": "Austin, TX"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-762736-ML",
+      "carrier": "CMA CGM",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "2026-07-14T00:00:00",
+        "note": "Container loaded onto truck, pending documentation"
+      },
+      "estimatedArrival": "2026-10-25",
+      "origin": "Nairobi, Kenya",
+      "destination": "Sydney, Australia"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-774837-RT",
+      "carrier": "CMA CGM",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "2025-05-18T00:00:00",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-02-16",
+      "origin": "Manchester, UK",
+      "destination": "Lisbon, Portugal"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-138428-XJ",
+      "carrier": "Maersk",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "2025-05-16T00:00:00Z",
+        "note": "Container flagged for inspection, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-08-27",
+      "origin": "Nairobi, Kenya",
+      "destination": "Barcelona, Spain"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-506451-QT",
+      "carrier": "FedEx",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "11/10/2026",
+        "note": "Container cleared customs, pending documentation"
+      },
+      "estimatedArrival": "2026-04-11",
+      "origin": "Lagos, Nigeria",
+      "destination": "Denver, CO"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-848524-ML",
+      "carrier": "Maersk",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "12/02/2025",
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2025-08-19",
+      "origin": "Tokyo, Japan",
+      "destination": "Shanghai, CN"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-471524-RT",
+      "carrier": "Maersk",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "Sat, 30 Aug 2025 00:00:00 GMT",
+        "note": "Container offloaded from vessel, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-11-05",
+      "origin": "Tokyo, Japan",
+      "destination": "Singapore"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-438590-ML",
+      "carrier": "UPS",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "Fri, 27 Mar 2026 00:00:00 GMT",
+        "note": "Container offloaded from vessel, en route to final destination"
+      },
+      "estimatedArrival": "2025-05-11",
+      "origin": "Rotterdam, NL",
+      "destination": "Sydney, Australia"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-601681-QT",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "2025-09-27T00:00:00",
+        "note": "Container cleared customs, en route to final destination"
+      },
+      "estimatedArrival": "2026-06-06",
+      "origin": "Nairobi, Kenya",
+      "destination": "Tokyo, Japan"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-209755-XJ",
+      "carrier": "UPS",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "2026-05-10T00:00:00",
+        "note": "Container offloaded from vessel, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-08-21",
+      "origin": "Shanghai, CN",
+      "destination": "Lagos, Nigeria"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-308092-RT",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "Sat, 29 Nov 2025 00:00:00 GMT",
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2026-09-09",
+      "origin": "Rotterdam, NL",
+      "destination": "Lagos, Nigeria"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-711088-RT",
+      "carrier": "DHL",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": "2026-07-05T00:00:00",
+        "note": "Container loaded onto truck, awaiting customs clearance"
+      },
+      "estimatedArrival": "2026-10-17",
+      "origin": "Stuttgart, Germany",
+      "destination": "Lafayette, LA"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-474509-RT",
+      "carrier": "XPO Logistics",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "02/26/2026",
+        "note": "Container cleared customs, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-08-26",
+      "origin": "Cairo, Egypt",
+      "destination": "Cairo, Egypt"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-412646-XJ",
+      "carrier": "Maersk",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Shanghai",
+        "timestamp": "May 18, 2025",
+        "note": "Container cleared customs, en route to final destination"
+      },
+      "estimatedArrival": "2025-08-12",
+      "origin": "Toronto, Canada",
+      "destination": "Sydney, Australia"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-794057-QT",
+      "carrier": "Maersk",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": 1779733800,
+        "note": "Container flagged for inspection, pending documentation"
+      },
+      "estimatedArrival": "2025-06-14",
+      "origin": "Lisbon, Portugal",
+      "destination": "Barcelona, Spain"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-794730-RT",
+      "carrier": "FedEx",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Hamburg",
+        "timestamp": "February 07, 2026",
+        "note": "Container loaded onto truck, pending documentation"
+      },
+      "estimatedArrival": "2025-02-08",
+      "origin": "Barcelona, Spain",
+      "destination": "Seoul, South Korea"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-970177-XJ",
+      "carrier": "UPS",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "Thu, 24 Dec 2026 00:00:00 GMT",
+        "note": "Container cleared customs, pending documentation"
+      },
+      "estimatedArrival": "2025-06-17",
+      "origin": "Denver, CO",
+      "destination": "Denver, CO"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-283553-ML",
+      "carrier": "Maersk",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": "March 12, 2025",
+        "note": "Container cleared customs, pending documentation"
+      },
+      "estimatedArrival": "2025-09-18",
+      "origin": "Nairobi, Kenya",
+      "destination": "Denver, CO"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-711401-RT",
+      "carrier": "DHL",
+      "currentStatus": "In Transit",
+      "lastScan": {
+        "location": "Port of Singapore",
+        "timestamp": 1753986600,
+        "note": "Container cleared customs, en route to final destination"
+      },
+      "estimatedArrival": "2026-04-28",
+      "origin": "Lafayette, LA",
+      "destination": "Manchester, UK"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-285268-XJ",
+      "carrier": "UPS",
+      "currentStatus": "Out for Delivery",
+      "lastScan": {
+        "location": "Port of Los Angeles",
+        "timestamp": 1783794600,
+        "note": "Container offloaded from vessel, pending documentation"
+      },
+      "estimatedArrival": "2026-05-14",
+      "origin": "Lafayette, LA",
+      "destination": "Lisbon, Portugal"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-220486-RT",
+      "carrier": "Maersk",
+      "currentStatus": "Delayed",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": "2025-12-11T00:00:00",
+        "note": "Container loaded onto truck, awaiting customs clearance"
+      },
+      "estimatedArrival": "2025-03-20",
+      "origin": "Sydney, Australia",
+      "destination": "Singapore"
+    }
+  },
+  {
+    "trackingUpdate": {
+      "shipmentId": "LOG-524137-XJ",
+      "carrier": "CMA CGM",
+      "currentStatus": "Customs Hold",
+      "lastScan": {
+        "location": "Port of Rotterdam",
+        "timestamp": 1755801000,
+        "note": "Container cleared customs, pending documentation"
+      },
+      "estimatedArrival": "2026-05-07",
+      "origin": "Manchester, UK",
+      "destination": "Lagos, Nigeria"
+    }
+  }
+]

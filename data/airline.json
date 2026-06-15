@@ -1,0 +1,782 @@
+[
+  {
+    "airlineUpdate": {
+      "carrier": "Lufthansa",
+      "headline": "Lufthansa Announces New Direct Route",
+      "body": "Lufthansa revised its pricing for economy class tickets, as part of its international expansion plans.",
+      "completionDate": "2026-04-06"
+    }
+  },
+  {
+    "headline": "Singapore Airlines Cancels 85 Flights as Seoul Hub Faces Severe Weather",
+    "body": "Singapore Airlines canceled approximately 84 flights due to air traffic control issues. The airline says affected passengers can rebook for free.",
+    "createdAt": "Thu, 23 Oct 2025 00:00:00 GMT",
+    "airline": "Singapore Airlines",
+    "flightsAffected": 143
+  },
+  {
+    "headline": "Ryanair Cancels 97 Flights as Cairo Hub Faces Severe Weather",
+    "body": "Ryanair canceled approximately 198 flights due to severe thunderstorms. The airline says affected passengers can rebook for free.",
+    "createdAt": "Wed, 12 Aug 2026 00:00:00 GMT",
+    "airline": "Ryanair",
+    "flightsAffected": 216
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Lufthansa",
+      "headline": "Lufthansa Orders New Aircraft Fleet",
+      "body": "Lufthansa revised its pricing for a direct service to Tokyo, Japan, as part of its international expansion plans.",
+      "completionDate": "2026-04-09"
+    }
+  },
+  {
+    "headline": "United Airlines Cancels 213 Flights as Cairo Hub Faces Severe Weather",
+    "body": "United Airlines canceled approximately 231 flights due to air traffic control issues. The airline says affected passengers can rebook for free.",
+    "createdAt": "2025-03-21T00:00:00",
+    "airline": "United Airlines",
+    "flightsAffected": 91
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Singapore Airlines",
+      "headline": "Singapore Airlines Orders New Aircraft Fleet",
+      "body": "Singapore Airlines announced a new route to 150 Boeing 737 MAX 10 jets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-05-12"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Announces New Direct Route",
+      "body": "Ryanair revised its pricing for economy class tickets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-03-16"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Announces New Direct Route",
+      "body": "Ryanair revised its pricing for a direct service to Denver, CO, as part of its international expansion plans.",
+      "completionDate": "2026-01-02"
+    }
+  },
+  {
+    "headline": "Emirates Cancels 68 Flights as Toronto Hub Faces Severe Weather",
+    "body": "Emirates canceled approximately 251 flights due to severe thunderstorms. The airline says affected passengers can rebook for free.",
+    "createdAt": "2025-12-02T00:00:00Z",
+    "airline": "Emirates",
+    "flightsAffected": 175
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Singapore Airlines",
+      "headline": "Singapore Airlines Orders New Aircraft Fleet",
+      "body": "Singapore Airlines announced a new route to 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2025-06-18"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Announces New Direct Route",
+      "body": "Ryanair finalized an order for a direct service to Sao Paulo, Brazil, as part of its international expansion plans.",
+      "completionDate": "2026-01-05"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "United Airlines",
+      "headline": "United Airlines Orders New Aircraft Fleet",
+      "body": "United Airlines announced a new route to 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-01-28"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Orders New Aircraft Fleet",
+      "body": "Ryanair announced a new route to 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-08-22"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Southwest Airlines",
+      "headline": "Southwest Airlines Adjusts Ticket Pricing Strategy",
+      "body": "Southwest Airlines revised its pricing for economy class tickets, as part of its cost-reduction initiative.",
+      "completionDate": "2025-12-09"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Singapore Airlines",
+      "headline": "Singapore Airlines Orders New Aircraft Fleet",
+      "body": "Singapore Airlines revised its pricing for a direct service to Mumbai, India, as part of its cost-reduction initiative.",
+      "completionDate": "2026-03-26"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "United Airlines",
+      "headline": "United Airlines Orders New Aircraft Fleet",
+      "body": "United Airlines announced a new route to 150 Boeing 737 MAX 10 jets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-08-10"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Southwest Airlines",
+      "headline": "Southwest Airlines Announces New Direct Route",
+      "body": "Southwest Airlines finalized an order for economy class tickets, as part of its international expansion plans.",
+      "completionDate": "2025-12-18"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Announces New Direct Route",
+      "body": "Delta Air Lines announced a new route to economy class tickets, as part of its international expansion plans.",
+      "completionDate": "2026-05-08"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Adjusts Ticket Pricing Strategy",
+      "body": "Ryanair revised its pricing for economy class tickets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-11-04"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "United Airlines",
+      "headline": "United Airlines Orders New Aircraft Fleet",
+      "body": "United Airlines finalized an order for a direct service to Lafayette, LA, as part of its international expansion plans.",
+      "completionDate": "2026-01-23"
+    }
+  },
+  {
+    "headline": "Lufthansa Cancels 211 Flights as Toronto Hub Faces Severe Weather",
+    "body": "Lufthansa canceled approximately 169 flights due to a ground stop. The airline says affected passengers can rebook for free.",
+    "createdAt": 1748802600,
+    "airline": "Lufthansa",
+    "flightsAffected": 67
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Adjusts Ticket Pricing Strategy",
+      "body": "Delta Air Lines revised its pricing for economy class tickets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-04-23"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Emirates",
+      "headline": "Emirates Orders New Aircraft Fleet",
+      "body": "Emirates finalized an order for economy class tickets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-10-24"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Announces New Direct Route",
+      "body": "Delta Air Lines announced a new route to a direct service to Denver, CO, as part of its international expansion plans.",
+      "completionDate": "2026-10-29"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "United Airlines",
+      "headline": "United Airlines Orders New Aircraft Fleet",
+      "body": "United Airlines revised its pricing for 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-06-26"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Southwest Airlines",
+      "headline": "Southwest Airlines Adjusts Ticket Pricing Strategy",
+      "body": "Southwest Airlines finalized an order for 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-12-15"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Emirates",
+      "headline": "Emirates Orders New Aircraft Fleet",
+      "body": "Emirates finalized an order for 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2025-03-28"
+    }
+  },
+  {
+    "headline": "Singapore Airlines Cancels 53 Flights as Lafayette Hub Faces Severe Weather",
+    "body": "Singapore Airlines canceled approximately 137 flights due to air traffic control issues. The airline says affected passengers can rebook for free.",
+    "createdAt": "May 08, 2026",
+    "airline": "Singapore Airlines",
+    "flightsAffected": 231
+  },
+  {
+    "headline": "Ryanair Cancels 27 Flights as Toronto Hub Faces Severe Weather",
+    "body": "Ryanair canceled approximately 300 flights due to severe thunderstorms. The airline says affected passengers can rebook for free.",
+    "createdAt": "07/16/2026",
+    "airline": "Ryanair",
+    "flightsAffected": 69
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Adjusts Ticket Pricing Strategy",
+      "body": "Delta Air Lines announced a new route to a direct service to Sydney, Australia, as part of its international expansion plans.",
+      "completionDate": "2025-11-05"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Announces New Direct Route",
+      "body": "Ryanair finalized an order for economy class tickets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-10-30"
+    }
+  },
+  {
+    "headline": "Southwest Airlines Cancels 93 Flights as Cairo Hub Faces Severe Weather",
+    "body": "Southwest Airlines canceled approximately 121 flights due to a ground stop. The airline says affected passengers can rebook for free.",
+    "createdAt": 1741977000,
+    "airline": "Southwest Airlines",
+    "flightsAffected": 154
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Orders New Aircraft Fleet",
+      "body": "Ryanair announced a new route to 150 Boeing 737 MAX 10 jets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-07-19"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Adjusts Ticket Pricing Strategy",
+      "body": "Delta Air Lines announced a new route to economy class tickets, as part of its cost-reduction initiative.",
+      "completionDate": "2025-12-10"
+    }
+  },
+  {
+    "headline": "Lufthansa Cancels 187 Flights as Barcelona Hub Faces Severe Weather",
+    "body": "Lufthansa canceled approximately 106 flights due to a technical outage. The airline says affected passengers can rebook for free.",
+    "createdAt": "2025-04-08T00:00:00",
+    "airline": "Lufthansa",
+    "flightsAffected": 168
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Southwest Airlines",
+      "headline": "Southwest Airlines Orders New Aircraft Fleet",
+      "body": "Southwest Airlines announced a new route to a direct service to Cairo, Egypt, as part of its fleet renewal strategy.",
+      "completionDate": "2025-04-16"
+    }
+  },
+  {
+    "headline": "Singapore Airlines Cancels 151 Flights as Shanghai Hub Faces Severe Weather",
+    "body": "Singapore Airlines canceled approximately 92 flights due to severe thunderstorms. The airline says affected passengers can rebook for free.",
+    "createdAt": "04/08/2025",
+    "airline": "Singapore Airlines",
+    "flightsAffected": 237
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Adjusts Ticket Pricing Strategy",
+      "body": "Ryanair revised its pricing for 150 Boeing 737 MAX 10 jets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-05-20"
+    }
+  },
+  {
+    "headline": "Singapore Airlines Cancels 36 Flights as Shanghai Hub Faces Severe Weather",
+    "body": "Singapore Airlines canceled approximately 138 flights due to a ground stop. The airline says affected passengers can rebook for free.",
+    "createdAt": "Tue, 08 Jul 2025 00:00:00 GMT",
+    "airline": "Singapore Airlines",
+    "flightsAffected": 110
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Announces New Direct Route",
+      "body": "Delta Air Lines finalized an order for 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-09-21"
+    }
+  },
+  {
+    "headline": "Southwest Airlines Cancels 58 Flights as Singapore Hub Faces Severe Weather",
+    "body": "Southwest Airlines canceled approximately 126 flights due to a technical outage. The airline says affected passengers can rebook for free.",
+    "createdAt": 1782930600,
+    "airline": "Southwest Airlines",
+    "flightsAffected": 127
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Orders New Aircraft Fleet",
+      "body": "Ryanair finalized an order for economy class tickets, as part of its fleet renewal strategy.",
+      "completionDate": "2026-01-08"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Announces New Direct Route",
+      "body": "Ryanair finalized an order for 150 Boeing 737 MAX 10 jets, as part of its fleet renewal strategy.",
+      "completionDate": "2026-09-05"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Singapore Airlines",
+      "headline": "Singapore Airlines Announces New Direct Route",
+      "body": "Singapore Airlines revised its pricing for a direct service to Stuttgart, Germany, as part of its fleet renewal strategy.",
+      "completionDate": "2025-08-10"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Singapore Airlines",
+      "headline": "Singapore Airlines Adjusts Ticket Pricing Strategy",
+      "body": "Singapore Airlines announced a new route to a direct service to Stuttgart, Germany, as part of its cost-reduction initiative.",
+      "completionDate": "2026-03-30"
+    }
+  },
+  {
+    "headline": "United Airlines Cancels 108 Flights as Lafayette Hub Faces Severe Weather",
+    "body": "United Airlines canceled approximately 282 flights due to air traffic control issues. The airline says affected passengers can rebook for free.",
+    "createdAt": "2026-03-16T00:00:00Z",
+    "airline": "United Airlines",
+    "flightsAffected": 157
+  },
+  {
+    "headline": "Ryanair Cancels 202 Flights as Denver Hub Faces Severe Weather",
+    "body": "Ryanair canceled approximately 243 flights due to air traffic control issues. The airline says affected passengers can rebook for free.",
+    "createdAt": "Wed, 14 Oct 2026 00:00:00 GMT",
+    "airline": "Ryanair",
+    "flightsAffected": 262
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Lufthansa",
+      "headline": "Lufthansa Announces New Direct Route",
+      "body": "Lufthansa revised its pricing for economy class tickets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-10-03"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Singapore Airlines",
+      "headline": "Singapore Airlines Adjusts Ticket Pricing Strategy",
+      "body": "Singapore Airlines announced a new route to a direct service to Denver, CO, as part of its international expansion plans.",
+      "completionDate": "2025-04-05"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Singapore Airlines",
+      "headline": "Singapore Airlines Announces New Direct Route",
+      "body": "Singapore Airlines announced a new route to a direct service to Dubai, UAE, as part of its cost-reduction initiative.",
+      "completionDate": "2025-03-09"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Singapore Airlines",
+      "headline": "Singapore Airlines Announces New Direct Route",
+      "body": "Singapore Airlines finalized an order for 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-06-08"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Announces New Direct Route",
+      "body": "Delta Air Lines announced a new route to 150 Boeing 737 MAX 10 jets, as part of its international expansion plans.",
+      "completionDate": "2026-04-30"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Southwest Airlines",
+      "headline": "Southwest Airlines Orders New Aircraft Fleet",
+      "body": "Southwest Airlines finalized an order for economy class tickets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-01-15"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Announces New Direct Route",
+      "body": "Ryanair announced a new route to a direct service to Manchester, UK, as part of its cost-reduction initiative.",
+      "completionDate": "2025-11-22"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Lufthansa",
+      "headline": "Lufthansa Announces New Direct Route",
+      "body": "Lufthansa finalized an order for economy class tickets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-12-07"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Lufthansa",
+      "headline": "Lufthansa Orders New Aircraft Fleet",
+      "body": "Lufthansa revised its pricing for economy class tickets, as part of its international expansion plans.",
+      "completionDate": "2025-09-13"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Orders New Aircraft Fleet",
+      "body": "Ryanair revised its pricing for a direct service to Manchester, UK, as part of its cost-reduction initiative.",
+      "completionDate": "2025-06-04"
+    }
+  },
+  {
+    "headline": "Singapore Airlines Cancels 193 Flights as Toronto Hub Faces Severe Weather",
+    "body": "Singapore Airlines canceled approximately 61 flights due to a ground stop. The airline says affected passengers can rebook for free.",
+    "createdAt": "10/19/2026",
+    "airline": "Singapore Airlines",
+    "flightsAffected": 234
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Orders New Aircraft Fleet",
+      "body": "Ryanair announced a new route to 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2025-10-21"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "United Airlines",
+      "headline": "United Airlines Announces New Direct Route",
+      "body": "United Airlines revised its pricing for 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-08-15"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Orders New Aircraft Fleet",
+      "body": "Delta Air Lines announced a new route to 150 Boeing 737 MAX 10 jets, as part of its international expansion plans.",
+      "completionDate": "2026-08-03"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "United Airlines",
+      "headline": "United Airlines Adjusts Ticket Pricing Strategy",
+      "body": "United Airlines finalized an order for economy class tickets, as part of its cost-reduction initiative.",
+      "completionDate": "2026-11-05"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Orders New Aircraft Fleet",
+      "body": "Delta Air Lines announced a new route to economy class tickets, as part of its cost-reduction initiative.",
+      "completionDate": "2025-03-27"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Adjusts Ticket Pricing Strategy",
+      "body": "Delta Air Lines revised its pricing for economy class tickets, as part of its international expansion plans.",
+      "completionDate": "2025-04-01"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Orders New Aircraft Fleet",
+      "body": "Delta Air Lines announced a new route to a direct service to Tokyo, Japan, as part of its fleet renewal strategy.",
+      "completionDate": "2026-01-24"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Adjusts Ticket Pricing Strategy",
+      "body": "Delta Air Lines finalized an order for 150 Boeing 737 MAX 10 jets, as part of its international expansion plans.",
+      "completionDate": "2026-07-04"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Emirates",
+      "headline": "Emirates Announces New Direct Route",
+      "body": "Emirates revised its pricing for economy class tickets, as part of its fleet renewal strategy.",
+      "completionDate": "2026-01-31"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Lufthansa",
+      "headline": "Lufthansa Adjusts Ticket Pricing Strategy",
+      "body": "Lufthansa finalized an order for 150 Boeing 737 MAX 10 jets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-10-20"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "United Airlines",
+      "headline": "United Airlines Adjusts Ticket Pricing Strategy",
+      "body": "United Airlines announced a new route to a direct service to Sao Paulo, Brazil, as part of its fleet renewal strategy.",
+      "completionDate": "2025-11-28"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Lufthansa",
+      "headline": "Lufthansa Orders New Aircraft Fleet",
+      "body": "Lufthansa revised its pricing for economy class tickets, as part of its fleet renewal strategy.",
+      "completionDate": "2026-02-02"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Southwest Airlines",
+      "headline": "Southwest Airlines Announces New Direct Route",
+      "body": "Southwest Airlines announced a new route to 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2025-04-22"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "United Airlines",
+      "headline": "United Airlines Adjusts Ticket Pricing Strategy",
+      "body": "United Airlines revised its pricing for economy class tickets, as part of its international expansion plans.",
+      "completionDate": "2025-01-12"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Adjusts Ticket Pricing Strategy",
+      "body": "Ryanair announced a new route to economy class tickets, as part of its fleet renewal strategy.",
+      "completionDate": "2026-11-15"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Adjusts Ticket Pricing Strategy",
+      "body": "Delta Air Lines announced a new route to economy class tickets, as part of its international expansion plans.",
+      "completionDate": "2026-08-04"
+    }
+  },
+  {
+    "headline": "United Airlines Cancels 229 Flights as Sao Paulo Hub Faces Severe Weather",
+    "body": "United Airlines canceled approximately 33 flights due to air traffic control issues. The airline says affected passengers can rebook for free.",
+    "createdAt": "November 30, 2026",
+    "airline": "United Airlines",
+    "flightsAffected": 134
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Orders New Aircraft Fleet",
+      "body": "Ryanair revised its pricing for 150 Boeing 737 MAX 10 jets, as part of its fleet renewal strategy.",
+      "completionDate": "2026-02-03"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Announces New Direct Route",
+      "body": "Delta Air Lines revised its pricing for 150 Boeing 737 MAX 10 jets, as part of its international expansion plans.",
+      "completionDate": "2025-09-10"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Emirates",
+      "headline": "Emirates Announces New Direct Route",
+      "body": "Emirates revised its pricing for 150 Boeing 737 MAX 10 jets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-07-19"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Announces New Direct Route",
+      "body": "Ryanair announced a new route to a direct service to Tokyo, Japan, as part of its cost-reduction initiative.",
+      "completionDate": "2026-03-06"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Southwest Airlines",
+      "headline": "Southwest Airlines Adjusts Ticket Pricing Strategy",
+      "body": "Southwest Airlines finalized an order for economy class tickets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-10-16"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Adjusts Ticket Pricing Strategy",
+      "body": "Delta Air Lines revised its pricing for 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2025-03-05"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Announces New Direct Route",
+      "body": "Delta Air Lines revised its pricing for 150 Boeing 737 MAX 10 jets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-09-15"
+    }
+  },
+  {
+    "headline": "Emirates Cancels 73 Flights as Manchester Hub Faces Severe Weather",
+    "body": "Emirates canceled approximately 25 flights due to a technical outage. The airline says affected passengers can rebook for free.",
+    "createdAt": "Sun, 16 Aug 2026 00:00:00 GMT",
+    "airline": "Emirates",
+    "flightsAffected": 62
+  },
+  {
+    "headline": "Southwest Airlines Cancels 44 Flights as Stuttgart Hub Faces Severe Weather",
+    "body": "Southwest Airlines canceled approximately 102 flights due to severe thunderstorms. The airline says affected passengers can rebook for free.",
+    "createdAt": "June 04, 2025",
+    "airline": "Southwest Airlines",
+    "flightsAffected": 233
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Southwest Airlines",
+      "headline": "Southwest Airlines Orders New Aircraft Fleet",
+      "body": "Southwest Airlines announced a new route to 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2025-03-16"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Emirates",
+      "headline": "Emirates Orders New Aircraft Fleet",
+      "body": "Emirates finalized an order for 150 Boeing 737 MAX 10 jets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-07-25"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Singapore Airlines",
+      "headline": "Singapore Airlines Adjusts Ticket Pricing Strategy",
+      "body": "Singapore Airlines announced a new route to economy class tickets, as part of its international expansion plans.",
+      "completionDate": "2025-06-09"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Announces New Direct Route",
+      "body": "Delta Air Lines finalized an order for a direct service to Rotterdam, NL, as part of its fleet renewal strategy.",
+      "completionDate": "2026-12-14"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "United Airlines",
+      "headline": "United Airlines Adjusts Ticket Pricing Strategy",
+      "body": "United Airlines finalized an order for economy class tickets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-07-30"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Emirates",
+      "headline": "Emirates Orders New Aircraft Fleet",
+      "body": "Emirates finalized an order for a direct service to Shanghai, CN, as part of its fleet renewal strategy.",
+      "completionDate": "2026-12-20"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Orders New Aircraft Fleet",
+      "body": "Delta Air Lines finalized an order for economy class tickets, as part of its fleet renewal strategy.",
+      "completionDate": "2026-08-20"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Lufthansa",
+      "headline": "Lufthansa Orders New Aircraft Fleet",
+      "body": "Lufthansa finalized an order for a direct service to Stuttgart, Germany, as part of its cost-reduction initiative.",
+      "completionDate": "2025-01-05"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Adjusts Ticket Pricing Strategy",
+      "body": "Ryanair revised its pricing for a direct service to Rotterdam, NL, as part of its fleet renewal strategy.",
+      "completionDate": "2025-05-03"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Ryanair",
+      "headline": "Ryanair Announces New Direct Route",
+      "body": "Ryanair revised its pricing for a direct service to Stuttgart, Germany, as part of its fleet renewal strategy.",
+      "completionDate": "2026-05-12"
+    }
+  },
+  {
+    "headline": "Lufthansa Cancels 129 Flights as Cairo Hub Faces Severe Weather",
+    "body": "Lufthansa canceled approximately 263 flights due to a technical outage. The airline says affected passengers can rebook for free.",
+    "createdAt": "05/18/2026",
+    "airline": "Lufthansa",
+    "flightsAffected": 170
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Southwest Airlines",
+      "headline": "Southwest Airlines Orders New Aircraft Fleet",
+      "body": "Southwest Airlines revised its pricing for 150 Boeing 737 MAX 10 jets, as part of its cost-reduction initiative.",
+      "completionDate": "2025-03-23"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Delta Air Lines",
+      "headline": "Delta Air Lines Announces New Direct Route",
+      "body": "Delta Air Lines revised its pricing for economy class tickets, as part of its international expansion plans.",
+      "completionDate": "2025-05-06"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Southwest Airlines",
+      "headline": "Southwest Airlines Announces New Direct Route",
+      "body": "Southwest Airlines finalized an order for economy class tickets, as part of its fleet renewal strategy.",
+      "completionDate": "2025-05-02"
+    }
+  },
+  {
+    "airlineUpdate": {
+      "carrier": "Singapore Airlines",
+      "headline": "Singapore Airlines Orders New Aircraft Fleet",
+      "body": "Singapore Airlines finalized an order for 150 Boeing 737 MAX 10 jets, as part of its international expansion plans.",
+      "completionDate": "2025-08-12"
+    }
+  },
+  {
+    "headline": "Singapore Airlines Cancels 230 Flights as Lisbon Hub Faces Severe Weather",
+    "body": "Singapore Airlines canceled approximately 241 flights due to a ground stop. The airline says affected passengers can rebook for free.",
+    "createdAt": "2026-02-02T00:00:00",
+    "airline": "Singapore Airlines",
+    "flightsAffected": 228
+  }
+]

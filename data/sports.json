@@ -1,0 +1,1137 @@
+[
+  {
+    "event": {
+      "name": "Olympics - Quarterfinal",
+      "location": "Madison Square Garden, Lafayette",
+      "result": "Andre Silva defeated Marcus Lin with a final score of 128-97.",
+      "date": "02/13/2025",
+      "venueCapacity": 57006
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Quarterfinal",
+      "location": "Olympic Arena, Sao Paulo",
+      "result": "Marcus Thibodeaux beat Marcus Webb with a final score of 127-78.",
+      "date": "05/06/2026",
+      "venueCapacity": 81787
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Championship Match",
+      "location": "Wembley Stadium, Toronto",
+      "result": "Marcus Lin won Kenji Tanaka in a thrilling match, 118-71.",
+      "date": "03/04/2026",
+      "venueCapacity": 23694
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Quarterfinal",
+      "location": "Wembley Stadium, Manchester",
+      "result": "Lin Mei Cheng defeated Marcus Lin in a thrilling match, 121-91.",
+      "date": "11/07/2025",
+      "venueCapacity": 85161
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Regular Season Game",
+      "location": "Olympic Arena, Seoul",
+      "result": "Aisha Carter beat Joshua Kimmich convincingly, 123-108.",
+      "date": "09/06/2026",
+      "venueCapacity": 32991,
+      "medalists": {
+        "gold": "Aisha Carter",
+        "silver": "Joshua Kimmich",
+        "bronze": "Priya Anand"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Championship Match",
+      "location": "National Stadium, Lafayette",
+      "result": "Joshua Kimmich beat Tom Reilly in a thrilling match, 97-88.",
+      "date": "09/01/2026",
+      "venueCapacity": 82307,
+      "medalists": {
+        "gold": "Joshua Kimmich",
+        "silver": "Tom Reilly",
+        "bronze": "Tom Reilly"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Quarterfinal",
+      "location": "Wembley Stadium, Tokyo",
+      "result": "Andre Silva defeated Carlos Alcaraz convincingly, 123-96.",
+      "date": "10/13/2025",
+      "venueCapacity": 49591
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Semifinal",
+      "location": "Wembley Stadium, Tokyo",
+      "result": "Anh Tran beat Marcus Webb convincingly, 103-115.",
+      "date": "07/10/2026",
+      "venueCapacity": 87470,
+      "medalists": {
+        "gold": "Anh Tran",
+        "silver": "Marcus Webb",
+        "bronze": "Casemiro"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Final",
+      "location": "Wembley Stadium, Denver",
+      "result": "Carlos Alcaraz won Declan Rice convincingly, 130-110.",
+      "date": "12/12/2025",
+      "venueCapacity": 38996
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Regular Season Game",
+      "location": "Olympic Arena, Lafayette",
+      "result": "Joshua Kimmich beat Devon Blake in a thrilling match, 114-91.",
+      "date": "05/30/2025",
+      "venueCapacity": 48387
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Championship Match",
+      "location": "Olympic Arena, Austin",
+      "result": "Joao Pereira won Thomas Wexler with a final score of 96-101.",
+      "date": "04/11/2026",
+      "venueCapacity": 87174
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Regular Season Game",
+      "location": "Madison Square Garden, Lafayette",
+      "result": "Joao Pereira won Declan Rice in a thrilling match, 120-101.",
+      "date": "09/02/2026",
+      "venueCapacity": 29166,
+      "medalists": {
+        "gold": "Joao Pereira",
+        "silver": "Declan Rice",
+        "bronze": "Jayson Tatum"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Semifinal",
+      "location": "National Stadium, Dubai",
+      "result": "Tom Reilly won Thomas Wexler with a final score of 84-87.",
+      "date": "04/21/2025",
+      "venueCapacity": 86891
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Regular Season Game",
+      "location": "Madison Square Garden, Lagos",
+      "result": "Lin Mei Cheng beat Thomas Wexler convincingly, 83-70.",
+      "date": "04/25/2025",
+      "venueCapacity": 59250
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Semifinal",
+      "location": "Madison Square Garden, Denver",
+      "result": "Joao Pereira beat Aisha Carter convincingly, 116-118.",
+      "date": "10/01/2025",
+      "venueCapacity": 87432,
+      "medalists": {
+        "gold": "Joao Pereira",
+        "silver": "Aisha Carter",
+        "bronze": "Andre Silva"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Championship Match",
+      "location": "Wembley Stadium, Denver",
+      "result": "Lin Mei Cheng won Marcus Thibodeaux in a thrilling match, 93-104.",
+      "date": "09/24/2026",
+      "venueCapacity": 17285
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Championship Match",
+      "location": "Wembley Stadium, Toronto",
+      "result": "Priya Anand won Carlos Alcaraz with a final score of 95-96.",
+      "date": "08/15/2025",
+      "venueCapacity": 46722,
+      "medalists": {
+        "gold": "Priya Anand",
+        "silver": "Carlos Alcaraz",
+        "bronze": "Kenji Tanaka"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Final",
+      "location": "National Stadium, Denver",
+      "result": "Kenji Tanaka beat Andre Silva in a thrilling match, 107-107.",
+      "date": "09/07/2026",
+      "venueCapacity": 65685,
+      "medalists": {
+        "gold": "Kenji Tanaka",
+        "silver": "Andre Silva",
+        "bronze": "Andre Silva"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Regular Season Game",
+      "location": "Olympic Arena, Barcelona",
+      "result": "Thomas Wexler beat Priya Anand in a thrilling match, 119-118.",
+      "date": "01/25/2026",
+      "venueCapacity": 18018
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Regular Season Game",
+      "location": "Olympic Arena, Sydney",
+      "result": "Joao Pereira defeated Marcus Webb in a thrilling match, 81-101.",
+      "date": "06/04/2026",
+      "venueCapacity": 65842
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Semifinal",
+      "location": "National Stadium, Lisbon",
+      "result": "J. Reyes beat Marcus Webb convincingly, 104-80.",
+      "date": "02/18/2026",
+      "venueCapacity": 42149,
+      "medalists": {
+        "gold": "J. Reyes",
+        "silver": "Marcus Webb",
+        "bronze": "Devon Blake"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Quarterfinal",
+      "location": "Madison Square Garden, Manchester",
+      "result": "Jayson Tatum beat Joao Pereira in a thrilling match, 81-113.",
+      "date": "07/31/2026",
+      "venueCapacity": 46991
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Final",
+      "location": "Olympic Arena, Seoul",
+      "result": "Priya Anand defeated Casemiro in a thrilling match, 104-71.",
+      "date": "05/18/2026",
+      "venueCapacity": 72185
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Quarterfinal",
+      "location": "Wembley Stadium, Denver",
+      "result": "LeBron James defeated Priya Anand in a thrilling match, 96-100.",
+      "date": "06/11/2025",
+      "venueCapacity": 37091,
+      "medalists": {
+        "gold": "LeBron James",
+        "silver": "Priya Anand",
+        "bronze": "Carlos Alcaraz"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Championship Match",
+      "location": "Madison Square Garden, Lagos",
+      "result": "Marcus Lin defeated Declan Rice in a thrilling match, 83-118.",
+      "date": "08/23/2025",
+      "venueCapacity": 26792
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Championship Match",
+      "location": "National Stadium, Lafayette",
+      "result": "Kenji Tanaka won Priya Anand convincingly, 96-98.",
+      "date": "06/02/2025",
+      "venueCapacity": 53424,
+      "medalists": {
+        "gold": "Kenji Tanaka",
+        "silver": "Priya Anand",
+        "bronze": "LeBron James"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Regular Season Game",
+      "location": "Wembley Stadium, Mumbai",
+      "result": "Joao Pereira beat Kenji Tanaka with a final score of 94-75.",
+      "date": "09/28/2026",
+      "venueCapacity": 21834
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Regular Season Game",
+      "location": "Olympic Arena, Mumbai",
+      "result": "Kenji Tanaka won Aisha Carter with a final score of 92-108.",
+      "date": "12/31/2026",
+      "venueCapacity": 25098,
+      "medalists": {
+        "gold": "Kenji Tanaka",
+        "silver": "Aisha Carter",
+        "bronze": "Thomas Wexler"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Final",
+      "location": "Olympic Arena, Nairobi",
+      "result": "Joao Pereira defeated Kenji Tanaka convincingly, 91-79.",
+      "date": "07/01/2026",
+      "venueCapacity": 39485,
+      "medalists": {
+        "gold": "Joao Pereira",
+        "silver": "Kenji Tanaka",
+        "bronze": "Marcus Thibodeaux"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Championship Match",
+      "location": "National Stadium, Sydney",
+      "result": "Tom Reilly beat Kenji Tanaka with a final score of 105-78.",
+      "date": "06/21/2025",
+      "venueCapacity": 21336,
+      "medalists": {
+        "gold": "Tom Reilly",
+        "silver": "Kenji Tanaka",
+        "bronze": "Lin Mei Cheng"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Championship Match",
+      "location": "Wembley Stadium, Sao Paulo",
+      "result": "Andre Silva won J. Reyes in a thrilling match, 91-115.",
+      "date": "04/23/2025",
+      "venueCapacity": 47534,
+      "medalists": {
+        "gold": "Andre Silva",
+        "silver": "J. Reyes",
+        "bronze": "J. Reyes"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Semifinal",
+      "location": "National Stadium, Stuttgart",
+      "result": "Lena Forsythe defeated Priya Anand convincingly, 111-113.",
+      "date": "02/09/2026",
+      "venueCapacity": 87130
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Championship Match",
+      "location": "Wembley Stadium, Lisbon",
+      "result": "Jayson Tatum beat Declan Rice convincingly, 127-95.",
+      "date": "09/15/2025",
+      "venueCapacity": 83612
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Semifinal",
+      "location": "National Stadium, Tokyo",
+      "result": "Kenji Tanaka won Declan Rice convincingly, 103-89.",
+      "date": "04/29/2025",
+      "venueCapacity": 69055,
+      "medalists": {
+        "gold": "Kenji Tanaka",
+        "silver": "Declan Rice",
+        "bronze": "Aisha Carter"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Regular Season Game",
+      "location": "Madison Square Garden, Austin",
+      "result": "Devon Blake won Marcus Thibodeaux in a thrilling match, 129-110.",
+      "date": "05/31/2025",
+      "venueCapacity": 73974
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Regular Season Game",
+      "location": "Madison Square Garden, Barcelona",
+      "result": "Lin Mei Cheng won Marcus Lin with a final score of 108-86.",
+      "date": "05/14/2026",
+      "venueCapacity": 67329,
+      "medalists": {
+        "gold": "Lin Mei Cheng",
+        "silver": "Marcus Lin",
+        "bronze": "Casemiro"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Semifinal",
+      "location": "Olympic Arena, Lagos",
+      "result": "Devon Blake won Marcus Webb with a final score of 120-76.",
+      "date": "10/30/2025",
+      "venueCapacity": 64025,
+      "medalists": {
+        "gold": "Devon Blake",
+        "silver": "Marcus Webb",
+        "bronze": "Casemiro"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Final",
+      "location": "Wembley Stadium, Dubai",
+      "result": "Jayson Tatum beat Marcus Lin convincingly, 110-72.",
+      "date": "05/06/2026",
+      "venueCapacity": 23880,
+      "medalists": {
+        "gold": "Jayson Tatum",
+        "silver": "Marcus Lin",
+        "bronze": "Marcus Webb"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Final",
+      "location": "National Stadium, Barcelona",
+      "result": "Aisha Carter beat Declan Rice convincingly, 115-87.",
+      "date": "03/03/2025",
+      "venueCapacity": 18235
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Final",
+      "location": "Olympic Arena, Manchester",
+      "result": "Marcus Lin defeated Declan Rice convincingly, 109-92.",
+      "date": "09/29/2026",
+      "venueCapacity": 57800,
+      "medalists": {
+        "gold": "Marcus Lin",
+        "silver": "Declan Rice",
+        "bronze": "Lena Forsythe"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Regular Season Game",
+      "location": "Olympic Arena, Cairo",
+      "result": "Declan Rice beat Carlos Alcaraz with a final score of 122-119.",
+      "date": "07/16/2026",
+      "venueCapacity": 89232
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Regular Season Game",
+      "location": "Wembley Stadium, Barcelona",
+      "result": "Lin Mei Cheng won Jayson Tatum with a final score of 85-109.",
+      "date": "01/29/2026",
+      "venueCapacity": 51144,
+      "medalists": {
+        "gold": "Lin Mei Cheng",
+        "silver": "Jayson Tatum",
+        "bronze": "Lena Forsythe"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Semifinal",
+      "location": "Madison Square Garden, Cairo",
+      "result": "Lena Forsythe beat Aisha Carter with a final score of 106-79.",
+      "date": "03/14/2026",
+      "venueCapacity": 86703
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Semifinal",
+      "location": "National Stadium, Lafayette",
+      "result": "Marcus Webb beat Marcus Thibodeaux in a thrilling match, 130-74.",
+      "date": "08/13/2025",
+      "venueCapacity": 76381
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Final",
+      "location": "National Stadium, Sao Paulo",
+      "result": "Kenji Tanaka defeated Anh Tran convincingly, 126-93.",
+      "date": "04/26/2026",
+      "venueCapacity": 48827
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Quarterfinal",
+      "location": "Madison Square Garden, Seoul",
+      "result": "Novak Djokovic beat Tom Reilly convincingly, 97-108.",
+      "date": "09/09/2025",
+      "venueCapacity": 44648
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Quarterfinal",
+      "location": "Wembley Stadium, Toronto",
+      "result": "LeBron James beat Joshua Kimmich in a thrilling match, 83-107.",
+      "date": "11/04/2025",
+      "venueCapacity": 48769,
+      "medalists": {
+        "gold": "LeBron James",
+        "silver": "Joshua Kimmich",
+        "bronze": "Lin Mei Cheng"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Semifinal",
+      "location": "Olympic Arena, Barcelona",
+      "result": "Novak Djokovic won Andre Silva convincingly, 114-102.",
+      "date": "01/07/2026",
+      "venueCapacity": 69086
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Quarterfinal",
+      "location": "National Stadium, Denver",
+      "result": "LeBron James won Carlos Alcaraz convincingly, 110-112.",
+      "date": "03/09/2025",
+      "venueCapacity": 56150
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Regular Season Game",
+      "location": "Madison Square Garden, Cairo",
+      "result": "Lena Forsythe defeated LeBron James with a final score of 101-93.",
+      "date": "05/02/2025",
+      "venueCapacity": 55371,
+      "medalists": {
+        "gold": "Lena Forsythe",
+        "silver": "LeBron James",
+        "bronze": "Joshua Kimmich"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Regular Season Game",
+      "location": "Olympic Arena, Denver",
+      "result": "Jayson Tatum defeated Carlos Alcaraz with a final score of 119-80.",
+      "date": "12/11/2025",
+      "venueCapacity": 35865
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Final",
+      "location": "National Stadium, Rotterdam",
+      "result": "Carlos Alcaraz beat Jayson Tatum with a final score of 89-104.",
+      "date": "03/15/2026",
+      "venueCapacity": 79572
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Final",
+      "location": "Olympic Arena, Mumbai",
+      "result": "Marcus Lin won Lin Mei Cheng with a final score of 98-93.",
+      "date": "11/27/2026",
+      "venueCapacity": 61825
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Quarterfinal",
+      "location": "Wembley Stadium, Singapore",
+      "result": "Priya Anand won Lena Forsythe convincingly, 85-72.",
+      "date": "09/22/2026",
+      "venueCapacity": 15027
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Regular Season Game",
+      "location": "National Stadium, Lafayette",
+      "result": "Marcus Webb beat Kenji Tanaka in a thrilling match, 119-103.",
+      "date": "03/15/2025",
+      "venueCapacity": 52282,
+      "medalists": {
+        "gold": "Marcus Webb",
+        "silver": "Kenji Tanaka",
+        "bronze": "Casemiro"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Championship Match",
+      "location": "National Stadium, Toronto",
+      "result": "J. Reyes beat Joao Pereira with a final score of 124-88.",
+      "date": "02/02/2025",
+      "venueCapacity": 66562
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Regular Season Game",
+      "location": "Olympic Arena, Dubai",
+      "result": "Anh Tran beat Kenji Tanaka in a thrilling match, 98-111.",
+      "date": "12/24/2026",
+      "venueCapacity": 67572,
+      "medalists": {
+        "gold": "Anh Tran",
+        "silver": "Kenji Tanaka",
+        "bronze": "Andre Silva"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Semifinal",
+      "location": "Madison Square Garden, Sao Paulo",
+      "result": "Aisha Carter won Anh Tran convincingly, 89-72.",
+      "date": "03/23/2025",
+      "venueCapacity": 22700
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Regular Season Game",
+      "location": "Madison Square Garden, Barcelona",
+      "result": "Thomas Wexler beat Lin Mei Cheng with a final score of 98-119.",
+      "date": "12/07/2025",
+      "venueCapacity": 56936
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Final",
+      "location": "Wembley Stadium, Tokyo",
+      "result": "Joshua Kimmich defeated LeBron James convincingly, 82-93.",
+      "date": "06/10/2025",
+      "venueCapacity": 66222,
+      "medalists": {
+        "gold": "Joshua Kimmich",
+        "silver": "LeBron James",
+        "bronze": "Priya Anand"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Semifinal",
+      "location": "Olympic Arena, Sao Paulo",
+      "result": "Lena Forsythe beat Joao Pereira in a thrilling match, 130-115.",
+      "date": "11/28/2025",
+      "venueCapacity": 73931,
+      "medalists": {
+        "gold": "Lena Forsythe",
+        "silver": "Joao Pereira",
+        "bronze": "Tom Reilly"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Championship Match",
+      "location": "Madison Square Garden, Austin",
+      "result": "LeBron James won Anh Tran in a thrilling match, 106-75.",
+      "date": "05/14/2026",
+      "venueCapacity": 58850,
+      "medalists": {
+        "gold": "LeBron James",
+        "silver": "Anh Tran",
+        "bronze": "Lin Mei Cheng"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Regular Season Game",
+      "location": "Wembley Stadium, Tokyo",
+      "result": "Andre Silva beat Declan Rice with a final score of 106-72.",
+      "date": "01/10/2025",
+      "venueCapacity": 62281
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Final",
+      "location": "National Stadium, Toronto",
+      "result": "J. Reyes beat Devon Blake with a final score of 93-79.",
+      "date": "12/07/2025",
+      "venueCapacity": 81188,
+      "medalists": {
+        "gold": "J. Reyes",
+        "silver": "Devon Blake",
+        "bronze": "Jayson Tatum"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Championship Match",
+      "location": "Madison Square Garden, Cairo",
+      "result": "Declan Rice beat Carlos Alcaraz with a final score of 109-116.",
+      "date": "08/29/2026",
+      "venueCapacity": 86712,
+      "medalists": {
+        "gold": "Declan Rice",
+        "silver": "Carlos Alcaraz",
+        "bronze": "Casemiro"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Final",
+      "location": "Olympic Arena, Seoul",
+      "result": "Lena Forsythe beat Aisha Carter with a final score of 110-96.",
+      "date": "04/20/2026",
+      "venueCapacity": 89959,
+      "medalists": {
+        "gold": "Lena Forsythe",
+        "silver": "Aisha Carter",
+        "bronze": "Tom Reilly"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Quarterfinal",
+      "location": "Wembley Stadium, Lagos",
+      "result": "Carlos Alcaraz won Andre Silva convincingly, 117-86.",
+      "date": "02/09/2026",
+      "venueCapacity": 49782,
+      "medalists": {
+        "gold": "Carlos Alcaraz",
+        "silver": "Andre Silva",
+        "bronze": "Andre Silva"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Semifinal",
+      "location": "Olympic Arena, Austin",
+      "result": "Lena Forsythe defeated Andre Silva with a final score of 84-87.",
+      "date": "07/03/2026",
+      "venueCapacity": 86636
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Quarterfinal",
+      "location": "National Stadium, Toronto",
+      "result": "Marcus Thibodeaux beat Declan Rice with a final score of 114-112.",
+      "date": "07/20/2026",
+      "venueCapacity": 52690
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Quarterfinal",
+      "location": "Madison Square Garden, Nairobi",
+      "result": "Andre Silva beat Jayson Tatum with a final score of 80-113.",
+      "date": "03/16/2026",
+      "venueCapacity": 25443,
+      "medalists": {
+        "gold": "Andre Silva",
+        "silver": "Jayson Tatum",
+        "bronze": "Andre Silva"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Semifinal",
+      "location": "Wembley Stadium, Mumbai",
+      "result": "Joshua Kimmich beat Marcus Thibodeaux in a thrilling match, 122-86.",
+      "date": "03/02/2026",
+      "venueCapacity": 36215
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Final",
+      "location": "Wembley Stadium, Stuttgart",
+      "result": "Marcus Webb beat Kenji Tanaka convincingly, 115-110.",
+      "date": "03/12/2025",
+      "venueCapacity": 24991
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Final",
+      "location": "Wembley Stadium, Mumbai",
+      "result": "Thomas Wexler won Marcus Thibodeaux in a thrilling match, 101-77.",
+      "date": "05/28/2026",
+      "venueCapacity": 85070,
+      "medalists": {
+        "gold": "Thomas Wexler",
+        "silver": "Marcus Thibodeaux",
+        "bronze": "Thomas Wexler"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Quarterfinal",
+      "location": "National Stadium, Dubai",
+      "result": "Joshua Kimmich won Anh Tran in a thrilling match, 91-94.",
+      "date": "07/13/2025",
+      "venueCapacity": 86474
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Final",
+      "location": "Madison Square Garden, Barcelona",
+      "result": "Marcus Thibodeaux defeated J. Reyes with a final score of 113-114.",
+      "date": "07/02/2026",
+      "venueCapacity": 40450,
+      "medalists": {
+        "gold": "Marcus Thibodeaux",
+        "silver": "J. Reyes",
+        "bronze": "Marcus Lin"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Regular Season Game",
+      "location": "Olympic Arena, Singapore",
+      "result": "Devon Blake beat Marcus Thibodeaux in a thrilling match, 93-80.",
+      "date": "07/14/2025",
+      "venueCapacity": 78363
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Regular Season Game",
+      "location": "Olympic Arena, Manchester",
+      "result": "Priya Anand defeated Andre Silva convincingly, 103-82.",
+      "date": "02/12/2025",
+      "venueCapacity": 19768,
+      "medalists": {
+        "gold": "Priya Anand",
+        "silver": "Andre Silva",
+        "bronze": "Marcus Thibodeaux"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Quarterfinal",
+      "location": "Wembley Stadium, Cairo",
+      "result": "Carlos Alcaraz beat Devon Blake with a final score of 100-99.",
+      "date": "03/29/2025",
+      "venueCapacity": 32574
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Final",
+      "location": "Madison Square Garden, Toronto",
+      "result": "J. Reyes defeated Declan Rice convincingly, 115-116.",
+      "date": "12/15/2025",
+      "venueCapacity": 30696
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Semifinal",
+      "location": "Wembley Stadium, Nairobi",
+      "result": "Lena Forsythe defeated Marcus Lin in a thrilling match, 82-76.",
+      "date": "02/26/2025",
+      "venueCapacity": 54348
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Semifinal",
+      "location": "Wembley Stadium, Shanghai",
+      "result": "Lin Mei Cheng defeated Joao Pereira with a final score of 113-93.",
+      "date": "03/18/2025",
+      "venueCapacity": 80311,
+      "medalists": {
+        "gold": "Lin Mei Cheng",
+        "silver": "Joao Pereira",
+        "bronze": "Aisha Carter"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Quarterfinal",
+      "location": "Wembley Stadium, Mumbai",
+      "result": "LeBron James beat Marcus Thibodeaux with a final score of 88-103.",
+      "date": "09/10/2026",
+      "venueCapacity": 28123,
+      "medalists": {
+        "gold": "LeBron James",
+        "silver": "Marcus Thibodeaux",
+        "bronze": "Thomas Wexler"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Final",
+      "location": "Madison Square Garden, Seoul",
+      "result": "Joao Pereira won Tom Reilly convincingly, 85-84.",
+      "date": "02/20/2025",
+      "venueCapacity": 51243,
+      "medalists": {
+        "gold": "Joao Pereira",
+        "silver": "Tom Reilly",
+        "bronze": "Novak Djokovic"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Championship Match",
+      "location": "Wembley Stadium, Nairobi",
+      "result": "Novak Djokovic beat Priya Anand in a thrilling match, 86-95.",
+      "date": "02/11/2025",
+      "venueCapacity": 55880
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Quarterfinal",
+      "location": "Wembley Stadium, Lagos",
+      "result": "LeBron James won Priya Anand with a final score of 86-107.",
+      "date": "01/05/2025",
+      "venueCapacity": 29002
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Regular Season Game",
+      "location": "National Stadium, Lafayette",
+      "result": "Lena Forsythe won Joshua Kimmich convincingly, 115-120.",
+      "date": "09/11/2025",
+      "venueCapacity": 25749,
+      "medalists": {
+        "gold": "Lena Forsythe",
+        "silver": "Joshua Kimmich",
+        "bronze": "Kenji Tanaka"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Final",
+      "location": "National Stadium, Toronto",
+      "result": "Marcus Lin won Carlos Alcaraz convincingly, 125-78.",
+      "date": "06/23/2025",
+      "venueCapacity": 81805,
+      "medalists": {
+        "gold": "Marcus Lin",
+        "silver": "Carlos Alcaraz",
+        "bronze": "LeBron James"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Quarterfinal",
+      "location": "Madison Square Garden, Toronto",
+      "result": "Marcus Thibodeaux beat Anh Tran with a final score of 83-97.",
+      "date": "08/05/2025",
+      "venueCapacity": 65913,
+      "medalists": {
+        "gold": "Marcus Thibodeaux",
+        "silver": "Anh Tran",
+        "bronze": "Declan Rice"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Regular Season Game",
+      "location": "Olympic Arena, Seoul",
+      "result": "Aisha Carter defeated Devon Blake in a thrilling match, 95-109.",
+      "date": "05/08/2025",
+      "venueCapacity": 70079,
+      "medalists": {
+        "gold": "Aisha Carter",
+        "silver": "Devon Blake",
+        "bronze": "J. Reyes"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Regular Season Game",
+      "location": "Madison Square Garden, Lafayette",
+      "result": "Joshua Kimmich beat Marcus Thibodeaux with a final score of 116-81.",
+      "date": "10/19/2026",
+      "venueCapacity": 30725
+    }
+  },
+  {
+    "event": {
+      "name": "FIFA World Cup Qualifiers - Final",
+      "location": "Madison Square Garden, Denver",
+      "result": "Andre Silva beat Lin Mei Cheng with a final score of 126-74.",
+      "date": "12/02/2026",
+      "venueCapacity": 66736,
+      "medalists": {
+        "gold": "Andre Silva",
+        "silver": "Lin Mei Cheng",
+        "bronze": "Marcus Webb"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "Tennis Grand Slam - Final",
+      "location": "Madison Square Garden, Singapore",
+      "result": "Joao Pereira beat Thomas Wexler with a final score of 106-76.",
+      "date": "12/16/2025",
+      "venueCapacity": 42044,
+      "medalists": {
+        "gold": "Joao Pereira",
+        "silver": "Thomas Wexler",
+        "bronze": "Lin Mei Cheng"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "World Athletics Championships - Quarterfinal",
+      "location": "Olympic Arena, Manchester",
+      "result": "Marcus Lin beat Thomas Wexler convincingly, 123-87.",
+      "date": "03/31/2026",
+      "venueCapacity": 41417
+    }
+  },
+  {
+    "event": {
+      "name": "Olympics - Quarterfinal",
+      "location": "Madison Square Garden, Denver",
+      "result": "Lin Mei Cheng defeated Marcus Webb in a thrilling match, 97-97.",
+      "date": "02/20/2025",
+      "venueCapacity": 48044,
+      "medalists": {
+        "gold": "Lin Mei Cheng",
+        "silver": "Marcus Webb",
+        "bronze": "Casemiro"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Regular Season Game",
+      "location": "Wembley Stadium, Tokyo",
+      "result": "Kenji Tanaka defeated Lena Forsythe with a final score of 98-79.",
+      "date": "10/18/2025",
+      "venueCapacity": 51612,
+      "medalists": {
+        "gold": "Kenji Tanaka",
+        "silver": "Lena Forsythe",
+        "bronze": "Marcus Thibodeaux"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Championship Match",
+      "location": "Olympic Arena, Dubai",
+      "result": "Joshua Kimmich defeated Declan Rice convincingly, 94-98.",
+      "date": "07/25/2025",
+      "venueCapacity": 51125
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Regular Season Game",
+      "location": "Madison Square Garden, Sao Paulo",
+      "result": "Jayson Tatum won Joao Pereira with a final score of 129-85.",
+      "date": "10/23/2026",
+      "venueCapacity": 78688,
+      "medalists": {
+        "gold": "Jayson Tatum",
+        "silver": "Joao Pereira",
+        "bronze": "Novak Djokovic"
+      }
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Final",
+      "location": "Wembley Stadium, Dubai",
+      "result": "Declan Rice beat Marcus Lin in a thrilling match, 124-76.",
+      "date": "10/06/2025",
+      "venueCapacity": 82696
+    }
+  },
+  {
+    "event": {
+      "name": "NBA - Championship Match",
+      "location": "National Stadium, Denver",
+      "result": "Jayson Tatum defeated Marcus Thibodeaux in a thrilling match, 95-118.",
+      "date": "11/16/2026",
+      "venueCapacity": 87870
+    }
+  },
+  {
+    "event": {
+      "name": "NFL - Regular Season Game",
+      "location": "National Stadium, Barcelona",
+      "result": "Carlos Alcaraz won Declan Rice in a thrilling match, 129-114.",
+      "date": "07/22/2026",
+      "venueCapacity": 70014
+    }
+  }
+]

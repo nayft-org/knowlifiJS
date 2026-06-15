@@ -1,0 +1,1502 @@
+[
+  {
+    "case": {
+      "referenceId": "CASE-NY-2026-68482",
+      "court": "District Court for the Los Angeles County",
+      "details": {
+        "description": "Plaintiff Vantix Corp filed suit against Oceanic Carriers Ltd. alleging fraud related to a $320M merger agreement.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2026-10-27",
+      "parties": {
+        "plaintiff": "Vantix Corp",
+        "defendant": "Oceanic Carriers Ltd."
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2026-21046",
+      "court": "Circuit Court of Harris County",
+      "details": {
+        "description": "Plaintiff Marlow & Co. filed suit against NeuroLeap alleging antitrust violations related to a $200M licensing agreement.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2026-07-08",
+      "parties": {
+        "plaintiff": "Marlow & Co.",
+        "defendant": "NeuroLeap"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-78332",
+      "court": "Superior Court of Los Angeles County",
+      "details": {
+        "description": "Plaintiff Stratos Logistics filed suit against Cedarwood Group alleging breach of contract related to a $15M supply contract.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-11-08",
+      "parties": {
+        "plaintiff": "Stratos Logistics",
+        "defendant": "Cedarwood Group"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2025-17857",
+      "court": "Superior Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff RouteSense filed suit against Tidewater Shipping alleging fraud related to a $182M development deal.",
+        "outcome": "pending"
+      },
+      "filedOn": "2026-10-29",
+      "parties": {
+        "plaintiff": "RouteSense",
+        "defendant": "Tidewater Shipping"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2025-69394",
+      "court": "Superior Court of Los Angeles County",
+      "details": {
+        "description": "Plaintiff Quantix Systems filed suit against Falcon Robotics alleging fraud related to a $290M licensing agreement.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-11-03",
+      "parties": {
+        "plaintiff": "Quantix Systems",
+        "defendant": "Falcon Robotics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2025-59501",
+      "court": "District Court for the Los Angeles County",
+      "details": {
+        "description": "Plaintiff Stratos Logistics filed suit against GlobalBank alleging breach of contract related to a $168M licensing agreement.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2026-04-11",
+      "parties": {
+        "plaintiff": "Stratos Logistics",
+        "defendant": "GlobalBank"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2026-20740",
+      "court": "Circuit Court of Cook County",
+      "details": {
+        "description": "Plaintiff Quantix Systems filed suit against Helios Energy alleging employment discrimination related to a $455M licensing agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-08-08",
+      "parties": {
+        "plaintiff": "Quantix Systems",
+        "defendant": "Helios Energy"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2026-87101",
+      "court": "District Court for the Harris County",
+      "details": {
+        "description": "Plaintiff Falcon Robotics filed suit against Brightline Corp alleging employment discrimination related to a $447M supply contract.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2026-05-26",
+      "parties": {
+        "plaintiff": "Falcon Robotics",
+        "defendant": "Brightline Corp"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2026-64646",
+      "court": "Circuit Court of Los Angeles County",
+      "details": {
+        "description": "Plaintiff Meridian Financial filed suit against Tidewater Shipping alleging fraud related to a $66M merger agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-05-13",
+      "parties": {
+        "plaintiff": "Meridian Financial",
+        "defendant": "Tidewater Shipping"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2025-37871",
+      "court": "Superior Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Apex Pharmaceuticals filed suit against Northgate Retail alleging breach of contract related to a $383M licensing agreement.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2026-01-14",
+      "parties": {
+        "plaintiff": "Apex Pharmaceuticals",
+        "defendant": "Northgate Retail"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-24461",
+      "court": "Circuit Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Oceanic Carriers Ltd. filed suit against Quantix Systems alleging fraud related to a $149M development deal.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2025-06-06",
+      "parties": {
+        "plaintiff": "Oceanic Carriers Ltd.",
+        "defendant": "Quantix Systems"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2026-49748",
+      "court": "Superior Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Quantix Systems filed suit against Solace Health alleging breach of contract related to a $406M licensing agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2026-08-27",
+      "parties": {
+        "plaintiff": "Quantix Systems",
+        "defendant": "Solace Health"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2026-38256",
+      "court": "Circuit Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Tidewater Shipping filed suit against Vertex Holdings alleging breach of contract related to a $63M supply contract.",
+        "outcome": "pending"
+      },
+      "filedOn": "2025-02-15",
+      "parties": {
+        "plaintiff": "Tidewater Shipping",
+        "defendant": "Vertex Holdings"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-84155",
+      "court": "Superior Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Tidewater Shipping filed suit against Crestview Properties alleging employment discrimination related to a $244M licensing agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2026-06-01",
+      "parties": {
+        "plaintiff": "Tidewater Shipping",
+        "defendant": "Crestview Properties"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2026-29527",
+      "court": "District Court for the S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Meridian Financial filed suit against Falcon Robotics alleging breach of contract related to a $410M merger agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-08-27",
+      "parties": {
+        "plaintiff": "Meridian Financial",
+        "defendant": "Falcon Robotics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2025-97876",
+      "court": "Superior Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Innotech Semiconductor filed suit against Marlow & Co. alleging breach of contract related to a $444M licensing agreement.",
+        "outcome": "pending"
+      },
+      "filedOn": "2026-08-09",
+      "parties": {
+        "plaintiff": "Innotech Semiconductor",
+        "defendant": "Marlow & Co."
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2025-94399",
+      "court": "District Court for the Cook County",
+      "details": {
+        "description": "Plaintiff Meridian Financial filed suit against Helios Grid alleging patent infringement related to a $490M development deal.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2026-06-19",
+      "parties": {
+        "plaintiff": "Meridian Financial",
+        "defendant": "Helios Grid"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2025-25765",
+      "court": "District Court for the Harris County",
+      "details": {
+        "description": "Plaintiff Cedarwood Group filed suit against NeuroLeap alleging patent infringement related to a $493M development deal.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-07-30",
+      "parties": {
+        "plaintiff": "Cedarwood Group",
+        "defendant": "NeuroLeap"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-21094",
+      "court": "District Court for the Harris County",
+      "details": {
+        "description": "Plaintiff Pinnacle Mutual filed suit against TechGiant Corp alleging antitrust violations related to a $206M development deal.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-01-24",
+      "parties": {
+        "plaintiff": "Pinnacle Mutual",
+        "defendant": "TechGiant Corp"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2026-13153",
+      "court": "District Court for the S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Granite Capital filed suit against Tidewater Shipping alleging employment discrimination related to a $132M development deal.",
+        "outcome": "pending"
+      },
+      "filedOn": "2025-04-12",
+      "parties": {
+        "plaintiff": "Granite Capital",
+        "defendant": "Tidewater Shipping"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2025-33942",
+      "court": "Superior Court of Cook County",
+      "details": {
+        "description": "Plaintiff Ironclad Defense filed suit against Orbital Dynamics alleging patent infringement related to a $158M merger agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-03-02",
+      "parties": {
+        "plaintiff": "Ironclad Defense",
+        "defendant": "Orbital Dynamics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2025-17667",
+      "court": "Superior Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Vantix Corp filed suit against Granite Capital alleging breach of contract related to a $164M licensing agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-11-28",
+      "parties": {
+        "plaintiff": "Vantix Corp",
+        "defendant": "Granite Capital"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2025-36549",
+      "court": "Circuit Court of Harris County",
+      "details": {
+        "description": "Plaintiff Aurora Biotech filed suit against Marlow & Co. alleging fraud related to a $122M merger agreement.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2026-06-01",
+      "parties": {
+        "plaintiff": "Aurora Biotech",
+        "defendant": "Marlow & Co."
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2025-51724",
+      "court": "Superior Court of Harris County",
+      "details": {
+        "description": "Plaintiff Marlow & Co. filed suit against Quantix Systems alleging employment discrimination related to a $34M merger agreement.",
+        "outcome": "pending"
+      },
+      "filedOn": "2026-02-22",
+      "parties": {
+        "plaintiff": "Marlow & Co.",
+        "defendant": "Quantix Systems"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-82623",
+      "court": "District Court for the Cook County",
+      "details": {
+        "description": "Plaintiff Meridian Financial filed suit against Pinnacle Mutual alleging patent infringement related to a $391M licensing agreement.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2026-08-05",
+      "parties": {
+        "plaintiff": "Meridian Financial",
+        "defendant": "Pinnacle Mutual"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2025-28660",
+      "court": "Superior Court of Harris County",
+      "details": {
+        "description": "Plaintiff Tidewater Shipping filed suit against Falcon Robotics alleging patent infringement related to a $401M licensing agreement.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2026-03-10",
+      "parties": {
+        "plaintiff": "Tidewater Shipping",
+        "defendant": "Falcon Robotics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2025-10131",
+      "court": "Superior Court of Harris County",
+      "details": {
+        "description": "Plaintiff Oceanic Carriers Ltd. filed suit against Ironclad Defense alleging antitrust violations related to a $335M licensing agreement.",
+        "outcome": "pending"
+      },
+      "filedOn": "2025-03-03",
+      "parties": {
+        "plaintiff": "Oceanic Carriers Ltd.",
+        "defendant": "Ironclad Defense"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2026-99128",
+      "court": "Superior Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Oceanic Carriers Ltd. filed suit against Crestview Properties alleging patent infringement related to a $300M supply contract.",
+        "outcome": "pending"
+      },
+      "filedOn": "2025-06-15",
+      "parties": {
+        "plaintiff": "Oceanic Carriers Ltd.",
+        "defendant": "Crestview Properties"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2025-49405",
+      "court": "Circuit Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff RouteSense filed suit against Ironclad Defense alleging breach of contract related to a $426M licensing agreement.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2025-10-14",
+      "parties": {
+        "plaintiff": "RouteSense",
+        "defendant": "Ironclad Defense"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2026-99404",
+      "court": "Superior Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Innotech Semiconductor filed suit against Tidewater Shipping alleging employment discrimination related to a $140M licensing agreement.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-12-16",
+      "parties": {
+        "plaintiff": "Innotech Semiconductor",
+        "defendant": "Tidewater Shipping"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-12080",
+      "court": "District Court for the Los Angeles County",
+      "details": {
+        "description": "Plaintiff Cedarwood Group filed suit against Falcon Robotics alleging breach of contract related to a $312M merger agreement.",
+        "outcome": "pending"
+      },
+      "filedOn": "2025-01-10",
+      "parties": {
+        "plaintiff": "Cedarwood Group",
+        "defendant": "Falcon Robotics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2026-61483",
+      "court": "District Court for the Cook County",
+      "details": {
+        "description": "Plaintiff GlobalBank filed suit against Orbital Dynamics alleging breach of contract related to a $276M development deal.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2026-11-20",
+      "parties": {
+        "plaintiff": "GlobalBank",
+        "defendant": "Orbital Dynamics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2026-60692",
+      "court": "Circuit Court of Cook County",
+      "details": {
+        "description": "Plaintiff Quantix Systems filed suit against Solace Health alleging breach of contract related to a $237M supply contract.",
+        "outcome": "settled"
+      },
+      "filedOn": "2026-04-01",
+      "parties": {
+        "plaintiff": "Quantix Systems",
+        "defendant": "Solace Health"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-99201",
+      "court": "District Court for the S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Nexora Inc. filed suit against Pinnacle Mutual alleging patent infringement related to a $47M supply contract.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-08-28",
+      "parties": {
+        "plaintiff": "Nexora Inc.",
+        "defendant": "Pinnacle Mutual"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-74597",
+      "court": "District Court for the Harris County",
+      "details": {
+        "description": "Plaintiff Crestview Properties filed suit against Solace Health alleging patent infringement related to a $4M licensing agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-04-24",
+      "parties": {
+        "plaintiff": "Crestview Properties",
+        "defendant": "Solace Health"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-32344",
+      "court": "District Court for the Los Angeles County",
+      "details": {
+        "description": "Plaintiff Brandt Automotive AG filed suit against Aurora Biotech alleging fraud related to a $345M licensing agreement.",
+        "outcome": "pending"
+      },
+      "filedOn": "2026-08-26",
+      "parties": {
+        "plaintiff": "Brandt Automotive AG",
+        "defendant": "Aurora Biotech"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2025-44029",
+      "court": "District Court for the Los Angeles County",
+      "details": {
+        "description": "Plaintiff Helios Energy filed suit against RouteSense alleging fraud related to a $374M supply contract.",
+        "outcome": "settled"
+      },
+      "filedOn": "2026-11-26",
+      "parties": {
+        "plaintiff": "Helios Energy",
+        "defendant": "RouteSense"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-99218",
+      "court": "District Court for the N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Nexora Inc. filed suit against Apex Pharmaceuticals alleging breach of contract related to a $481M merger agreement.",
+        "outcome": "pending"
+      },
+      "filedOn": "2025-11-27",
+      "parties": {
+        "plaintiff": "Nexora Inc.",
+        "defendant": "Apex Pharmaceuticals"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2026-25953",
+      "court": "District Court for the Harris County",
+      "details": {
+        "description": "Plaintiff Tidewater Shipping filed suit against Brandt Automotive AG alleging employment discrimination related to a $254M supply contract.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2025-02-14",
+      "parties": {
+        "plaintiff": "Tidewater Shipping",
+        "defendant": "Brandt Automotive AG"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2025-46429",
+      "court": "Superior Court of Harris County",
+      "details": {
+        "description": "Plaintiff Innotech Semiconductor filed suit against RouteSense alleging employment discrimination related to a $162M development deal.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-07-19",
+      "parties": {
+        "plaintiff": "Innotech Semiconductor",
+        "defendant": "RouteSense"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2025-39573",
+      "court": "District Court for the N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Granite Capital filed suit against Brightline Corp alleging breach of contract related to a $470M licensing agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-06-18",
+      "parties": {
+        "plaintiff": "Granite Capital",
+        "defendant": "Brightline Corp"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2025-13653",
+      "court": "Superior Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Granite Capital filed suit against Stratos Logistics alleging breach of contract related to a $304M supply contract.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-09-11",
+      "parties": {
+        "plaintiff": "Granite Capital",
+        "defendant": "Stratos Logistics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2026-17134",
+      "court": "Superior Court of Harris County",
+      "details": {
+        "description": "Plaintiff Quantix Systems filed suit against Crestview Properties alleging patent infringement related to a $484M development deal.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2026-09-27",
+      "parties": {
+        "plaintiff": "Quantix Systems",
+        "defendant": "Crestview Properties"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-85882",
+      "court": "Circuit Court of Cook County",
+      "details": {
+        "description": "Plaintiff Falcon Robotics filed suit against NeuroLeap alleging breach of contract related to a $470M development deal.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-11-17",
+      "parties": {
+        "plaintiff": "Falcon Robotics",
+        "defendant": "NeuroLeap"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2025-18126",
+      "court": "Superior Court of Cook County",
+      "details": {
+        "description": "Plaintiff Innotech Semiconductor filed suit against Brandt Automotive AG alleging antitrust violations related to a $313M merger agreement.",
+        "outcome": "pending"
+      },
+      "filedOn": "2025-04-15",
+      "parties": {
+        "plaintiff": "Innotech Semiconductor",
+        "defendant": "Brandt Automotive AG"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2025-48655",
+      "court": "Superior Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff GlobalBank filed suit against Vertex Holdings alleging breach of contract related to a $317M merger agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2026-09-06",
+      "parties": {
+        "plaintiff": "GlobalBank",
+        "defendant": "Vertex Holdings"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2025-69429",
+      "court": "Superior Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Helios Grid filed suit against GlobalBank alleging employment discrimination related to a $451M development deal.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2026-10-29",
+      "parties": {
+        "plaintiff": "Helios Grid",
+        "defendant": "GlobalBank"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-77792",
+      "court": "Superior Court of Harris County",
+      "details": {
+        "description": "Plaintiff GlobalBank filed suit against Helios Grid alleging patent infringement related to a $56M development deal.",
+        "outcome": "pending"
+      },
+      "filedOn": "2026-09-02",
+      "parties": {
+        "plaintiff": "GlobalBank",
+        "defendant": "Helios Grid"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2025-85132",
+      "court": "Circuit Court of Harris County",
+      "details": {
+        "description": "Plaintiff Apex Pharmaceuticals filed suit against Brightline Corp alleging antitrust violations related to a $182M merger agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2026-09-28",
+      "parties": {
+        "plaintiff": "Apex Pharmaceuticals",
+        "defendant": "Brightline Corp"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2025-15776",
+      "court": "Circuit Court of Los Angeles County",
+      "details": {
+        "description": "Plaintiff Falcon Robotics filed suit against Orbital Dynamics alleging antitrust violations related to a $300M merger agreement.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2026-10-30",
+      "parties": {
+        "plaintiff": "Falcon Robotics",
+        "defendant": "Orbital Dynamics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2025-29321",
+      "court": "Superior Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff NeuroLeap filed suit against Solace Health alleging fraud related to a $176M supply contract.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-01-09",
+      "parties": {
+        "plaintiff": "NeuroLeap",
+        "defendant": "Solace Health"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2025-41114",
+      "court": "District Court for the Harris County",
+      "details": {
+        "description": "Plaintiff Northgate Retail filed suit against Lumina Pharma alleging breach of contract related to a $217M supply contract.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-07-25",
+      "parties": {
+        "plaintiff": "Northgate Retail",
+        "defendant": "Lumina Pharma"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2025-54767",
+      "court": "Circuit Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Meridian Financial filed suit against Oceanic Carriers Ltd. alleging employment discrimination related to a $308M supply contract.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2026-08-03",
+      "parties": {
+        "plaintiff": "Meridian Financial",
+        "defendant": "Oceanic Carriers Ltd."
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2026-53072",
+      "court": "Circuit Court of Cook County",
+      "details": {
+        "description": "Plaintiff Granite Capital filed suit against Vantix Corp alleging employment discrimination related to a $449M development deal.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-08-13",
+      "parties": {
+        "plaintiff": "Granite Capital",
+        "defendant": "Vantix Corp"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2025-71149",
+      "court": "District Court for the Los Angeles County",
+      "details": {
+        "description": "Plaintiff Oceanic Carriers Ltd. filed suit against Nexora Inc. alleging patent infringement related to a $247M supply contract.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-07-30",
+      "parties": {
+        "plaintiff": "Oceanic Carriers Ltd.",
+        "defendant": "Nexora Inc."
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-11296",
+      "court": "Circuit Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Marlow & Co. filed suit against Orbital Dynamics alleging breach of contract related to a $285M development deal.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-10-25",
+      "parties": {
+        "plaintiff": "Marlow & Co.",
+        "defendant": "Orbital Dynamics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-15754",
+      "court": "Circuit Court of Los Angeles County",
+      "details": {
+        "description": "Plaintiff Falcon Robotics filed suit against Cedarwood Group alleging patent infringement related to a $146M licensing agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-09-26",
+      "parties": {
+        "plaintiff": "Falcon Robotics",
+        "defendant": "Cedarwood Group"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2025-33401",
+      "court": "Circuit Court of Cook County",
+      "details": {
+        "description": "Plaintiff RouteSense filed suit against Orbital Dynamics alleging patent infringement related to a $432M supply contract.",
+        "outcome": "pending"
+      },
+      "filedOn": "2025-01-22",
+      "parties": {
+        "plaintiff": "RouteSense",
+        "defendant": "Orbital Dynamics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2026-95835",
+      "court": "Circuit Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff TechGiant Corp filed suit against GlobalBank alleging patent infringement related to a $157M merger agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2026-01-14",
+      "parties": {
+        "plaintiff": "TechGiant Corp",
+        "defendant": "GlobalBank"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2026-18569",
+      "court": "Circuit Court of Los Angeles County",
+      "details": {
+        "description": "Plaintiff Helios Grid filed suit against Solace Health alleging patent infringement related to a $407M licensing agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2026-06-30",
+      "parties": {
+        "plaintiff": "Helios Grid",
+        "defendant": "Solace Health"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2026-88584",
+      "court": "Superior Court of Los Angeles County",
+      "details": {
+        "description": "Plaintiff Marlow & Co. filed suit against Apex Pharmaceuticals alleging breach of contract related to a $391M licensing agreement.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2025-10-29",
+      "parties": {
+        "plaintiff": "Marlow & Co.",
+        "defendant": "Apex Pharmaceuticals"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2025-16980",
+      "court": "District Court for the S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Helios Grid filed suit against Helios Energy alleging patent infringement related to a $436M merger agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-03-25",
+      "parties": {
+        "plaintiff": "Helios Grid",
+        "defendant": "Helios Energy"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2025-31945",
+      "court": "District Court for the N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Helios Grid filed suit against Crestview Properties alleging fraud related to a $192M merger agreement.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2026-04-21",
+      "parties": {
+        "plaintiff": "Helios Grid",
+        "defendant": "Crestview Properties"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2026-74853",
+      "court": "Superior Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Orbital Dynamics filed suit against Granite Capital alleging fraud related to a $206M development deal.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-08-13",
+      "parties": {
+        "plaintiff": "Orbital Dynamics",
+        "defendant": "Granite Capital"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2025-61891",
+      "court": "Circuit Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Innotech Semiconductor filed suit against Cedarwood Group alleging employment discrimination related to a $456M merger agreement.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2025-06-10",
+      "parties": {
+        "plaintiff": "Innotech Semiconductor",
+        "defendant": "Cedarwood Group"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2026-82161",
+      "court": "Circuit Court of Los Angeles County",
+      "details": {
+        "description": "Plaintiff Oceanic Carriers Ltd. filed suit against TechGiant Corp alleging breach of contract related to a $152M merger agreement.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2025-12-27",
+      "parties": {
+        "plaintiff": "Oceanic Carriers Ltd.",
+        "defendant": "TechGiant Corp"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-77143",
+      "court": "District Court for the S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Pinnacle Mutual filed suit against Lumina Pharma alleging employment discrimination related to a $231M merger agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2026-02-23",
+      "parties": {
+        "plaintiff": "Pinnacle Mutual",
+        "defendant": "Lumina Pharma"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2026-45785",
+      "court": "Superior Court of Cook County",
+      "details": {
+        "description": "Plaintiff Solace Health filed suit against Helios Grid alleging patent infringement related to a $227M licensing agreement.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2026-10-23",
+      "parties": {
+        "plaintiff": "Solace Health",
+        "defendant": "Helios Grid"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-75767",
+      "court": "District Court for the Harris County",
+      "details": {
+        "description": "Plaintiff Brightline Corp filed suit against Solace Health alleging breach of contract related to a $403M supply contract.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-04-11",
+      "parties": {
+        "plaintiff": "Brightline Corp",
+        "defendant": "Solace Health"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2025-81568",
+      "court": "Circuit Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Quantix Systems filed suit against Brightline Corp alleging patent infringement related to a $346M supply contract.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-11-06",
+      "parties": {
+        "plaintiff": "Quantix Systems",
+        "defendant": "Brightline Corp"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2025-89171",
+      "court": "Circuit Court of Harris County",
+      "details": {
+        "description": "Plaintiff RouteSense filed suit against TechGiant Corp alleging antitrust violations related to a $5M supply contract.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-12-21",
+      "parties": {
+        "plaintiff": "RouteSense",
+        "defendant": "TechGiant Corp"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2025-71866",
+      "court": "District Court for the Harris County",
+      "details": {
+        "description": "Plaintiff Helios Grid filed suit against Marlow & Co. alleging patent infringement related to a $444M merger agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-08-21",
+      "parties": {
+        "plaintiff": "Helios Grid",
+        "defendant": "Marlow & Co."
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2025-77610",
+      "court": "District Court for the Harris County",
+      "details": {
+        "description": "Plaintiff RouteSense filed suit against Cedarwood Group alleging employment discrimination related to a $370M merger agreement.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-03-29",
+      "parties": {
+        "plaintiff": "RouteSense",
+        "defendant": "Cedarwood Group"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2026-64747",
+      "court": "Circuit Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Granite Capital filed suit against Brandt Automotive AG alleging employment discrimination related to a $437M development deal.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-05-23",
+      "parties": {
+        "plaintiff": "Granite Capital",
+        "defendant": "Brandt Automotive AG"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2026-11268",
+      "court": "Superior Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Lumina Pharma filed suit against Brandt Automotive AG alleging antitrust violations related to a $116M merger agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2026-12-04",
+      "parties": {
+        "plaintiff": "Lumina Pharma",
+        "defendant": "Brandt Automotive AG"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-52739",
+      "court": "District Court for the Cook County",
+      "details": {
+        "description": "Plaintiff NeuroLeap filed suit against Marlow & Co. alleging fraud related to a $403M development deal.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-06-07",
+      "parties": {
+        "plaintiff": "NeuroLeap",
+        "defendant": "Marlow & Co."
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-59980",
+      "court": "Circuit Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Granite Capital filed suit against Lumina Pharma alleging breach of contract related to a $274M merger agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2026-05-02",
+      "parties": {
+        "plaintiff": "Granite Capital",
+        "defendant": "Lumina Pharma"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-93755",
+      "court": "Superior Court of Cook County",
+      "details": {
+        "description": "Plaintiff Quantix Systems filed suit against Granite Capital alleging patent infringement related to a $54M licensing agreement.",
+        "outcome": "pending"
+      },
+      "filedOn": "2026-12-07",
+      "parties": {
+        "plaintiff": "Quantix Systems",
+        "defendant": "Granite Capital"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2025-36083",
+      "court": "Circuit Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Vantix Corp filed suit against Crestview Properties alleging antitrust violations related to a $106M licensing agreement.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2026-11-07",
+      "parties": {
+        "plaintiff": "Vantix Corp",
+        "defendant": "Crestview Properties"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2025-58319",
+      "court": "District Court for the Cook County",
+      "details": {
+        "description": "Plaintiff Northgate Retail filed suit against Brightline Corp alleging patent infringement related to a $168M merger agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-06-10",
+      "parties": {
+        "plaintiff": "Northgate Retail",
+        "defendant": "Brightline Corp"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-72685",
+      "court": "District Court for the Cook County",
+      "details": {
+        "description": "Plaintiff Quantix Systems filed suit against Helios Energy alleging employment discrimination related to a $490M licensing agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-07-30",
+      "parties": {
+        "plaintiff": "Quantix Systems",
+        "defendant": "Helios Energy"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2025-89129",
+      "court": "District Court for the S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Stratos Logistics filed suit against Tidewater Shipping alleging fraud related to a $104M merger agreement.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-07-26",
+      "parties": {
+        "plaintiff": "Stratos Logistics",
+        "defendant": "Tidewater Shipping"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2025-62328",
+      "court": "District Court for the Los Angeles County",
+      "details": {
+        "description": "Plaintiff Nexora Inc. filed suit against Helios Energy alleging fraud related to a $169M merger agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2026-04-19",
+      "parties": {
+        "plaintiff": "Nexora Inc.",
+        "defendant": "Helios Energy"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-94711",
+      "court": "Superior Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Lumina Pharma filed suit against Vertex Holdings alleging antitrust violations related to a $201M licensing agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2025-09-13",
+      "parties": {
+        "plaintiff": "Lumina Pharma",
+        "defendant": "Vertex Holdings"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-70008",
+      "court": "Superior Court of Los Angeles County",
+      "details": {
+        "description": "Plaintiff Orbital Dynamics filed suit against Innotech Semiconductor alleging fraud related to a $49M merger agreement.",
+        "outcome": "pending"
+      },
+      "filedOn": "2025-09-03",
+      "parties": {
+        "plaintiff": "Orbital Dynamics",
+        "defendant": "Innotech Semiconductor"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2026-92324",
+      "court": "District Court for the S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Innotech Semiconductor filed suit against Brandt Automotive AG alleging breach of contract related to a $358M licensing agreement.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2026-02-26",
+      "parties": {
+        "plaintiff": "Innotech Semiconductor",
+        "defendant": "Brandt Automotive AG"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-20031",
+      "court": "Circuit Court of Harris County",
+      "details": {
+        "description": "Plaintiff NeuroLeap filed suit against Ironclad Defense alleging antitrust violations related to a $210M merger agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-09-16",
+      "parties": {
+        "plaintiff": "NeuroLeap",
+        "defendant": "Ironclad Defense"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-13501",
+      "court": "Circuit Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Cedarwood Group filed suit against Northgate Retail alleging employment discrimination related to a $176M merger agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2026-02-11",
+      "parties": {
+        "plaintiff": "Cedarwood Group",
+        "defendant": "Northgate Retail"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-CA-2025-27888",
+      "court": "Superior Court of N.D. Cal.",
+      "details": {
+        "description": "Plaintiff Vertex Holdings filed suit against Nexora Inc. alleging employment discrimination related to a $237M development deal.",
+        "outcome": "pending"
+      },
+      "filedOn": "2026-07-16",
+      "parties": {
+        "plaintiff": "Vertex Holdings",
+        "defendant": "Nexora Inc."
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2025-71707",
+      "court": "Superior Court of Los Angeles County",
+      "details": {
+        "description": "Plaintiff GlobalBank filed suit against Pinnacle Mutual alleging patent infringement related to a $430M development deal.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2025-04-13",
+      "parties": {
+        "plaintiff": "GlobalBank",
+        "defendant": "Pinnacle Mutual"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2026-32079",
+      "court": "Circuit Court of Cook County",
+      "details": {
+        "description": "Plaintiff Orbital Dynamics filed suit against Stratos Logistics alleging antitrust violations related to a $79M merger agreement.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-07-02",
+      "parties": {
+        "plaintiff": "Orbital Dynamics",
+        "defendant": "Stratos Logistics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2025-67941",
+      "court": "District Court for the Cook County",
+      "details": {
+        "description": "Plaintiff Cedarwood Group filed suit against Apex Pharmaceuticals alleging fraud related to a $329M development deal.",
+        "outcome": "class_certified"
+      },
+      "filedOn": "2026-12-08",
+      "parties": {
+        "plaintiff": "Cedarwood Group",
+        "defendant": "Apex Pharmaceuticals"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2025-16378",
+      "court": "Superior Court of Los Angeles County",
+      "details": {
+        "description": "Plaintiff Stratos Logistics filed suit against Falcon Robotics alleging patent infringement related to a $192M licensing agreement.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-04-04",
+      "parties": {
+        "plaintiff": "Stratos Logistics",
+        "defendant": "Falcon Robotics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-IL-2025-54186",
+      "court": "Circuit Court of Cook County",
+      "details": {
+        "description": "Plaintiff Nexora Inc. filed suit against Tidewater Shipping alleging patent infringement related to a $491M development deal.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-06-21",
+      "parties": {
+        "plaintiff": "Nexora Inc.",
+        "defendant": "Tidewater Shipping"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2025-52879",
+      "court": "Superior Court of Harris County",
+      "details": {
+        "description": "Plaintiff Vertex Holdings filed suit against Tidewater Shipping alleging patent infringement related to a $320M licensing agreement.",
+        "outcome": "ruling_issued"
+      },
+      "filedOn": "2026-02-09",
+      "parties": {
+        "plaintiff": "Vertex Holdings",
+        "defendant": "Tidewater Shipping"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-NY-2025-23878",
+      "court": "Superior Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Tidewater Shipping filed suit against Quantix Systems alleging patent infringement related to a $8M merger agreement.",
+        "outcome": "dismissed"
+      },
+      "filedOn": "2025-01-13",
+      "parties": {
+        "plaintiff": "Tidewater Shipping",
+        "defendant": "Quantix Systems"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2025-18652",
+      "court": "District Court for the S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Marlow & Co. filed suit against Cedarwood Group alleging fraud related to a $189M development deal.",
+        "outcome": "pending"
+      },
+      "filedOn": "2025-08-12",
+      "parties": {
+        "plaintiff": "Marlow & Co.",
+        "defendant": "Cedarwood Group"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-FL-2026-23344",
+      "court": "District Court for the Harris County",
+      "details": {
+        "description": "Plaintiff Tidewater Shipping filed suit against Stratos Logistics alleging fraud related to a $88M supply contract.",
+        "outcome": "pending"
+      },
+      "filedOn": "2026-09-07",
+      "parties": {
+        "plaintiff": "Tidewater Shipping",
+        "defendant": "Stratos Logistics"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2025-53522",
+      "court": "Circuit Court of S.D.N.Y.",
+      "details": {
+        "description": "Plaintiff Granite Capital filed suit against Meridian Financial alleging employment discrimination related to a $35M supply contract.",
+        "outcome": "pending"
+      },
+      "filedOn": "2026-09-16",
+      "parties": {
+        "plaintiff": "Granite Capital",
+        "defendant": "Meridian Financial"
+      }
+    }
+  },
+  {
+    "case": {
+      "referenceId": "CASE-TX-2026-76981",
+      "court": "District Court for the Los Angeles County",
+      "details": {
+        "description": "Plaintiff Oceanic Carriers Ltd. filed suit against Lumina Pharma alleging fraud related to a $301M development deal.",
+        "outcome": "settled"
+      },
+      "filedOn": "2025-01-22",
+      "parties": {
+        "plaintiff": "Oceanic Carriers Ltd.",
+        "defendant": "Lumina Pharma"
+      }
+    }
+  }
+]

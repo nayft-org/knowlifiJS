@@ -1,0 +1,2102 @@
+[
+  {
+    "payload": {
+      "program": "Stuttgart Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 426 locations",
+          "severity": "info",
+          "timestamp": 1783967400
+        },
+        {
+          "message": "Program reduced air pollution by 26% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-09-24T00:00:00"
+        },
+        {
+          "message": "Minor outage affected sensor network for 3 hours",
+          "severity": "warning",
+          "timestamp": "Mon, 26 May 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Cairo, Egypt",
+      "leadAgency": "Stuttgart Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Denver Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 1025 bus stops",
+          "severity": "info",
+          "timestamp": 1761244200
+        },
+        {
+          "message": "Program reduced average commute time by 23% in pilot zones",
+          "severity": "success",
+          "timestamp": 1779215400
+        },
+        {
+          "message": "Minor outage affected traffic signals for 2 hours",
+          "severity": "warning",
+          "timestamp": "04/21/2026"
+        }
+      ],
+      "city": "Lafayette, LA",
+      "leadAgency": "Denver Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Cairo Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 630 bus stops",
+          "severity": "info",
+          "timestamp": "May 04, 2025"
+        },
+        {
+          "message": "Program reduced air pollution by 5% in pilot zones",
+          "severity": "success",
+          "timestamp": 1786991400
+        }
+      ],
+      "city": "Lagos, Nigeria",
+      "leadAgency": "Cairo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lisbon Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1909 households",
+          "severity": "info",
+          "timestamp": "05/23/2025"
+        },
+        {
+          "message": "Program reduced air pollution by 13% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-01-10T00:00:00Z"
+        }
+      ],
+      "city": "Dubai, UAE",
+      "leadAgency": "Lisbon Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Sydney Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 1898 bus stops",
+          "severity": "info",
+          "timestamp": "2026-06-10T00:00:00"
+        },
+        {
+          "message": "Program reduced energy consumption by 25% in pilot zones",
+          "severity": "success",
+          "timestamp": 1749061800
+        },
+        {
+          "message": "Minor outage affected traffic signals for 3 hours",
+          "severity": "warning",
+          "timestamp": "Mon, 13 Oct 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Seoul, South Korea",
+      "leadAgency": "Sydney Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Stuttgart Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1926 bus stops",
+          "severity": "info",
+          "timestamp": "01/21/2026"
+        },
+        {
+          "message": "Program reduced energy consumption by 23% in pilot zones",
+          "severity": "success",
+          "timestamp": "December 27, 2026"
+        },
+        {
+          "message": "Minor outage affected traffic signals for 6 hours",
+          "severity": "warning",
+          "timestamp": "August 26, 2026"
+        }
+      ],
+      "city": "Sydney, Australia",
+      "leadAgency": "Stuttgart Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Dubai Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 142 intersections",
+          "severity": "info",
+          "timestamp": "2025-06-12T00:00:00Z"
+        },
+        {
+          "message": "Program reduced average commute time by 26% in pilot zones",
+          "severity": "success",
+          "timestamp": "04/19/2025"
+        },
+        {
+          "message": "Minor outage affected sensor network for 4 hours",
+          "severity": "warning",
+          "timestamp": "2025-04-18T00:00:00Z"
+        }
+      ],
+      "city": "Toronto, Canada",
+      "leadAgency": "Dubai Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Manchester Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 176 households",
+          "severity": "info",
+          "timestamp": "2025-04-28T00:00:00"
+        },
+        {
+          "message": "Program reduced average commute time by 19% in pilot zones",
+          "severity": "success",
+          "timestamp": "January 19, 2026"
+        }
+      ],
+      "city": "Austin, TX",
+      "leadAgency": "Manchester Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Shanghai Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 823 locations",
+          "severity": "info",
+          "timestamp": "October 15, 2026"
+        },
+        {
+          "message": "Program reduced energy consumption by 11% in pilot zones",
+          "severity": "success",
+          "timestamp": "09/16/2025"
+        }
+      ],
+      "city": "Sao Paulo, Brazil",
+      "leadAgency": "Shanghai Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Denver Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 938 locations",
+          "severity": "info",
+          "timestamp": "March 30, 2025"
+        },
+        {
+          "message": "Program reduced average commute time by 25% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-11-16T00:00:00"
+        },
+        {
+          "message": "Minor outage affected sensor network for 1 hours",
+          "severity": "warning",
+          "timestamp": "01/04/2026"
+        }
+      ],
+      "city": "Tokyo, Japan",
+      "leadAgency": "Denver Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Seoul Smart Grid Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 429 bus stops",
+          "severity": "info",
+          "timestamp": "2025-07-14T00:00:00Z"
+        },
+        {
+          "message": "Program reduced air pollution by 21% in pilot zones",
+          "severity": "success",
+          "timestamp": 1766773800
+        }
+      ],
+      "city": "Lisbon, Portugal",
+      "leadAgency": "Seoul Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Barcelona Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 925 bus stops",
+          "severity": "info",
+          "timestamp": "March 14, 2025"
+        },
+        {
+          "message": "Program reduced average commute time by 9% in pilot zones",
+          "severity": "success",
+          "timestamp": 1781375400
+        },
+        {
+          "message": "Minor outage affected sensor network for 1 hours",
+          "severity": "warning",
+          "timestamp": "September 08, 2026"
+        }
+      ],
+      "city": "Singapore",
+      "leadAgency": "Barcelona Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Shanghai Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 1732 households",
+          "severity": "info",
+          "timestamp": "09/15/2025"
+        },
+        {
+          "message": "Program reduced water usage by 7% in pilot zones",
+          "severity": "success",
+          "timestamp": 1749580200
+        }
+      ],
+      "city": "Rotterdam, NL",
+      "leadAgency": "Shanghai Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Denver Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 1316 intersections",
+          "severity": "info",
+          "timestamp": "Tue, 14 Jul 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced average commute time by 23% in pilot zones",
+          "severity": "success",
+          "timestamp": 1777314600
+        },
+        {
+          "message": "Minor outage affected data collection for 5 hours",
+          "severity": "warning",
+          "timestamp": 1753381800
+        }
+      ],
+      "city": "Austin, TX",
+      "leadAgency": "Denver Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lagos Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 1170 households",
+          "severity": "info",
+          "timestamp": "2026-11-11T00:00:00"
+        },
+        {
+          "message": "Program reduced energy consumption by 20% in pilot zones",
+          "severity": "success",
+          "timestamp": "March 16, 2025"
+        }
+      ],
+      "city": "Lisbon, Portugal",
+      "leadAgency": "Lagos Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lagos Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1995 bus stops",
+          "severity": "info",
+          "timestamp": "Sat, 05 Sep 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced average commute time by 22% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-05-06T00:00:00Z"
+        }
+      ],
+      "city": "Lafayette, LA",
+      "leadAgency": "Lagos Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Singapore Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 1089 locations",
+          "severity": "info",
+          "timestamp": 1793125800
+        },
+        {
+          "message": "Program reduced air pollution by 20% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-11-07T00:00:00Z"
+        }
+      ],
+      "city": "Austin, TX",
+      "leadAgency": "Singapore Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Austin Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 1446 intersections",
+          "severity": "info",
+          "timestamp": "07/20/2026"
+        },
+        {
+          "message": "Program reduced average commute time by 17% in pilot zones",
+          "severity": "success",
+          "timestamp": "Thu, 22 Jan 2026 00:00:00 GMT"
+        }
+      ],
+      "city": "Barcelona, Spain",
+      "leadAgency": "Austin Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Cairo Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 946 intersections",
+          "severity": "info",
+          "timestamp": 1790101800
+        },
+        {
+          "message": "Program reduced water usage by 11% in pilot zones",
+          "severity": "success",
+          "timestamp": "12/18/2025"
+        },
+        {
+          "message": "Minor outage affected sensor network for 1 hours",
+          "severity": "warning",
+          "timestamp": "08/21/2025"
+        }
+      ],
+      "city": "Lagos, Nigeria",
+      "leadAgency": "Cairo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Nairobi Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1838 locations",
+          "severity": "info",
+          "timestamp": "2025-02-28T00:00:00"
+        },
+        {
+          "message": "Program reduced average commute time by 9% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-03-26T00:00:00Z"
+        },
+        {
+          "message": "Minor outage affected data collection for 4 hours",
+          "severity": "warning",
+          "timestamp": "2025-10-27T00:00:00Z"
+        }
+      ],
+      "city": "Stuttgart, Germany",
+      "leadAgency": "Nairobi Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lisbon Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 1396 intersections",
+          "severity": "info",
+          "timestamp": "2026-11-04T00:00:00"
+        },
+        {
+          "message": "Program reduced average commute time by 13% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-07-11T00:00:00Z"
+        }
+      ],
+      "city": "Toronto, Canada",
+      "leadAgency": "Lisbon Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Dubai Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 1510 households",
+          "severity": "info",
+          "timestamp": "January 11, 2026"
+        },
+        {
+          "message": "Program reduced water usage by 25% in pilot zones",
+          "severity": "success",
+          "timestamp": "September 08, 2025"
+        },
+        {
+          "message": "Minor outage affected traffic signals for 2 hours",
+          "severity": "warning",
+          "timestamp": 1740421800
+        }
+      ],
+      "city": "Lafayette, LA",
+      "leadAgency": "Dubai Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Cairo Smart Transit Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 210 locations",
+          "severity": "info",
+          "timestamp": "May 21, 2025"
+        },
+        {
+          "message": "Program reduced energy consumption by 14% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-07-21T00:00:00Z"
+        },
+        {
+          "message": "Minor outage affected sensor network for 1 hours",
+          "severity": "warning",
+          "timestamp": "Fri, 29 Aug 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Singapore",
+      "leadAgency": "Cairo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Sao Paulo Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 93 bus stops",
+          "severity": "info",
+          "timestamp": 1738607400
+        },
+        {
+          "message": "Program reduced water usage by 23% in pilot zones",
+          "severity": "success",
+          "timestamp": 1769625000
+        },
+        {
+          "message": "Minor outage affected traffic signals for 7 hours",
+          "severity": "warning",
+          "timestamp": "2026-05-23T00:00:00"
+        }
+      ],
+      "city": "Rotterdam, NL",
+      "leadAgency": "Sao Paulo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Manchester Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 140 locations",
+          "severity": "info",
+          "timestamp": "07/30/2025"
+        },
+        {
+          "message": "Program reduced energy consumption by 26% in pilot zones",
+          "severity": "success",
+          "timestamp": "March 18, 2026"
+        }
+      ],
+      "city": "Lagos, Nigeria",
+      "leadAgency": "Manchester Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lagos Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1913 households",
+          "severity": "info",
+          "timestamp": "September 26, 2025"
+        },
+        {
+          "message": "Program reduced energy consumption by 29% in pilot zones",
+          "severity": "success",
+          "timestamp": 1738089000
+        }
+      ],
+      "city": "Lisbon, Portugal",
+      "leadAgency": "Lagos Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Cairo Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1183 bus stops",
+          "severity": "info",
+          "timestamp": 1795631400
+        },
+        {
+          "message": "Program reduced air pollution by 18% in pilot zones",
+          "severity": "success",
+          "timestamp": "Mon, 10 Aug 2026 00:00:00 GMT"
+        }
+      ],
+      "city": "Seoul, South Korea",
+      "leadAgency": "Cairo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lafayette Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 1007 locations",
+          "severity": "info",
+          "timestamp": "2025-05-16T00:00:00"
+        },
+        {
+          "message": "Program reduced water usage by 30% in pilot zones",
+          "severity": "success",
+          "timestamp": 1795977000
+        }
+      ],
+      "city": "Rotterdam, NL",
+      "leadAgency": "Lafayette Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Nairobi Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 1219 bus stops",
+          "severity": "info",
+          "timestamp": "February 09, 2025"
+        },
+        {
+          "message": "Program reduced water usage by 16% in pilot zones",
+          "severity": "success",
+          "timestamp": "Fri, 03 Oct 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Lafayette, LA",
+      "leadAgency": "Nairobi Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lisbon Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 678 households",
+          "severity": "info",
+          "timestamp": "2025-09-28T00:00:00Z"
+        },
+        {
+          "message": "Program reduced air pollution by 19% in pilot zones",
+          "severity": "success",
+          "timestamp": "01/18/2025"
+        }
+      ],
+      "city": "Austin, TX",
+      "leadAgency": "Lisbon Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Dubai Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 886 intersections",
+          "severity": "info",
+          "timestamp": "2026-08-17T00:00:00"
+        },
+        {
+          "message": "Program reduced water usage by 24% in pilot zones",
+          "severity": "success",
+          "timestamp": 1784399400
+        }
+      ],
+      "city": "Rotterdam, NL",
+      "leadAgency": "Dubai Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lafayette Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 1829 bus stops",
+          "severity": "info",
+          "timestamp": "2025-05-11T00:00:00Z"
+        },
+        {
+          "message": "Program reduced energy consumption by 9% in pilot zones",
+          "severity": "success",
+          "timestamp": "Fri, 25 Sep 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Minor outage affected traffic signals for 1 hours",
+          "severity": "warning",
+          "timestamp": "Tue, 08 Jul 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Lagos, Nigeria",
+      "leadAgency": "Lafayette Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Sydney Smart Transit Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 135 locations",
+          "severity": "info",
+          "timestamp": "Tue, 04 Mar 2025 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced water usage by 13% in pilot zones",
+          "severity": "success",
+          "timestamp": "Fri, 17 Jan 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Dubai, UAE",
+      "leadAgency": "Sydney Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lagos Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 273 intersections",
+          "severity": "info",
+          "timestamp": "06/04/2026"
+        },
+        {
+          "message": "Program reduced average commute time by 21% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-03-21T00:00:00Z"
+        },
+        {
+          "message": "Minor outage affected data collection for 7 hours",
+          "severity": "warning",
+          "timestamp": "Sat, 15 Mar 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Tokyo, Japan",
+      "leadAgency": "Lagos Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Cairo Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 100 households",
+          "severity": "info",
+          "timestamp": 1789324200
+        },
+        {
+          "message": "Program reduced water usage by 18% in pilot zones",
+          "severity": "success",
+          "timestamp": 1793298600
+        }
+      ],
+      "city": "Toronto, Canada",
+      "leadAgency": "Cairo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Stuttgart Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 804 intersections",
+          "severity": "info",
+          "timestamp": "2025-10-25T00:00:00Z"
+        },
+        {
+          "message": "Program reduced average commute time by 8% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-09-16T00:00:00Z"
+        }
+      ],
+      "city": "Shanghai, CN",
+      "leadAgency": "Stuttgart Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Sydney Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 825 intersections",
+          "severity": "info",
+          "timestamp": "Wed, 04 Nov 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced energy consumption by 17% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-10-27T00:00:00"
+        }
+      ],
+      "city": "Rotterdam, NL",
+      "leadAgency": "Sydney Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Denver Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1785 intersections",
+          "severity": "info",
+          "timestamp": "09/14/2026"
+        },
+        {
+          "message": "Program reduced air pollution by 15% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-10-03T00:00:00Z"
+        },
+        {
+          "message": "Minor outage affected sensor network for 6 hours",
+          "severity": "warning",
+          "timestamp": 1757097000
+        }
+      ],
+      "city": "Seoul, South Korea",
+      "leadAgency": "Denver Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Denver Smart Transit Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 1582 intersections",
+          "severity": "info",
+          "timestamp": "2026-12-11T00:00:00Z"
+        },
+        {
+          "message": "Program reduced air pollution by 28% in pilot zones",
+          "severity": "success",
+          "timestamp": 1771871400
+        },
+        {
+          "message": "Minor outage affected traffic signals for 2 hours",
+          "severity": "warning",
+          "timestamp": "Tue, 06 Jan 2026 00:00:00 GMT"
+        }
+      ],
+      "city": "Rotterdam, NL",
+      "leadAgency": "Denver Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Toronto Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 1660 bus stops",
+          "severity": "info",
+          "timestamp": "August 24, 2025"
+        },
+        {
+          "message": "Program reduced energy consumption by 22% in pilot zones",
+          "severity": "success",
+          "timestamp": "09/08/2025"
+        }
+      ],
+      "city": "Seoul, South Korea",
+      "leadAgency": "Toronto Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lisbon Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 749 households",
+          "severity": "info",
+          "timestamp": "2025-05-01T00:00:00"
+        },
+        {
+          "message": "Program reduced air pollution by 18% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-06-02T00:00:00Z"
+        }
+      ],
+      "city": "Seoul, South Korea",
+      "leadAgency": "Lisbon Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Tokyo Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 81 locations",
+          "severity": "info",
+          "timestamp": "05/04/2025"
+        },
+        {
+          "message": "Program reduced water usage by 29% in pilot zones",
+          "severity": "success",
+          "timestamp": "Wed, 22 Jul 2026 00:00:00 GMT"
+        }
+      ],
+      "city": "Toronto, Canada",
+      "leadAgency": "Tokyo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Barcelona Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 99 locations",
+          "severity": "info",
+          "timestamp": "2025-03-16T00:00:00Z"
+        },
+        {
+          "message": "Program reduced air pollution by 18% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-12-29T00:00:00Z"
+        }
+      ],
+      "city": "Manchester, UK",
+      "leadAgency": "Barcelona Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Denver Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 739 households",
+          "severity": "info",
+          "timestamp": "August 29, 2026"
+        },
+        {
+          "message": "Program reduced average commute time by 28% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-02-16T00:00:00"
+        }
+      ],
+      "city": "Dubai, UAE",
+      "leadAgency": "Denver Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Cairo Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 642 bus stops",
+          "severity": "info",
+          "timestamp": "2026-12-18T00:00:00Z"
+        },
+        {
+          "message": "Program reduced energy consumption by 28% in pilot zones",
+          "severity": "success",
+          "timestamp": "August 27, 2026"
+        },
+        {
+          "message": "Minor outage affected sensor network for 6 hours",
+          "severity": "warning",
+          "timestamp": "Sun, 22 Nov 2026 00:00:00 GMT"
+        }
+      ],
+      "city": "Rotterdam, NL",
+      "leadAgency": "Cairo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Sao Paulo Smart Transit Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 948 locations",
+          "severity": "info",
+          "timestamp": "Fri, 05 Jun 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced water usage by 29% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-04-10T00:00:00Z"
+        }
+      ],
+      "city": "Stuttgart, Germany",
+      "leadAgency": "Sao Paulo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lagos Smart Transit Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 711 bus stops",
+          "severity": "info",
+          "timestamp": "2025-11-23T00:00:00Z"
+        },
+        {
+          "message": "Program reduced energy consumption by 6% in pilot zones",
+          "severity": "success",
+          "timestamp": "08/04/2025"
+        },
+        {
+          "message": "Minor outage affected traffic signals for 6 hours",
+          "severity": "warning",
+          "timestamp": 1744396200
+        }
+      ],
+      "city": "Sydney, Australia",
+      "leadAgency": "Lagos Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Stuttgart Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 639 households",
+          "severity": "info",
+          "timestamp": "05/14/2026"
+        },
+        {
+          "message": "Program reduced energy consumption by 10% in pilot zones",
+          "severity": "success",
+          "timestamp": 1761157800
+        }
+      ],
+      "city": "Lisbon, Portugal",
+      "leadAgency": "Stuttgart Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Denver Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 246 locations",
+          "severity": "info",
+          "timestamp": "July 20, 2026"
+        },
+        {
+          "message": "Program reduced energy consumption by 5% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-09-05T00:00:00"
+        }
+      ],
+      "city": "Nairobi, Kenya",
+      "leadAgency": "Denver Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Tokyo Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 1754 intersections",
+          "severity": "info",
+          "timestamp": "2026-01-14T00:00:00Z"
+        },
+        {
+          "message": "Program reduced water usage by 23% in pilot zones",
+          "severity": "success",
+          "timestamp": "Fri, 13 Mar 2026 00:00:00 GMT"
+        }
+      ],
+      "city": "Sao Paulo, Brazil",
+      "leadAgency": "Tokyo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Sao Paulo Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1516 intersections",
+          "severity": "info",
+          "timestamp": "04/01/2026"
+        },
+        {
+          "message": "Program reduced air pollution by 13% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-03-30T00:00:00Z"
+        }
+      ],
+      "city": "Lafayette, LA",
+      "leadAgency": "Sao Paulo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Singapore Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1574 locations",
+          "severity": "info",
+          "timestamp": 1742236200
+        },
+        {
+          "message": "Program reduced energy consumption by 21% in pilot zones",
+          "severity": "success",
+          "timestamp": 1765305000
+        }
+      ],
+      "city": "Sao Paulo, Brazil",
+      "leadAgency": "Singapore Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Sydney Smart Grid Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 1877 intersections",
+          "severity": "info",
+          "timestamp": "2026-03-20T00:00:00"
+        },
+        {
+          "message": "Program reduced water usage by 11% in pilot zones",
+          "severity": "success",
+          "timestamp": "Sun, 26 Jul 2026 00:00:00 GMT"
+        }
+      ],
+      "city": "Lagos, Nigeria",
+      "leadAgency": "Sydney Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Austin Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 1250 bus stops",
+          "severity": "info",
+          "timestamp": "Thu, 14 Aug 2025 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced energy consumption by 13% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-04-27T00:00:00Z"
+        }
+      ],
+      "city": "Toronto, Canada",
+      "leadAgency": "Austin Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Toronto Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 456 intersections",
+          "severity": "info",
+          "timestamp": "Sat, 13 Jun 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced energy consumption by 5% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-03-21T00:00:00"
+        }
+      ],
+      "city": "Toronto, Canada",
+      "leadAgency": "Toronto Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Tokyo Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 906 households",
+          "severity": "info",
+          "timestamp": "09/21/2026"
+        },
+        {
+          "message": "Program reduced energy consumption by 25% in pilot zones",
+          "severity": "success",
+          "timestamp": "12/24/2025"
+        }
+      ],
+      "city": "Sydney, Australia",
+      "leadAgency": "Tokyo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Mumbai Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 1842 households",
+          "severity": "info",
+          "timestamp": "11/16/2026"
+        },
+        {
+          "message": "Program reduced air pollution by 30% in pilot zones",
+          "severity": "success",
+          "timestamp": "10/08/2026"
+        },
+        {
+          "message": "Minor outage affected data collection for 5 hours",
+          "severity": "warning",
+          "timestamp": "2025-04-09T00:00:00Z"
+        }
+      ],
+      "city": "Lisbon, Portugal",
+      "leadAgency": "Mumbai Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Singapore Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 965 households",
+          "severity": "info",
+          "timestamp": "Thu, 11 Sep 2025 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced air pollution by 8% in pilot zones",
+          "severity": "success",
+          "timestamp": "06/30/2025"
+        }
+      ],
+      "city": "Shanghai, CN",
+      "leadAgency": "Singapore Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Dubai Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 1634 bus stops",
+          "severity": "info",
+          "timestamp": "May 16, 2026"
+        },
+        {
+          "message": "Program reduced air pollution by 26% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-08-29T00:00:00"
+        },
+        {
+          "message": "Minor outage affected sensor network for 7 hours",
+          "severity": "warning",
+          "timestamp": "March 04, 2025"
+        }
+      ],
+      "city": "Stuttgart, Germany",
+      "leadAgency": "Dubai Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Shanghai Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 892 bus stops",
+          "severity": "info",
+          "timestamp": "03/29/2026"
+        },
+        {
+          "message": "Program reduced air pollution by 13% in pilot zones",
+          "severity": "success",
+          "timestamp": 1740421800
+        }
+      ],
+      "city": "Toronto, Canada",
+      "leadAgency": "Shanghai Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Shanghai Smart Grid Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 966 bus stops",
+          "severity": "info",
+          "timestamp": "August 15, 2025"
+        },
+        {
+          "message": "Program reduced energy consumption by 22% in pilot zones",
+          "severity": "success",
+          "timestamp": "Thu, 31 Jul 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Singapore",
+      "leadAgency": "Shanghai Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lisbon Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 1288 intersections",
+          "severity": "info",
+          "timestamp": "01/22/2025"
+        },
+        {
+          "message": "Program reduced average commute time by 29% in pilot zones",
+          "severity": "success",
+          "timestamp": 1797964200
+        }
+      ],
+      "city": "Dubai, UAE",
+      "leadAgency": "Lisbon Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Nairobi Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1112 locations",
+          "severity": "info",
+          "timestamp": "January 06, 2026"
+        },
+        {
+          "message": "Program reduced energy consumption by 10% in pilot zones",
+          "severity": "success",
+          "timestamp": "07/03/2026"
+        },
+        {
+          "message": "Minor outage affected sensor network for 6 hours",
+          "severity": "warning",
+          "timestamp": "12/06/2025"
+        }
+      ],
+      "city": "Denver, CO",
+      "leadAgency": "Nairobi Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Tokyo Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 123 intersections",
+          "severity": "info",
+          "timestamp": "2026-06-24T00:00:00"
+        },
+        {
+          "message": "Program reduced air pollution by 30% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-05-12T00:00:00"
+        },
+        {
+          "message": "Minor outage affected sensor network for 4 hours",
+          "severity": "warning",
+          "timestamp": "Fri, 09 Oct 2026 00:00:00 GMT"
+        }
+      ],
+      "city": "Mumbai, India",
+      "leadAgency": "Tokyo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Denver Smart Grid Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 1585 intersections",
+          "severity": "info",
+          "timestamp": "Thu, 22 Jan 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced air pollution by 9% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-10-04T00:00:00"
+        },
+        {
+          "message": "Minor outage affected traffic signals for 7 hours",
+          "severity": "warning",
+          "timestamp": "2025-01-21T00:00:00"
+        }
+      ],
+      "city": "Rotterdam, NL",
+      "leadAgency": "Denver Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Nairobi Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1557 bus stops",
+          "severity": "info",
+          "timestamp": "July 18, 2025"
+        },
+        {
+          "message": "Program reduced water usage by 30% in pilot zones",
+          "severity": "success",
+          "timestamp": "11/28/2025"
+        }
+      ],
+      "city": "Sydney, Australia",
+      "leadAgency": "Nairobi Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Stuttgart Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 465 intersections",
+          "severity": "info",
+          "timestamp": "Sun, 28 Sep 2025 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced air pollution by 17% in pilot zones",
+          "severity": "success",
+          "timestamp": "10/26/2025"
+        },
+        {
+          "message": "Minor outage affected data collection for 5 hours",
+          "severity": "warning",
+          "timestamp": 1778351400
+        }
+      ],
+      "city": "Rotterdam, NL",
+      "leadAgency": "Stuttgart Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Nairobi Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 85 bus stops",
+          "severity": "info",
+          "timestamp": 1770489000
+        },
+        {
+          "message": "Program reduced average commute time by 19% in pilot zones",
+          "severity": "success",
+          "timestamp": "August 18, 2025"
+        },
+        {
+          "message": "Minor outage affected sensor network for 8 hours",
+          "severity": "warning",
+          "timestamp": "01/14/2026"
+        }
+      ],
+      "city": "Austin, TX",
+      "leadAgency": "Nairobi Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Seoul Smart Grid Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 730 locations",
+          "severity": "info",
+          "timestamp": "2026-10-08T00:00:00"
+        },
+        {
+          "message": "Program reduced average commute time by 22% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-06-23T00:00:00Z"
+        }
+      ],
+      "city": "Toronto, Canada",
+      "leadAgency": "Seoul Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Rotterdam Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 1312 bus stops",
+          "severity": "info",
+          "timestamp": "Sat, 20 Jun 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced energy consumption by 6% in pilot zones",
+          "severity": "success",
+          "timestamp": 1779301800
+        },
+        {
+          "message": "Minor outage affected data collection for 3 hours",
+          "severity": "warning",
+          "timestamp": 1738866600
+        }
+      ],
+      "city": "Cairo, Egypt",
+      "leadAgency": "Rotterdam Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Seoul Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 599 locations",
+          "severity": "info",
+          "timestamp": "07/30/2026"
+        },
+        {
+          "message": "Program reduced air pollution by 15% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-10-30T00:00:00Z"
+        }
+      ],
+      "city": "Shanghai, CN",
+      "leadAgency": "Seoul Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Toronto Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 921 intersections",
+          "severity": "info",
+          "timestamp": "2026-01-20T00:00:00Z"
+        },
+        {
+          "message": "Program reduced average commute time by 10% in pilot zones",
+          "severity": "success",
+          "timestamp": "Wed, 17 Jun 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Minor outage affected data collection for 2 hours",
+          "severity": "warning",
+          "timestamp": "02/09/2025"
+        }
+      ],
+      "city": "Singapore",
+      "leadAgency": "Toronto Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Toronto Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 336 bus stops",
+          "severity": "info",
+          "timestamp": "2026-02-13T00:00:00"
+        },
+        {
+          "message": "Program reduced water usage by 8% in pilot zones",
+          "severity": "success",
+          "timestamp": 1774117800
+        }
+      ],
+      "city": "Lafayette, LA",
+      "leadAgency": "Toronto Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lisbon Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 339 households",
+          "severity": "info",
+          "timestamp": "Sat, 20 Jun 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced energy consumption by 30% in pilot zones",
+          "severity": "success",
+          "timestamp": "Mon, 21 Sep 2026 00:00:00 GMT"
+        }
+      ],
+      "city": "Dubai, UAE",
+      "leadAgency": "Lisbon Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lafayette Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 481 households",
+          "severity": "info",
+          "timestamp": "2025-05-19T00:00:00Z"
+        },
+        {
+          "message": "Program reduced air pollution by 5% in pilot zones",
+          "severity": "success",
+          "timestamp": "11/22/2025"
+        },
+        {
+          "message": "Minor outage affected sensor network for 1 hours",
+          "severity": "warning",
+          "timestamp": "Sun, 16 Nov 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Mumbai, India",
+      "leadAgency": "Lafayette Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Tokyo Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1151 bus stops",
+          "severity": "info",
+          "timestamp": "2025-12-05T00:00:00"
+        },
+        {
+          "message": "Program reduced average commute time by 24% in pilot zones",
+          "severity": "success",
+          "timestamp": "April 25, 2026"
+        },
+        {
+          "message": "Minor outage affected traffic signals for 4 hours",
+          "severity": "warning",
+          "timestamp": "Sat, 20 Dec 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Mumbai, India",
+      "leadAgency": "Tokyo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Austin Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 632 bus stops",
+          "severity": "info",
+          "timestamp": "Sat, 22 Aug 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced water usage by 16% in pilot zones",
+          "severity": "success",
+          "timestamp": "10/02/2026"
+        }
+      ],
+      "city": "Lafayette, LA",
+      "leadAgency": "Austin Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Tokyo Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 260 locations",
+          "severity": "info",
+          "timestamp": "2025-10-14T00:00:00Z"
+        },
+        {
+          "message": "Program reduced water usage by 23% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-04-15T00:00:00Z"
+        }
+      ],
+      "city": "Sydney, Australia",
+      "leadAgency": "Tokyo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Manchester Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 1703 bus stops",
+          "severity": "info",
+          "timestamp": "2025-08-03T00:00:00Z"
+        },
+        {
+          "message": "Program reduced average commute time by 30% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-08-26T00:00:00Z"
+        }
+      ],
+      "city": "Rotterdam, NL",
+      "leadAgency": "Manchester Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lisbon Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 387 bus stops",
+          "severity": "info",
+          "timestamp": 1735669800
+        },
+        {
+          "message": "Program reduced average commute time by 6% in pilot zones",
+          "severity": "success",
+          "timestamp": "May 21, 2025"
+        }
+      ],
+      "city": "Sao Paulo, Brazil",
+      "leadAgency": "Lisbon Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Toronto Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 1074 intersections",
+          "severity": "info",
+          "timestamp": "September 04, 2025"
+        },
+        {
+          "message": "Program reduced air pollution by 17% in pilot zones",
+          "severity": "success",
+          "timestamp": "Fri, 30 Jan 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Minor outage affected traffic signals for 6 hours",
+          "severity": "warning",
+          "timestamp": "2026-06-28T00:00:00"
+        }
+      ],
+      "city": "Toronto, Canada",
+      "leadAgency": "Toronto Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lisbon Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 1986 households",
+          "severity": "info",
+          "timestamp": "2026-12-30T00:00:00Z"
+        },
+        {
+          "message": "Program reduced air pollution by 22% in pilot zones",
+          "severity": "success",
+          "timestamp": "03/29/2026"
+        }
+      ],
+      "city": "Lafayette, LA",
+      "leadAgency": "Lisbon Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Nairobi Smart Transit Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 414 intersections",
+          "severity": "info",
+          "timestamp": "01/10/2026"
+        },
+        {
+          "message": "Program reduced water usage by 28% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-03-11T00:00:00Z"
+        }
+      ],
+      "city": "Lisbon, Portugal",
+      "leadAgency": "Nairobi Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Tokyo Smart Transit Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 416 intersections",
+          "severity": "info",
+          "timestamp": "07/20/2025"
+        },
+        {
+          "message": "Program reduced water usage by 21% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-07-19T00:00:00"
+        },
+        {
+          "message": "Minor outage affected sensor network for 6 hours",
+          "severity": "warning",
+          "timestamp": "September 17, 2025"
+        }
+      ],
+      "city": "Seoul, South Korea",
+      "leadAgency": "Tokyo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Austin Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1375 households",
+          "severity": "info",
+          "timestamp": "10/20/2026"
+        },
+        {
+          "message": "Program reduced air pollution by 6% in pilot zones",
+          "severity": "success",
+          "timestamp": "Mon, 14 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "message": "Minor outage affected sensor network for 1 hours",
+          "severity": "warning",
+          "timestamp": "April 28, 2026"
+        }
+      ],
+      "city": "Lafayette, LA",
+      "leadAgency": "Austin Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Sao Paulo Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 1019 intersections",
+          "severity": "info",
+          "timestamp": 1739039400
+        },
+        {
+          "message": "Program reduced average commute time by 24% in pilot zones",
+          "severity": "success",
+          "timestamp": "Fri, 06 Jun 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Mumbai, India",
+      "leadAgency": "Sao Paulo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Barcelona Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Public Wi-Fi expansion completed across 1758 intersections",
+          "severity": "info",
+          "timestamp": "02/27/2025"
+        },
+        {
+          "message": "Program reduced average commute time by 15% in pilot zones",
+          "severity": "success",
+          "timestamp": "April 10, 2025"
+        }
+      ],
+      "city": "Lafayette, LA",
+      "leadAgency": "Barcelona Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Tokyo Smart Grid Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 1764 households",
+          "severity": "info",
+          "timestamp": "2026-12-28T00:00:00Z"
+        },
+        {
+          "message": "Program reduced water usage by 21% in pilot zones",
+          "severity": "success",
+          "timestamp": "Wed, 15 Jan 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Manchester, UK",
+      "leadAgency": "Tokyo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lagos Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 1739 locations",
+          "severity": "info",
+          "timestamp": "2025-10-01T00:00:00"
+        },
+        {
+          "message": "Program reduced energy consumption by 19% in pilot zones",
+          "severity": "success",
+          "timestamp": 1739557800
+        },
+        {
+          "message": "Minor outage affected traffic signals for 7 hours",
+          "severity": "warning",
+          "timestamp": "Fri, 27 Jun 2025 00:00:00 GMT"
+        }
+      ],
+      "city": "Lisbon, Portugal",
+      "leadAgency": "Lagos Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Austin Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 1198 households",
+          "severity": "info",
+          "timestamp": 1746037800
+        },
+        {
+          "message": "Program reduced air pollution by 23% in pilot zones",
+          "severity": "success",
+          "timestamp": "2026-12-15T00:00:00"
+        }
+      ],
+      "city": "Seoul, South Korea",
+      "leadAgency": "Austin Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Rotterdam Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 423 intersections",
+          "severity": "info",
+          "timestamp": 1752085800
+        },
+        {
+          "message": "Program reduced average commute time by 29% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-06-23T00:00:00"
+        }
+      ],
+      "city": "Tokyo, Japan",
+      "leadAgency": "Rotterdam Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Sao Paulo Smart Grid Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 680 locations",
+          "severity": "info",
+          "timestamp": 1747333800
+        },
+        {
+          "message": "Program reduced average commute time by 17% in pilot zones",
+          "severity": "success",
+          "timestamp": 1798050600
+        },
+        {
+          "message": "Minor outage affected traffic signals for 6 hours",
+          "severity": "warning",
+          "timestamp": "2026-02-28T00:00:00Z"
+        }
+      ],
+      "city": "Mumbai, India",
+      "leadAgency": "Sao Paulo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Tokyo Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 412 households",
+          "severity": "info",
+          "timestamp": "Tue, 23 Sep 2025 00:00:00 GMT"
+        },
+        {
+          "message": "Program reduced air pollution by 13% in pilot zones",
+          "severity": "success",
+          "timestamp": "04/05/2025"
+        }
+      ],
+      "city": "Dubai, UAE",
+      "leadAgency": "Tokyo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Dubai Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 125 bus stops",
+          "severity": "info",
+          "timestamp": "June 09, 2025"
+        },
+        {
+          "message": "Program reduced energy consumption by 27% in pilot zones",
+          "severity": "success",
+          "timestamp": 1774031400
+        },
+        {
+          "message": "Minor outage affected traffic signals for 5 hours",
+          "severity": "warning",
+          "timestamp": "April 03, 2025"
+        }
+      ],
+      "city": "Stuttgart, Germany",
+      "leadAgency": "Dubai Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Tokyo Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Pilot rollout completed across 1007 households",
+          "severity": "info",
+          "timestamp": "2025-02-02T00:00:00"
+        },
+        {
+          "message": "Program reduced energy consumption by 20% in pilot zones",
+          "severity": "success",
+          "timestamp": "05/24/2025"
+        },
+        {
+          "message": "Minor outage affected traffic signals for 7 hours",
+          "severity": "warning",
+          "timestamp": "November 06, 2026"
+        }
+      ],
+      "city": "Seoul, South Korea",
+      "leadAgency": "Tokyo Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Lagos Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1339 households",
+          "severity": "info",
+          "timestamp": "2025-01-09T00:00:00Z"
+        },
+        {
+          "message": "Program reduced air pollution by 20% in pilot zones",
+          "severity": "success",
+          "timestamp": 1765218600
+        },
+        {
+          "message": "Minor outage affected data collection for 5 hours",
+          "severity": "warning",
+          "timestamp": "06/16/2025"
+        }
+      ],
+      "city": "Singapore",
+      "leadAgency": "Lagos Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Nairobi Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 949 bus stops",
+          "severity": "info",
+          "timestamp": "August 31, 2026"
+        },
+        {
+          "message": "Program reduced air pollution by 28% in pilot zones",
+          "severity": "success",
+          "timestamp": "02/13/2026"
+        },
+        {
+          "message": "Minor outage affected data collection for 6 hours",
+          "severity": "warning",
+          "timestamp": "Sun, 10 May 2026 00:00:00 GMT"
+        }
+      ],
+      "city": "Denver, CO",
+      "leadAgency": "Nairobi Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Manchester Smart Infrastructure Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1952 locations",
+          "severity": "info",
+          "timestamp": "2026-06-04T00:00:00"
+        },
+        {
+          "message": "Program reduced air pollution by 18% in pilot zones",
+          "severity": "success",
+          "timestamp": "October 03, 2025"
+        }
+      ],
+      "city": "Manchester, UK",
+      "leadAgency": "Manchester Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Mumbai Smart Mobility Initiative",
+      "events": [
+        {
+          "message": "AI traffic optimization completed across 1865 locations",
+          "severity": "info",
+          "timestamp": "2026-08-05T00:00:00Z"
+        },
+        {
+          "message": "Program reduced energy consumption by 26% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-12-08T00:00:00"
+        },
+        {
+          "message": "Minor outage affected sensor network for 6 hours",
+          "severity": "warning",
+          "timestamp": "04/15/2026"
+        }
+      ],
+      "city": "Rotterdam, NL",
+      "leadAgency": "Mumbai Smart Infrastructure Office"
+    }
+  },
+  {
+    "payload": {
+      "program": "Mumbai Smart Transit Initiative",
+      "events": [
+        {
+          "message": "Sensor deployment completed across 1398 locations",
+          "severity": "info",
+          "timestamp": "2025-07-25T00:00:00Z"
+        },
+        {
+          "message": "Program reduced water usage by 14% in pilot zones",
+          "severity": "success",
+          "timestamp": "2025-03-24T00:00:00Z"
+        }
+      ],
+      "city": "Denver, CO",
+      "leadAgency": "Mumbai Smart Infrastructure Office"
+    }
+  }
+]

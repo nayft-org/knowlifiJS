@@ -1,0 +1,802 @@
+[
+  {
+    "agriUpdate": "USA rice exports are projected to hit 98 million tonnes for the 2025/26 season, according to local agriculture ministry, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "USA",
+    "commodity": "Rice",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 98189524,
+    "reportDate": "2025-10-02"
+  },
+  {
+    "agriUpdate": "USA rice exports are projected to hit a record 84 million tonnes for the 2025/26 season, according to local agriculture ministry, as new farming techniques improved efficiency. Prices are expected to remain stable.",
+    "country": "USA",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 84479777,
+    "reportDate": "2025-10-11"
+  },
+  {
+    "agriUpdate": "USA wheat exports are projected to hit 100 million tonnes for the 2025/26 season, according to local agriculture ministry, as drought conditions reduced output. Logistics bottlenecks could delay shipments.",
+    "country": "USA",
+    "commodity": "Wheat",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 100232766,
+    "reportDate": "2026-07-26"
+  },
+  {
+    "agriUpdate": "USA cotton exports are projected to hit a record 46 million tonnes for the 2025/26 season, according to local agriculture ministry, as favorable rainfall boosted yields. Logistics bottlenecks could delay shipments.",
+    "country": "USA",
+    "commodity": "Cotton",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 45878903,
+    "reportDate": "2025-01-21"
+  },
+  {
+    "agriUpdate": "USA coffee exports are projected to hit a record 38 million tonnes for the 2025/26 season, according to the USDA, as favorable rainfall boosted yields. Logistics bottlenecks could delay shipments.",
+    "country": "USA",
+    "commodity": "Coffee",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 38209744,
+    "reportDate": "2025-11-14"
+  },
+  {
+    "agriUpdate": "USA soybeans exports are projected to hit a record 21 million tonnes for the 2026/27 season, according to CONAB, as favorable rainfall boosted yields. Farmers report strong demand from export markets.",
+    "country": "USA",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 21471832,
+    "reportDate": "2025-07-15"
+  },
+  {
+    "agriUpdate": "Vietnam cotton exports are projected to hit a record 22 million tonnes for the 2025/26 season, according to CONAB, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "Vietnam",
+    "commodity": "Cotton",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 22110104,
+    "reportDate": "2026-02-14"
+  },
+  {
+    "agriUpdate": "USA soybeans exports are projected to hit 34 million tonnes for the 2026/27 season, according to the USDA, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "USA",
+    "commodity": "Soybeans",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 34358220,
+    "reportDate": "2026-01-10"
+  },
+  {
+    "agriUpdate": "India wheat exports are projected to hit 73 million tonnes for the 2025/26 season, according to local agriculture ministry, as drought conditions reduced output. Farmers report strong demand from export markets.",
+    "country": "India",
+    "commodity": "Wheat",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 72715406,
+    "reportDate": "2025-10-07"
+  },
+  {
+    "agriUpdate": "USA corn exports are projected to hit 88 million tonnes for the 2026/27 season, according to CONAB, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "USA",
+    "commodity": "Corn",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 87923464,
+    "reportDate": "2025-03-22"
+  },
+  {
+    "agriUpdate": "Argentina rice exports are projected to hit a record 22 million tonnes for the 2026/27 season, according to the USDA, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "Argentina",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 21974128,
+    "reportDate": "2026-06-07"
+  },
+  {
+    "agriUpdate": "Vietnam soybeans exports are projected to hit 104 million tonnes for the 2025/26 season, according to the USDA, as new farming techniques improved efficiency. Prices are expected to remain stable.",
+    "country": "Vietnam",
+    "commodity": "Soybeans",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 104440900,
+    "reportDate": "2025-12-24"
+  },
+  {
+    "agriUpdate": "Australia cotton exports are projected to hit 31 million tonnes for the 2026/27 season, according to local agriculture ministry, as drought conditions reduced output. Logistics bottlenecks could delay shipments.",
+    "country": "Australia",
+    "commodity": "Cotton",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 30959248,
+    "reportDate": "2025-04-23"
+  },
+  {
+    "agriUpdate": "Australia wheat exports are projected to hit 68 million tonnes for the 2026/27 season, according to CONAB, as drought conditions reduced output. Logistics bottlenecks could delay shipments.",
+    "country": "Australia",
+    "commodity": "Wheat",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 67734716,
+    "reportDate": "2026-03-19"
+  },
+  {
+    "agriUpdate": "USA corn exports are projected to hit 70 million tonnes for the 2025/26 season, according to CONAB, as drought conditions reduced output. Logistics bottlenecks could delay shipments.",
+    "country": "USA",
+    "commodity": "Corn",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 70112881,
+    "reportDate": "2026-03-17"
+  },
+  {
+    "agriUpdate": "Australia soybeans exports are projected to hit a record 56 million tonnes for the 2025/26 season, according to local agriculture ministry, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "Australia",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 56098703,
+    "reportDate": "2026-03-19"
+  },
+  {
+    "agriUpdate": "India corn exports are projected to hit a record 19 million tonnes for the 2025/26 season, according to CONAB, as drought conditions reduced output. Logistics bottlenecks could delay shipments.",
+    "country": "India",
+    "commodity": "Corn",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 18639337,
+    "reportDate": "2025-02-12"
+  },
+  {
+    "agriUpdate": "USA wheat exports are projected to hit a record 8 million tonnes for the 2026/27 season, according to local agriculture ministry, as drought conditions reduced output. Farmers report strong demand from export markets.",
+    "country": "USA",
+    "commodity": "Wheat",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 8346401,
+    "reportDate": "2026-09-02"
+  },
+  {
+    "agriUpdate": "Vietnam coffee exports are projected to hit a record 11 million tonnes for the 2025/26 season, according to local agriculture ministry, as drought conditions reduced output. Logistics bottlenecks could delay shipments.",
+    "country": "Vietnam",
+    "commodity": "Coffee",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 11381267,
+    "reportDate": "2026-08-31"
+  },
+  {
+    "agriUpdate": "Brazil soybeans exports are projected to hit a record 7 million tonnes for the 2026/27 season, according to CONAB, as new farming techniques improved efficiency. Logistics bottlenecks could delay shipments.",
+    "country": "Brazil",
+    "commodity": "Soybeans",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 6923206,
+    "reportDate": "2025-08-10"
+  },
+  {
+    "agriUpdate": "USA rice exports are projected to hit 66 million tonnes for the 2025/26 season, according to local agriculture ministry, as new farming techniques improved efficiency. Logistics bottlenecks could delay shipments.",
+    "country": "USA",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 66175079,
+    "reportDate": "2025-10-15"
+  },
+  {
+    "agriUpdate": "Australia coffee exports are projected to hit a record 16 million tonnes for the 2025/26 season, according to local agriculture ministry, as new farming techniques improved efficiency. Logistics bottlenecks could delay shipments.",
+    "country": "Australia",
+    "commodity": "Coffee",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 16378691,
+    "reportDate": "2026-06-05"
+  },
+  {
+    "agriUpdate": "Australia coffee exports are projected to hit 73 million tonnes for the 2025/26 season, according to local agriculture ministry, as new farming techniques improved efficiency. Prices are expected to remain stable.",
+    "country": "Australia",
+    "commodity": "Coffee",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 72894634,
+    "reportDate": "2026-09-03"
+  },
+  {
+    "agriUpdate": "India soybeans exports are projected to hit a record 85 million tonnes for the 2026/27 season, according to CONAB, as drought conditions reduced output. Farmers report strong demand from export markets.",
+    "country": "India",
+    "commodity": "Soybeans",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 85249878,
+    "reportDate": "2026-01-25"
+  },
+  {
+    "agriUpdate": "USA coffee exports are projected to hit a record 71 million tonnes for the 2026/27 season, according to the USDA, as new farming techniques improved efficiency. Prices are expected to remain stable.",
+    "country": "USA",
+    "commodity": "Coffee",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 71330815,
+    "reportDate": "2025-01-02"
+  },
+  {
+    "agriUpdate": "Australia cotton exports are projected to hit a record 75 million tonnes for the 2026/27 season, according to CONAB, as favorable rainfall boosted yields. Farmers report strong demand from export markets.",
+    "country": "Australia",
+    "commodity": "Cotton",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 75353367,
+    "reportDate": "2026-04-15"
+  },
+  {
+    "agriUpdate": "India corn exports are projected to hit a record 57 million tonnes for the 2026/27 season, according to local agriculture ministry, as favorable rainfall boosted yields. Farmers report strong demand from export markets.",
+    "country": "India",
+    "commodity": "Corn",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 57368085,
+    "reportDate": "2026-07-01"
+  },
+  {
+    "agriUpdate": "Brazil corn exports are projected to hit a record 104 million tonnes for the 2026/27 season, according to local agriculture ministry, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "Brazil",
+    "commodity": "Corn",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 104165990,
+    "reportDate": "2025-04-16"
+  },
+  {
+    "agriUpdate": "India cotton exports are projected to hit 48 million tonnes for the 2025/26 season, according to CONAB, as drought conditions reduced output. Logistics bottlenecks could delay shipments.",
+    "country": "India",
+    "commodity": "Cotton",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 47530527,
+    "reportDate": "2026-02-01"
+  },
+  {
+    "agriUpdate": "India coffee exports are projected to hit a record 77 million tonnes for the 2026/27 season, according to CONAB, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "India",
+    "commodity": "Coffee",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 76738883,
+    "reportDate": "2026-04-06"
+  },
+  {
+    "agriUpdate": "Brazil wheat exports are projected to hit a record 76 million tonnes for the 2026/27 season, according to the USDA, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "Brazil",
+    "commodity": "Wheat",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 76321208,
+    "reportDate": "2025-12-29"
+  },
+  {
+    "agriUpdate": "Brazil coffee exports are projected to hit 48 million tonnes for the 2026/27 season, according to CONAB, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "Brazil",
+    "commodity": "Coffee",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 48123077,
+    "reportDate": "2025-04-02"
+  },
+  {
+    "agriUpdate": "Brazil rice exports are projected to hit 85 million tonnes for the 2025/26 season, according to local agriculture ministry, as favorable rainfall boosted yields. Logistics bottlenecks could delay shipments.",
+    "country": "Brazil",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 84995709,
+    "reportDate": "2025-05-18"
+  },
+  {
+    "agriUpdate": "Argentina wheat exports are projected to hit a record 47 million tonnes for the 2025/26 season, according to the USDA, as drought conditions reduced output. Farmers report strong demand from export markets.",
+    "country": "Argentina",
+    "commodity": "Wheat",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 47452909,
+    "reportDate": "2026-05-09"
+  },
+  {
+    "agriUpdate": "Brazil corn exports are projected to hit a record 92 million tonnes for the 2026/27 season, according to CONAB, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "Brazil",
+    "commodity": "Corn",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 91866325,
+    "reportDate": "2025-04-21"
+  },
+  {
+    "agriUpdate": "USA rice exports are projected to hit a record 57 million tonnes for the 2026/27 season, according to local agriculture ministry, as drought conditions reduced output. Farmers report strong demand from export markets.",
+    "country": "USA",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 56792084,
+    "reportDate": "2025-01-13"
+  },
+  {
+    "agriUpdate": "USA soybeans exports are projected to hit 36 million tonnes for the 2025/26 season, according to CONAB, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "USA",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 36248418,
+    "reportDate": "2025-01-25"
+  },
+  {
+    "agriUpdate": "Brazil cotton exports are projected to hit a record 47 million tonnes for the 2025/26 season, according to local agriculture ministry, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "Brazil",
+    "commodity": "Cotton",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 46916088,
+    "reportDate": "2026-11-13"
+  },
+  {
+    "agriUpdate": "Argentina rice exports are projected to hit 75 million tonnes for the 2026/27 season, according to CONAB, as new farming techniques improved efficiency. Prices are expected to remain stable.",
+    "country": "Argentina",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 74895111,
+    "reportDate": "2026-06-17"
+  },
+  {
+    "agriUpdate": "Vietnam rice exports are projected to hit a record 19 million tonnes for the 2025/26 season, according to CONAB, as favorable rainfall boosted yields. Logistics bottlenecks could delay shipments.",
+    "country": "Vietnam",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 19133435,
+    "reportDate": "2025-10-16"
+  },
+  {
+    "agriUpdate": "Argentina corn exports are projected to hit 30 million tonnes for the 2025/26 season, according to the USDA, as favorable rainfall boosted yields. Farmers report strong demand from export markets.",
+    "country": "Argentina",
+    "commodity": "Corn",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 30495553,
+    "reportDate": "2025-10-26"
+  },
+  {
+    "agriUpdate": "India corn exports are projected to hit 22 million tonnes for the 2025/26 season, according to the USDA, as drought conditions reduced output. Farmers report strong demand from export markets.",
+    "country": "India",
+    "commodity": "Corn",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 22124324,
+    "reportDate": "2025-04-19"
+  },
+  {
+    "agriUpdate": "Argentina coffee exports are projected to hit 77 million tonnes for the 2026/27 season, according to CONAB, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "Argentina",
+    "commodity": "Coffee",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 77020055,
+    "reportDate": "2025-06-06"
+  },
+  {
+    "agriUpdate": "Argentina rice exports are projected to hit 68 million tonnes for the 2026/27 season, according to the USDA, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "Argentina",
+    "commodity": "Rice",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 67643230,
+    "reportDate": "2025-06-10"
+  },
+  {
+    "agriUpdate": "India corn exports are projected to hit a record 22 million tonnes for the 2026/27 season, according to local agriculture ministry, as drought conditions reduced output. Logistics bottlenecks could delay shipments.",
+    "country": "India",
+    "commodity": "Corn",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 21830979,
+    "reportDate": "2025-06-19"
+  },
+  {
+    "agriUpdate": "USA corn exports are projected to hit a record 6 million tonnes for the 2026/27 season, according to the USDA, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "USA",
+    "commodity": "Corn",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 6013701,
+    "reportDate": "2026-04-08"
+  },
+  {
+    "agriUpdate": "USA soybeans exports are projected to hit a record 49 million tonnes for the 2026/27 season, according to local agriculture ministry, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "USA",
+    "commodity": "Soybeans",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 49241304,
+    "reportDate": "2025-09-26"
+  },
+  {
+    "agriUpdate": "Argentina soybeans exports are projected to hit a record 85 million tonnes for the 2025/26 season, according to CONAB, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "Argentina",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 85427432,
+    "reportDate": "2026-03-18"
+  },
+  {
+    "agriUpdate": "Australia soybeans exports are projected to hit 74 million tonnes for the 2025/26 season, according to the USDA, as new farming techniques improved efficiency. Logistics bottlenecks could delay shipments.",
+    "country": "Australia",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 73781571,
+    "reportDate": "2026-06-24"
+  },
+  {
+    "agriUpdate": "India rice exports are projected to hit a record 105 million tonnes for the 2025/26 season, according to local agriculture ministry, as new farming techniques improved efficiency. Prices are expected to remain stable.",
+    "country": "India",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 104525370,
+    "reportDate": "2026-03-03"
+  },
+  {
+    "agriUpdate": "India soybeans exports are projected to hit a record 20 million tonnes for the 2026/27 season, according to local agriculture ministry, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "India",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 19862297,
+    "reportDate": "2025-06-09"
+  },
+  {
+    "agriUpdate": "USA soybeans exports are projected to hit 22 million tonnes for the 2026/27 season, according to local agriculture ministry, as new farming techniques improved efficiency. Logistics bottlenecks could delay shipments.",
+    "country": "USA",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 22484322,
+    "reportDate": "2026-07-04"
+  },
+  {
+    "agriUpdate": "Vietnam rice exports are projected to hit 27 million tonnes for the 2025/26 season, according to CONAB, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "Vietnam",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 26688312,
+    "reportDate": "2025-11-04"
+  },
+  {
+    "agriUpdate": "Brazil wheat exports are projected to hit 31 million tonnes for the 2025/26 season, according to local agriculture ministry, as favorable rainfall boosted yields. Farmers report strong demand from export markets.",
+    "country": "Brazil",
+    "commodity": "Wheat",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 31382029,
+    "reportDate": "2026-01-25"
+  },
+  {
+    "agriUpdate": "Vietnam cotton exports are projected to hit 86 million tonnes for the 2025/26 season, according to CONAB, as favorable rainfall boosted yields. Farmers report strong demand from export markets.",
+    "country": "Vietnam",
+    "commodity": "Cotton",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 85731443,
+    "reportDate": "2026-11-17"
+  },
+  {
+    "agriUpdate": "Vietnam rice exports are projected to hit a record 2 million tonnes for the 2025/26 season, according to CONAB, as drought conditions reduced output. Logistics bottlenecks could delay shipments.",
+    "country": "Vietnam",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 1859143,
+    "reportDate": "2025-04-15"
+  },
+  {
+    "agriUpdate": "Argentina rice exports are projected to hit 18 million tonnes for the 2026/27 season, according to local agriculture ministry, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "Argentina",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 17803334,
+    "reportDate": "2025-11-08"
+  },
+  {
+    "agriUpdate": "Vietnam cotton exports are projected to hit 56 million tonnes for the 2025/26 season, according to CONAB, as favorable rainfall boosted yields. Logistics bottlenecks could delay shipments.",
+    "country": "Vietnam",
+    "commodity": "Cotton",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 55922827,
+    "reportDate": "2025-09-26"
+  },
+  {
+    "agriUpdate": "India soybeans exports are projected to hit a record 14 million tonnes for the 2025/26 season, according to local agriculture ministry, as favorable rainfall boosted yields. Logistics bottlenecks could delay shipments.",
+    "country": "India",
+    "commodity": "Soybeans",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 13513974,
+    "reportDate": "2025-11-16"
+  },
+  {
+    "agriUpdate": "India soybeans exports are projected to hit 13 million tonnes for the 2025/26 season, according to the USDA, as drought conditions reduced output. Farmers report strong demand from export markets.",
+    "country": "India",
+    "commodity": "Soybeans",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 12532504,
+    "reportDate": "2026-04-01"
+  },
+  {
+    "agriUpdate": "Australia rice exports are projected to hit a record 1 million tonnes for the 2026/27 season, according to the USDA, as new farming techniques improved efficiency. Prices are expected to remain stable.",
+    "country": "Australia",
+    "commodity": "Rice",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 1298829,
+    "reportDate": "2025-01-02"
+  },
+  {
+    "agriUpdate": "Australia rice exports are projected to hit 38 million tonnes for the 2026/27 season, according to CONAB, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "Australia",
+    "commodity": "Rice",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 37895175,
+    "reportDate": "2026-06-24"
+  },
+  {
+    "agriUpdate": "Brazil corn exports are projected to hit a record 4 million tonnes for the 2026/27 season, according to CONAB, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "Brazil",
+    "commodity": "Corn",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 3923389,
+    "reportDate": "2026-05-01"
+  },
+  {
+    "agriUpdate": "USA corn exports are projected to hit a record 62 million tonnes for the 2026/27 season, according to local agriculture ministry, as drought conditions reduced output. Logistics bottlenecks could delay shipments.",
+    "country": "USA",
+    "commodity": "Corn",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 62434761,
+    "reportDate": "2025-10-02"
+  },
+  {
+    "agriUpdate": "USA soybeans exports are projected to hit 30 million tonnes for the 2026/27 season, according to CONAB, as drought conditions reduced output. Farmers report strong demand from export markets.",
+    "country": "USA",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 29829237,
+    "reportDate": "2025-01-04"
+  },
+  {
+    "agriUpdate": "USA rice exports are projected to hit 34 million tonnes for the 2025/26 season, according to CONAB, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "USA",
+    "commodity": "Rice",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 34142680,
+    "reportDate": "2025-04-02"
+  },
+  {
+    "agriUpdate": "Australia corn exports are projected to hit 55 million tonnes for the 2025/26 season, according to the USDA, as drought conditions reduced output. Logistics bottlenecks could delay shipments.",
+    "country": "Australia",
+    "commodity": "Corn",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 55293820,
+    "reportDate": "2025-06-21"
+  },
+  {
+    "agriUpdate": "Vietnam coffee exports are projected to hit a record 48 million tonnes for the 2025/26 season, according to local agriculture ministry, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "Vietnam",
+    "commodity": "Coffee",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 48055782,
+    "reportDate": "2025-12-23"
+  },
+  {
+    "agriUpdate": "Vietnam coffee exports are projected to hit a record 33 million tonnes for the 2025/26 season, according to the USDA, as favorable rainfall boosted yields. Farmers report strong demand from export markets.",
+    "country": "Vietnam",
+    "commodity": "Coffee",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 33404976,
+    "reportDate": "2026-10-22"
+  },
+  {
+    "agriUpdate": "India wheat exports are projected to hit 56 million tonnes for the 2025/26 season, according to CONAB, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "India",
+    "commodity": "Wheat",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 55627111,
+    "reportDate": "2026-02-02"
+  },
+  {
+    "agriUpdate": "Brazil wheat exports are projected to hit a record 9 million tonnes for the 2026/27 season, according to local agriculture ministry, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "Brazil",
+    "commodity": "Wheat",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 9245376,
+    "reportDate": "2026-07-29"
+  },
+  {
+    "agriUpdate": "Australia coffee exports are projected to hit 86 million tonnes for the 2026/27 season, according to local agriculture ministry, as drought conditions reduced output. Farmers report strong demand from export markets.",
+    "country": "Australia",
+    "commodity": "Coffee",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 86382564,
+    "reportDate": "2026-04-24"
+  },
+  {
+    "agriUpdate": "Australia soybeans exports are projected to hit a record 34 million tonnes for the 2025/26 season, according to the USDA, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "Australia",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 34078814,
+    "reportDate": "2025-01-05"
+  },
+  {
+    "agriUpdate": "Vietnam soybeans exports are projected to hit 66 million tonnes for the 2025/26 season, according to local agriculture ministry, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "Vietnam",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 66268280,
+    "reportDate": "2026-09-02"
+  },
+  {
+    "agriUpdate": "USA corn exports are projected to hit a record 6 million tonnes for the 2025/26 season, according to the USDA, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "USA",
+    "commodity": "Corn",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 5962333,
+    "reportDate": "2026-08-11"
+  },
+  {
+    "agriUpdate": "Vietnam cotton exports are projected to hit 8 million tonnes for the 2026/27 season, according to local agriculture ministry, as favorable rainfall boosted yields. Logistics bottlenecks could delay shipments.",
+    "country": "Vietnam",
+    "commodity": "Cotton",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 7988827,
+    "reportDate": "2025-10-02"
+  },
+  {
+    "agriUpdate": "India wheat exports are projected to hit 13 million tonnes for the 2026/27 season, according to CONAB, as new farming techniques improved efficiency. Prices are expected to remain stable.",
+    "country": "India",
+    "commodity": "Wheat",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 12560307,
+    "reportDate": "2025-10-14"
+  },
+  {
+    "agriUpdate": "USA corn exports are projected to hit 32 million tonnes for the 2026/27 season, according to local agriculture ministry, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "USA",
+    "commodity": "Corn",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 32312125,
+    "reportDate": "2026-12-20"
+  },
+  {
+    "agriUpdate": "India wheat exports are projected to hit a record 23 million tonnes for the 2025/26 season, according to CONAB, as new farming techniques improved efficiency. Logistics bottlenecks could delay shipments.",
+    "country": "India",
+    "commodity": "Wheat",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 22710870,
+    "reportDate": "2025-08-28"
+  },
+  {
+    "agriUpdate": "USA wheat exports are projected to hit 1 million tonnes for the 2025/26 season, according to CONAB, as new farming techniques improved efficiency. Farmers report strong demand from export markets.",
+    "country": "USA",
+    "commodity": "Wheat",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 1169422,
+    "reportDate": "2026-01-29"
+  },
+  {
+    "agriUpdate": "Vietnam cotton exports are projected to hit a record 48 million tonnes for the 2026/27 season, according to local agriculture ministry, as favorable rainfall boosted yields. Farmers report strong demand from export markets.",
+    "country": "Vietnam",
+    "commodity": "Cotton",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 47705573,
+    "reportDate": "2026-10-26"
+  },
+  {
+    "agriUpdate": "USA coffee exports are projected to hit 15 million tonnes for the 2025/26 season, according to local agriculture ministry, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "USA",
+    "commodity": "Coffee",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 14927190,
+    "reportDate": "2025-10-07"
+  },
+  {
+    "agriUpdate": "Vietnam rice exports are projected to hit 97 million tonnes for the 2025/26 season, according to local agriculture ministry, as new farming techniques improved efficiency. Prices are expected to remain stable.",
+    "country": "Vietnam",
+    "commodity": "Rice",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 97322283,
+    "reportDate": "2025-12-04"
+  },
+  {
+    "agriUpdate": "USA cotton exports are projected to hit a record 84 million tonnes for the 2026/27 season, according to local agriculture ministry, as drought conditions reduced output. Farmers report strong demand from export markets.",
+    "country": "USA",
+    "commodity": "Cotton",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 84447742,
+    "reportDate": "2026-11-11"
+  },
+  {
+    "agriUpdate": "India soybeans exports are projected to hit a record 95 million tonnes for the 2025/26 season, according to CONAB, as new farming techniques improved efficiency. Logistics bottlenecks could delay shipments.",
+    "country": "India",
+    "commodity": "Soybeans",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 95126272,
+    "reportDate": "2026-05-09"
+  },
+  {
+    "agriUpdate": "Vietnam rice exports are projected to hit 60 million tonnes for the 2026/27 season, according to the USDA, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "Vietnam",
+    "commodity": "Rice",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 60098537,
+    "reportDate": "2026-05-05"
+  },
+  {
+    "agriUpdate": "India corn exports are projected to hit 63 million tonnes for the 2025/26 season, according to local agriculture ministry, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "India",
+    "commodity": "Corn",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 63076710,
+    "reportDate": "2025-12-14"
+  },
+  {
+    "agriUpdate": "Vietnam soybeans exports are projected to hit 95 million tonnes for the 2025/26 season, according to CONAB, as drought conditions reduced output. Prices are expected to remain stable.",
+    "country": "Vietnam",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 94614981,
+    "reportDate": "2026-02-15"
+  },
+  {
+    "agriUpdate": "Argentina corn exports are projected to hit 73 million tonnes for the 2026/27 season, according to the USDA, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "Argentina",
+    "commodity": "Corn",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 72821888,
+    "reportDate": "2026-01-05"
+  },
+  {
+    "agriUpdate": "Brazil coffee exports are projected to hit 32 million tonnes for the 2025/26 season, according to CONAB, as new farming techniques improved efficiency. Logistics bottlenecks could delay shipments.",
+    "country": "Brazil",
+    "commodity": "Coffee",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 31974297,
+    "reportDate": "2026-12-14"
+  },
+  {
+    "agriUpdate": "Australia soybeans exports are projected to hit 74 million tonnes for the 2026/27 season, according to local agriculture ministry, as new farming techniques improved efficiency. Logistics bottlenecks could delay shipments.",
+    "country": "Australia",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 73612653,
+    "reportDate": "2025-11-26"
+  },
+  {
+    "agriUpdate": "Argentina corn exports are projected to hit a record 88 million tonnes for the 2025/26 season, according to local agriculture ministry, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "Argentina",
+    "commodity": "Corn",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 88033089,
+    "reportDate": "2025-01-08"
+  },
+  {
+    "agriUpdate": "Australia soybeans exports are projected to hit 12 million tonnes for the 2025/26 season, according to local agriculture ministry, as new farming techniques improved efficiency. Logistics bottlenecks could delay shipments.",
+    "country": "Australia",
+    "commodity": "Soybeans",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 11764846,
+    "reportDate": "2025-12-01"
+  },
+  {
+    "agriUpdate": "Brazil coffee exports are projected to hit a record 57 million tonnes for the 2026/27 season, according to the USDA, as new farming techniques improved efficiency. Prices are expected to remain stable.",
+    "country": "Brazil",
+    "commodity": "Coffee",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 56737690,
+    "reportDate": "2026-10-01"
+  },
+  {
+    "agriUpdate": "Argentina cotton exports are projected to hit a record 12 million tonnes for the 2025/26 season, according to the USDA, as favorable rainfall boosted yields. Logistics bottlenecks could delay shipments.",
+    "country": "Argentina",
+    "commodity": "Cotton",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 11992522,
+    "reportDate": "2026-11-02"
+  },
+  {
+    "agriUpdate": "Argentina corn exports are projected to hit 42 million tonnes for the 2026/27 season, according to local agriculture ministry, as new farming techniques improved efficiency. Logistics bottlenecks could delay shipments.",
+    "country": "Argentina",
+    "commodity": "Corn",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 41661973,
+    "reportDate": "2026-05-05"
+  },
+  {
+    "agriUpdate": "USA corn exports are projected to hit 91 million tonnes for the 2025/26 season, according to the USDA, as drought conditions reduced output. Farmers report strong demand from export markets.",
+    "country": "USA",
+    "commodity": "Corn",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 91443124,
+    "reportDate": "2026-06-26"
+  },
+  {
+    "agriUpdate": "Vietnam soybeans exports are projected to hit 92 million tonnes for the 2026/27 season, according to local agriculture ministry, as favorable rainfall boosted yields. Farmers report strong demand from export markets.",
+    "country": "Vietnam",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 91767292,
+    "reportDate": "2026-01-07"
+  },
+  {
+    "agriUpdate": "Australia wheat exports are projected to hit a record 57 million tonnes for the 2025/26 season, according to the USDA, as favorable rainfall boosted yields. Farmers report strong demand from export markets.",
+    "country": "Australia",
+    "commodity": "Wheat",
+    "season": "2025/26",
+    "projectedVolumeTonnes": 57236011,
+    "reportDate": "2025-05-24"
+  },
+  {
+    "agriUpdate": "Vietnam soybeans exports are projected to hit 30 million tonnes for the 2026/27 season, according to CONAB, as favorable rainfall boosted yields. Prices are expected to remain stable.",
+    "country": "Vietnam",
+    "commodity": "Soybeans",
+    "season": "2026/27",
+    "projectedVolumeTonnes": 29631712,
+    "reportDate": "2025-03-06"
+  }
+]

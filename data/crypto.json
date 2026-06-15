@@ -1,0 +1,1211 @@
+[
+  {
+    "headline": "ETH Stabilizes as network upgrade unfolds",
+    "body": "ETH saw significant market activity today following a network upgrade event. Analysts at Pinnacle Mutual noted the price moved 15% within 9 hours, with trading volume reaching $1779M across major exchanges.",
+    "createdAt": "Tue, 24 Nov 2026 00:00:00 GMT",
+    "asset": "ETH",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-671858",
+    "source": "CoinDesk",
+    "priceChangePercent": -3,
+    "metadata": {
+      "volumeUSD": 1039042955,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "MATIC Drops as etf approval unfolds",
+    "body": "MATIC saw significant market activity today following a etf approval event. Analysts at Falcon Robotics noted the price moved 38% within 18 hours, with trading volume reaching $206M across major exchanges.",
+    "createdAt": "Fri, 13 Jun 2025 00:00:00 GMT",
+    "asset": "MATIC",
+    "eventType": "etf_approval",
+    "id": "CRYPTO-543143",
+    "source": "The Block",
+    "priceChangePercent": -10,
+    "metadata": {
+      "volumeUSD": 7674149614,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "ETH Stabilizes as hack unfolds",
+    "body": "ETH saw significant market activity today following a hack event. Analysts at Vantix Corp noted the price moved 17% within 3 hours, with trading volume reaching $7627M across major exchanges.",
+    "createdAt": "2026-07-04T00:00:00",
+    "asset": "ETH",
+    "eventType": "hack",
+    "id": "CRYPTO-496922",
+    "source": "CoinDesk"
+  },
+  {
+    "headline": "ETH Surges as exchange listing unfolds",
+    "body": "ETH saw significant market activity today following a exchange listing event. Analysts at Marlow & Co. noted the price moved 18% within 30 hours, with trading volume reaching $6077M across major exchanges.",
+    "createdAt": 1750012200,
+    "asset": "ETH",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-472528",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -5,
+    "metadata": {
+      "volumeUSD": 3231575764,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "ADA Stabilizes as exchange listing unfolds",
+    "body": "ADA saw significant market activity today following a exchange listing event. Analysts at TechGiant Corp noted the price moved 4% within 15 hours, with trading volume reaching $625M across major exchanges.",
+    "createdAt": "11/20/2025",
+    "asset": "ADA",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-380746",
+    "source": "CoinDesk",
+    "metadata": {
+      "volumeUSD": 1451531223,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "LINK Stabilizes as price crash unfolds",
+    "body": "LINK saw significant market activity today following a price crash event. Analysts at Helios Energy noted the price moved 16% within 48 hours, with trading volume reaching $8930M across major exchanges.",
+    "createdAt": "Sat, 27 Sep 2025 00:00:00 GMT",
+    "asset": "LINK",
+    "eventType": "price_crash",
+    "id": "CRYPTO-712982",
+    "source": "Decrypt",
+    "priceChangePercent": -24,
+    "metadata": {
+      "volumeUSD": 4384391408,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "BTC Drops as price surge unfolds",
+    "body": "BTC saw significant market activity today following a price surge event. Analysts at Meridian Financial noted the price moved 11% within 44 hours, with trading volume reaching $7016M across major exchanges.",
+    "createdAt": "2026-09-03T00:00:00",
+    "asset": "BTC",
+    "eventType": "price_surge",
+    "id": "CRYPTO-503457",
+    "source": "Decrypt",
+    "priceChangePercent": -34
+  },
+  {
+    "headline": "MATIC Stabilizes as regulatory action unfolds",
+    "body": "MATIC saw significant market activity today following a regulatory action event. Analysts at Quantix Systems noted the price moved 19% within 28 hours, with trading volume reaching $2691M across major exchanges.",
+    "createdAt": "2026-04-10T00:00:00",
+    "asset": "MATIC",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-857168",
+    "source": "The Block",
+    "metadata": {
+      "volumeUSD": 2715507143,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "SOL Stabilizes as network upgrade unfolds",
+    "body": "SOL saw significant market activity today following a network upgrade event. Analysts at Crestview Properties noted the price moved 2% within 8 hours, with trading volume reaching $6047M across major exchanges.",
+    "createdAt": "2025-11-11T00:00:00Z",
+    "asset": "SOL",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-160738",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 6,
+    "metadata": {
+      "volumeUSD": 3604793184,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "LINK Stabilizes as price crash unfolds",
+    "body": "LINK saw significant market activity today following a price crash event. Analysts at Northgate Retail noted the price moved 39% within 28 hours, with trading volume reaching $3570M across major exchanges.",
+    "createdAt": "Tue, 07 Jul 2026 00:00:00 GMT",
+    "asset": "LINK",
+    "eventType": "price_crash",
+    "id": "CRYPTO-823378",
+    "source": "CoinTelegraph"
+  },
+  {
+    "headline": "LINK Drops as price surge unfolds",
+    "body": "LINK saw significant market activity today following a price surge event. Analysts at Pinnacle Mutual noted the price moved 5% within 22 hours, with trading volume reaching $444M across major exchanges.",
+    "createdAt": "August 26, 2026",
+    "asset": "LINK",
+    "eventType": "price_surge",
+    "id": "CRYPTO-341292",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 5
+  },
+  {
+    "headline": "DOGE Drops as price surge unfolds",
+    "body": "DOGE saw significant market activity today following a price surge event. Analysts at Aurora Biotech noted the price moved 32% within 14 hours, with trading volume reaching $8934M across major exchanges.",
+    "createdAt": "Fri, 16 May 2025 00:00:00 GMT",
+    "asset": "DOGE",
+    "eventType": "price_surge",
+    "id": "CRYPTO-698782",
+    "source": "Decrypt",
+    "priceChangePercent": 31
+  },
+  {
+    "headline": "DOGE Rallies as etf approval unfolds",
+    "body": "DOGE saw significant market activity today following a etf approval event. Analysts at Falcon Robotics noted the price moved 4% within 44 hours, with trading volume reaching $1712M across major exchanges.",
+    "createdAt": "03/04/2025",
+    "asset": "DOGE",
+    "eventType": "etf_approval",
+    "id": "CRYPTO-863587",
+    "source": "The Block",
+    "priceChangePercent": 16,
+    "metadata": {
+      "volumeUSD": 6698297060,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "ADA Drops as partnership unfolds",
+    "body": "ADA saw significant market activity today following a partnership event. Analysts at Brandt Automotive AG noted the price moved 5% within 29 hours, with trading volume reaching $1704M across major exchanges.",
+    "createdAt": "Fri, 21 Feb 2025 00:00:00 GMT",
+    "asset": "ADA",
+    "eventType": "partnership",
+    "id": "CRYPTO-666847",
+    "source": "CoinDesk",
+    "priceChangePercent": 16
+  },
+  {
+    "headline": "BTC Rallies as price crash unfolds",
+    "body": "BTC saw significant market activity today following a price crash event. Analysts at Nexora Inc. noted the price moved 25% within 17 hours, with trading volume reaching $7554M across major exchanges.",
+    "createdAt": "10/20/2025",
+    "asset": "BTC",
+    "eventType": "price_crash",
+    "id": "CRYPTO-830429",
+    "source": "Decrypt",
+    "priceChangePercent": 13
+  },
+  {
+    "headline": "BTC Rallies as network upgrade unfolds",
+    "body": "BTC saw significant market activity today following a network upgrade event. Analysts at Northgate Retail noted the price moved 34% within 11 hours, with trading volume reaching $1031M across major exchanges.",
+    "createdAt": "2026-06-05T00:00:00",
+    "asset": "BTC",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-992697",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 39,
+    "metadata": {
+      "volumeUSD": 3801485292,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "DOT Surges as exchange listing unfolds",
+    "body": "DOT saw significant market activity today following a exchange listing event. Analysts at Vantix Corp noted the price moved 6% within 27 hours, with trading volume reaching $8665M across major exchanges.",
+    "createdAt": 1763577000,
+    "asset": "DOT",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-314181",
+    "source": "The Block",
+    "priceChangePercent": 17
+  },
+  {
+    "headline": "ETH Rallies as network upgrade unfolds",
+    "body": "ETH saw significant market activity today following a network upgrade event. Analysts at Vantix Corp noted the price moved 37% within 7 hours, with trading volume reaching $1300M across major exchanges.",
+    "createdAt": "2026-07-05T00:00:00Z",
+    "asset": "ETH",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-630458",
+    "source": "The Block",
+    "metadata": {
+      "volumeUSD": 3876436931,
+      "exchange": "Kraken"
+    }
+  },
+  {
+    "headline": "LINK Surges as regulatory action unfolds",
+    "body": "LINK saw significant market activity today following a regulatory action event. Analysts at GlobalBank noted the price moved 36% within 20 hours, with trading volume reaching $1797M across major exchanges.",
+    "createdAt": 1747506600,
+    "asset": "LINK",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-221035",
+    "source": "CoinDesk",
+    "priceChangePercent": 18,
+    "metadata": {
+      "volumeUSD": 1572659626,
+      "exchange": "Kraken"
+    }
+  },
+  {
+    "headline": "ADA Surges as network upgrade unfolds",
+    "body": "ADA saw significant market activity today following a network upgrade event. Analysts at Meridian Financial noted the price moved 28% within 18 hours, with trading volume reaching $822M across major exchanges.",
+    "createdAt": 1735929000,
+    "asset": "ADA",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-908577",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -11
+  },
+  {
+    "headline": "SOL Stabilizes as network upgrade unfolds",
+    "body": "SOL saw significant market activity today following a network upgrade event. Analysts at Lumina Pharma noted the price moved 36% within 10 hours, with trading volume reaching $7141M across major exchanges.",
+    "createdAt": "2025-05-11T00:00:00",
+    "asset": "SOL",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-423232",
+    "source": "The Block",
+    "priceChangePercent": 23
+  },
+  {
+    "headline": "SOL Drops as exchange listing unfolds",
+    "body": "SOL saw significant market activity today following a exchange listing event. Analysts at Helios Grid noted the price moved 12% within 27 hours, with trading volume reaching $506M across major exchanges.",
+    "createdAt": "Thu, 03 Jul 2025 00:00:00 GMT",
+    "asset": "SOL",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-448321",
+    "source": "Decrypt",
+    "priceChangePercent": 18
+  },
+  {
+    "headline": "LINK Drops as exchange listing unfolds",
+    "body": "LINK saw significant market activity today following a exchange listing event. Analysts at TechGiant Corp noted the price moved 30% within 23 hours, with trading volume reaching $5100M across major exchanges.",
+    "createdAt": "2025-08-22T00:00:00Z",
+    "asset": "LINK",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-124813",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -22
+  },
+  {
+    "headline": "AVAX Surges as hack unfolds",
+    "body": "AVAX saw significant market activity today following a hack event. Analysts at Quantix Systems noted the price moved 17% within 12 hours, with trading volume reaching $4449M across major exchanges.",
+    "createdAt": "2025-02-09T00:00:00",
+    "asset": "AVAX",
+    "eventType": "hack",
+    "id": "CRYPTO-725550",
+    "source": "Decrypt",
+    "priceChangePercent": -21,
+    "metadata": {
+      "volumeUSD": 4891662169,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "AVAX Drops as network upgrade unfolds",
+    "body": "AVAX saw significant market activity today following a network upgrade event. Analysts at Solace Health noted the price moved 28% within 5 hours, with trading volume reaching $5509M across major exchanges.",
+    "createdAt": 1790793000,
+    "asset": "AVAX",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-795612",
+    "source": "CoinDesk",
+    "priceChangePercent": -33
+  },
+  {
+    "headline": "MATIC Drops as price crash unfolds",
+    "body": "MATIC saw significant market activity today following a price crash event. Analysts at Tidewater Shipping noted the price moved 25% within 44 hours, with trading volume reaching $2951M across major exchanges.",
+    "createdAt": "September 23, 2026",
+    "asset": "MATIC",
+    "eventType": "price_crash",
+    "id": "CRYPTO-415568",
+    "source": "Decrypt",
+    "priceChangePercent": 20,
+    "metadata": {
+      "volumeUSD": 7206906538,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "XRP Drops as partnership unfolds",
+    "body": "XRP saw significant market activity today following a partnership event. Analysts at GlobalBank noted the price moved 6% within 19 hours, with trading volume reaching $8545M across major exchanges.",
+    "createdAt": "Wed, 11 Nov 2026 00:00:00 GMT",
+    "asset": "XRP",
+    "eventType": "partnership",
+    "id": "CRYPTO-749342",
+    "source": "The Block",
+    "priceChangePercent": 16,
+    "metadata": {
+      "volumeUSD": 955256552,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "LINK Rallies as price surge unfolds",
+    "body": "LINK saw significant market activity today following a price surge event. Analysts at Tidewater Shipping noted the price moved 37% within 13 hours, with trading volume reaching $6391M across major exchanges.",
+    "createdAt": "05/22/2026",
+    "asset": "LINK",
+    "eventType": "price_surge",
+    "id": "CRYPTO-355836",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 7,
+    "metadata": {
+      "volumeUSD": 1039915527,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "XRP Rallies as price surge unfolds",
+    "body": "XRP saw significant market activity today following a price surge event. Analysts at Helios Energy noted the price moved 30% within 43 hours, with trading volume reaching $8802M across major exchanges.",
+    "createdAt": "July 27, 2026",
+    "asset": "XRP",
+    "eventType": "price_surge",
+    "id": "CRYPTO-432711",
+    "source": "Decrypt",
+    "priceChangePercent": -36,
+    "metadata": {
+      "volumeUSD": 8095059760,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "XRP Rallies as regulatory action unfolds",
+    "body": "XRP saw significant market activity today following a regulatory action event. Analysts at Meridian Financial noted the price moved 16% within 18 hours, with trading volume reaching $7306M across major exchanges.",
+    "createdAt": "Fri, 21 Mar 2025 00:00:00 GMT",
+    "asset": "XRP",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-399607",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -22,
+    "metadata": {
+      "volumeUSD": 2419936135,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "AVAX Drops as price crash unfolds",
+    "body": "AVAX saw significant market activity today following a price crash event. Analysts at Brightline Corp noted the price moved 27% within 27 hours, with trading volume reaching $5521M across major exchanges.",
+    "createdAt": "07/10/2026",
+    "asset": "AVAX",
+    "eventType": "price_crash",
+    "id": "CRYPTO-535970",
+    "source": "CoinDesk",
+    "priceChangePercent": 27,
+    "metadata": {
+      "volumeUSD": 6867538527,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "DOGE Rallies as regulatory action unfolds",
+    "body": "DOGE saw significant market activity today following a regulatory action event. Analysts at Brandt Automotive AG noted the price moved 27% within 35 hours, with trading volume reaching $3713M across major exchanges.",
+    "createdAt": "2026-05-15T00:00:00Z",
+    "asset": "DOGE",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-386193",
+    "source": "Decrypt",
+    "priceChangePercent": -2
+  },
+  {
+    "headline": "SOL Rallies as network upgrade unfolds",
+    "body": "SOL saw significant market activity today following a network upgrade event. Analysts at Lumina Pharma noted the price moved 37% within 43 hours, with trading volume reaching $544M across major exchanges.",
+    "createdAt": "Thu, 27 Mar 2025 00:00:00 GMT",
+    "asset": "SOL",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-549433",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -12,
+    "metadata": {
+      "volumeUSD": 6023206003,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "DOGE Stabilizes as etf approval unfolds",
+    "body": "DOGE saw significant market activity today following a etf approval event. Analysts at NeuroLeap noted the price moved 27% within 17 hours, with trading volume reaching $1441M across major exchanges.",
+    "createdAt": "2026-04-27T00:00:00",
+    "asset": "DOGE",
+    "eventType": "etf_approval",
+    "id": "CRYPTO-885408",
+    "source": "CoinDesk",
+    "priceChangePercent": -15
+  },
+  {
+    "headline": "XRP Drops as network upgrade unfolds",
+    "body": "XRP saw significant market activity today following a network upgrade event. Analysts at Pinnacle Mutual noted the price moved 9% within 31 hours, with trading volume reaching $1974M across major exchanges.",
+    "createdAt": "2026-08-01T00:00:00Z",
+    "asset": "XRP",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-587623",
+    "source": "The Block",
+    "priceChangePercent": -11
+  },
+  {
+    "headline": "ETH Stabilizes as network upgrade unfolds",
+    "body": "ETH saw significant market activity today following a network upgrade event. Analysts at Lumina Pharma noted the price moved 25% within 26 hours, with trading volume reaching $3349M across major exchanges.",
+    "createdAt": "March 19, 2025",
+    "asset": "ETH",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-824161",
+    "source": "CoinTelegraph",
+    "metadata": {
+      "volumeUSD": 3461393222,
+      "exchange": "Kraken"
+    }
+  },
+  {
+    "headline": "DOGE Stabilizes as price surge unfolds",
+    "body": "DOGE saw significant market activity today following a price surge event. Analysts at Nexora Inc. noted the price moved 27% within 32 hours, with trading volume reaching $1829M across major exchanges.",
+    "createdAt": 1773945000,
+    "asset": "DOGE",
+    "eventType": "price_surge",
+    "id": "CRYPTO-766459",
+    "source": "Decrypt",
+    "priceChangePercent": 28,
+    "metadata": {
+      "volumeUSD": 7188660633,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "DOT Stabilizes as regulatory action unfolds",
+    "body": "DOT saw significant market activity today following a regulatory action event. Analysts at Brandt Automotive AG noted the price moved 16% within 6 hours, with trading volume reaching $4669M across major exchanges.",
+    "createdAt": "2026-04-07T00:00:00Z",
+    "asset": "DOT",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-886931",
+    "source": "Decrypt",
+    "priceChangePercent": -22,
+    "metadata": {
+      "volumeUSD": 8049781901,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "DOGE Stabilizes as regulatory action unfolds",
+    "body": "DOGE saw significant market activity today following a regulatory action event. Analysts at Aurora Biotech noted the price moved 39% within 45 hours, with trading volume reaching $4626M across major exchanges.",
+    "createdAt": "2026-07-24T00:00:00",
+    "asset": "DOGE",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-641722",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 16
+  },
+  {
+    "headline": "LINK Surges as partnership unfolds",
+    "body": "LINK saw significant market activity today following a partnership event. Analysts at Brightline Corp noted the price moved 19% within 15 hours, with trading volume reaching $6725M across major exchanges.",
+    "createdAt": "2026-12-10T00:00:00Z",
+    "asset": "LINK",
+    "eventType": "partnership",
+    "id": "CRYPTO-421080",
+    "source": "The Block",
+    "priceChangePercent": -36,
+    "metadata": {
+      "volumeUSD": 5815705115,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "ADA Surges as exchange listing unfolds",
+    "body": "ADA saw significant market activity today following a exchange listing event. Analysts at RouteSense noted the price moved 13% within 21 hours, with trading volume reaching $2058M across major exchanges.",
+    "createdAt": "Fri, 03 Jul 2026 00:00:00 GMT",
+    "asset": "ADA",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-294143",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 31
+  },
+  {
+    "headline": "ADA Stabilizes as exchange listing unfolds",
+    "body": "ADA saw significant market activity today following a exchange listing event. Analysts at Orbital Dynamics noted the price moved 20% within 1 hours, with trading volume reaching $8851M across major exchanges.",
+    "createdAt": 1746815400,
+    "asset": "ADA",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-147726",
+    "source": "CoinDesk",
+    "priceChangePercent": -9
+  },
+  {
+    "headline": "DOT Rallies as regulatory action unfolds",
+    "body": "DOT saw significant market activity today following a regulatory action event. Analysts at Crestview Properties noted the price moved 29% within 22 hours, with trading volume reaching $3120M across major exchanges.",
+    "createdAt": 1740162600,
+    "asset": "DOT",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-600935",
+    "source": "CoinDesk",
+    "priceChangePercent": 26,
+    "metadata": {
+      "volumeUSD": 3048284698,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "DOT Surges as regulatory action unfolds",
+    "body": "DOT saw significant market activity today following a regulatory action event. Analysts at Pinnacle Mutual noted the price moved 8% within 36 hours, with trading volume reaching $6918M across major exchanges.",
+    "createdAt": "September 13, 2026",
+    "asset": "DOT",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-929151",
+    "source": "CoinTelegraph"
+  },
+  {
+    "headline": "ETH Drops as exchange listing unfolds",
+    "body": "ETH saw significant market activity today following a exchange listing event. Analysts at Aurora Biotech noted the price moved 6% within 11 hours, with trading volume reaching $4029M across major exchanges.",
+    "createdAt": "June 27, 2025",
+    "asset": "ETH",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-178711",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 27,
+    "metadata": {
+      "volumeUSD": 6945366946,
+      "exchange": "Kraken"
+    }
+  },
+  {
+    "headline": "ADA Rallies as regulatory action unfolds",
+    "body": "ADA saw significant market activity today following a regulatory action event. Analysts at Brightline Corp noted the price moved 15% within 17 hours, with trading volume reaching $3341M across major exchanges.",
+    "createdAt": "2026-03-12T00:00:00",
+    "asset": "ADA",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-671015",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 18
+  },
+  {
+    "headline": "DOT Rallies as regulatory action unfolds",
+    "body": "DOT saw significant market activity today following a regulatory action event. Analysts at Quantix Systems noted the price moved 30% within 45 hours, with trading volume reaching $5082M across major exchanges.",
+    "createdAt": "12/18/2026",
+    "asset": "DOT",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-385470",
+    "source": "Decrypt",
+    "priceChangePercent": -6
+  },
+  {
+    "headline": "BTC Drops as price surge unfolds",
+    "body": "BTC saw significant market activity today following a price surge event. Analysts at GlobalBank noted the price moved 37% within 38 hours, with trading volume reaching $439M across major exchanges.",
+    "createdAt": 1795113000,
+    "asset": "BTC",
+    "eventType": "price_surge",
+    "id": "CRYPTO-704238",
+    "source": "CoinDesk",
+    "priceChangePercent": 31
+  },
+  {
+    "headline": "LINK Rallies as price surge unfolds",
+    "body": "LINK saw significant market activity today following a price surge event. Analysts at Solace Health noted the price moved 27% within 22 hours, with trading volume reaching $5360M across major exchanges.",
+    "createdAt": "2026-11-18T00:00:00",
+    "asset": "LINK",
+    "eventType": "price_surge",
+    "id": "CRYPTO-999398",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -27,
+    "metadata": {
+      "volumeUSD": 8454542654,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "DOGE Stabilizes as regulatory action unfolds",
+    "body": "DOGE saw significant market activity today following a regulatory action event. Analysts at Quantix Systems noted the price moved 26% within 33 hours, with trading volume reaching $118M across major exchanges.",
+    "createdAt": "November 05, 2026",
+    "asset": "DOGE",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-584417",
+    "source": "Decrypt",
+    "priceChangePercent": 13,
+    "metadata": {
+      "volumeUSD": 321670908,
+      "exchange": "Kraken"
+    }
+  },
+  {
+    "headline": "ADA Rallies as partnership unfolds",
+    "body": "ADA saw significant market activity today following a partnership event. Analysts at Quantix Systems noted the price moved 2% within 41 hours, with trading volume reaching $4020M across major exchanges.",
+    "createdAt": "2026-12-28T00:00:00Z",
+    "asset": "ADA",
+    "eventType": "partnership",
+    "id": "CRYPTO-425845",
+    "source": "CoinDesk",
+    "priceChangePercent": -6
+  },
+  {
+    "headline": "SOL Stabilizes as partnership unfolds",
+    "body": "SOL saw significant market activity today following a partnership event. Analysts at Northgate Retail noted the price moved 18% within 27 hours, with trading volume reaching $8005M across major exchanges.",
+    "createdAt": "2026-04-29T00:00:00Z",
+    "asset": "SOL",
+    "eventType": "partnership",
+    "id": "CRYPTO-578975",
+    "source": "CoinTelegraph",
+    "metadata": {
+      "volumeUSD": 3876677517,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "AVAX Stabilizes as hack unfolds",
+    "body": "AVAX saw significant market activity today following a hack event. Analysts at TechGiant Corp noted the price moved 1% within 19 hours, with trading volume reaching $4991M across major exchanges.",
+    "createdAt": "August 25, 2026",
+    "asset": "AVAX",
+    "eventType": "hack",
+    "id": "CRYPTO-791998",
+    "source": "Decrypt",
+    "priceChangePercent": 29,
+    "metadata": {
+      "volumeUSD": 5877263354,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "DOGE Drops as exchange listing unfolds",
+    "body": "DOGE saw significant market activity today following a exchange listing event. Analysts at Lumina Pharma noted the price moved 25% within 15 hours, with trading volume reaching $6830M across major exchanges.",
+    "createdAt": 1739471400,
+    "asset": "DOGE",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-880879",
+    "source": "Decrypt",
+    "metadata": {
+      "volumeUSD": 5048254671,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "DOT Surges as hack unfolds",
+    "body": "DOT saw significant market activity today following a hack event. Analysts at Brandt Automotive AG noted the price moved 29% within 7 hours, with trading volume reaching $8717M across major exchanges.",
+    "createdAt": "2026-04-13T00:00:00",
+    "asset": "DOT",
+    "eventType": "hack",
+    "id": "CRYPTO-857537",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -10
+  },
+  {
+    "headline": "DOGE Stabilizes as etf approval unfolds",
+    "body": "DOGE saw significant market activity today following a etf approval event. Analysts at Meridian Financial noted the price moved 32% within 35 hours, with trading volume reaching $688M across major exchanges.",
+    "createdAt": "2026-09-25T00:00:00",
+    "asset": "DOGE",
+    "eventType": "etf_approval",
+    "id": "CRYPTO-346174",
+    "source": "The Block",
+    "priceChangePercent": 6,
+    "metadata": {
+      "volumeUSD": 3847699292,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "ADA Surges as network upgrade unfolds",
+    "body": "ADA saw significant market activity today following a network upgrade event. Analysts at Granite Capital noted the price moved 4% within 19 hours, with trading volume reaching $5973M across major exchanges.",
+    "createdAt": "01/19/2026",
+    "asset": "ADA",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-252640",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -37,
+    "metadata": {
+      "volumeUSD": 873338452,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "AVAX Rallies as exchange listing unfolds",
+    "body": "AVAX saw significant market activity today following a exchange listing event. Analysts at Oceanic Carriers Ltd. noted the price moved 38% within 10 hours, with trading volume reaching $3904M across major exchanges.",
+    "createdAt": "Sat, 18 Apr 2026 00:00:00 GMT",
+    "asset": "AVAX",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-366314",
+    "source": "Decrypt",
+    "metadata": {
+      "volumeUSD": 2447621138,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "DOGE Rallies as regulatory action unfolds",
+    "body": "DOGE saw significant market activity today following a regulatory action event. Analysts at Apex Pharmaceuticals noted the price moved 17% within 30 hours, with trading volume reaching $5049M across major exchanges.",
+    "createdAt": "07/23/2025",
+    "asset": "DOGE",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-994787",
+    "source": "Decrypt",
+    "priceChangePercent": 16
+  },
+  {
+    "headline": "AVAX Surges as regulatory action unfolds",
+    "body": "AVAX saw significant market activity today following a regulatory action event. Analysts at Lumina Pharma noted the price moved 4% within 39 hours, with trading volume reaching $8238M across major exchanges.",
+    "createdAt": "2025-10-21T00:00:00Z",
+    "asset": "AVAX",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-736553",
+    "source": "The Block",
+    "priceChangePercent": 13
+  },
+  {
+    "headline": "BTC Rallies as regulatory action unfolds",
+    "body": "BTC saw significant market activity today following a regulatory action event. Analysts at Vertex Holdings noted the price moved 38% within 24 hours, with trading volume reaching $2253M across major exchanges.",
+    "createdAt": 1743618600,
+    "asset": "BTC",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-442589",
+    "source": "Decrypt",
+    "priceChangePercent": 13
+  },
+  {
+    "headline": "ADA Stabilizes as partnership unfolds",
+    "body": "ADA saw significant market activity today following a partnership event. Analysts at RouteSense noted the price moved 22% within 8 hours, with trading volume reaching $7773M across major exchanges.",
+    "createdAt": "2025-03-19T00:00:00Z",
+    "asset": "ADA",
+    "eventType": "partnership",
+    "id": "CRYPTO-890785",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -36,
+    "metadata": {
+      "volumeUSD": 7790920484,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "ETH Stabilizes as partnership unfolds",
+    "body": "ETH saw significant market activity today following a partnership event. Analysts at GlobalBank noted the price moved 17% within 38 hours, with trading volume reaching $6342M across major exchanges.",
+    "createdAt": 1792089000,
+    "asset": "ETH",
+    "eventType": "partnership",
+    "id": "CRYPTO-213609",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -2
+  },
+  {
+    "headline": "LINK Rallies as regulatory action unfolds",
+    "body": "LINK saw significant market activity today following a regulatory action event. Analysts at Quantix Systems noted the price moved 9% within 3 hours, with trading volume reaching $709M across major exchanges.",
+    "createdAt": "11/08/2025",
+    "asset": "LINK",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-221761",
+    "source": "CoinDesk",
+    "priceChangePercent": 35,
+    "metadata": {
+      "volumeUSD": 6343352390,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "SOL Surges as etf approval unfolds",
+    "body": "SOL saw significant market activity today following a etf approval event. Analysts at TechGiant Corp noted the price moved 32% within 40 hours, with trading volume reaching $6786M across major exchanges.",
+    "createdAt": "2025-10-14T00:00:00",
+    "asset": "SOL",
+    "eventType": "etf_approval",
+    "id": "CRYPTO-823811",
+    "source": "The Block",
+    "priceChangePercent": 29,
+    "metadata": {
+      "volumeUSD": 1657724698,
+      "exchange": "Kraken"
+    }
+  },
+  {
+    "headline": "DOGE Rallies as network upgrade unfolds",
+    "body": "DOGE saw significant market activity today following a network upgrade event. Analysts at Aurora Biotech noted the price moved 13% within 8 hours, with trading volume reaching $7550M across major exchanges.",
+    "createdAt": "Fri, 04 Apr 2025 00:00:00 GMT",
+    "asset": "DOGE",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-322409",
+    "source": "CoinDesk",
+    "priceChangePercent": 22
+  },
+  {
+    "headline": "MATIC Drops as exchange listing unfolds",
+    "body": "MATIC saw significant market activity today following a exchange listing event. Analysts at TechGiant Corp noted the price moved 15% within 22 hours, with trading volume reaching $2517M across major exchanges.",
+    "createdAt": "2026-09-03T00:00:00",
+    "asset": "MATIC",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-390743",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 35,
+    "metadata": {
+      "volumeUSD": 849459431,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "DOGE Stabilizes as exchange listing unfolds",
+    "body": "DOGE saw significant market activity today following a exchange listing event. Analysts at Nexora Inc. noted the price moved 12% within 17 hours, with trading volume reaching $958M across major exchanges.",
+    "createdAt": "Sat, 10 May 2025 00:00:00 GMT",
+    "asset": "DOGE",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-541409",
+    "source": "CoinDesk",
+    "priceChangePercent": 31,
+    "metadata": {
+      "volumeUSD": 2649776132,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "DOT Stabilizes as network upgrade unfolds",
+    "body": "DOT saw significant market activity today following a network upgrade event. Analysts at Falcon Robotics noted the price moved 2% within 4 hours, with trading volume reaching $7947M across major exchanges.",
+    "createdAt": "02/16/2026",
+    "asset": "DOT",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-819425",
+    "source": "CoinDesk",
+    "priceChangePercent": -29,
+    "metadata": {
+      "volumeUSD": 4741959772,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "ADA Rallies as hack unfolds",
+    "body": "ADA saw significant market activity today following a hack event. Analysts at Vantix Corp noted the price moved 34% within 19 hours, with trading volume reaching $7533M across major exchanges.",
+    "createdAt": "June 02, 2026",
+    "asset": "ADA",
+    "eventType": "hack",
+    "id": "CRYPTO-551096",
+    "source": "CoinDesk",
+    "priceChangePercent": 36
+  },
+  {
+    "headline": "AVAX Rallies as hack unfolds",
+    "body": "AVAX saw significant market activity today following a hack event. Analysts at Marlow & Co. noted the price moved 27% within 47 hours, with trading volume reaching $1657M across major exchanges.",
+    "createdAt": "11/17/2025",
+    "asset": "AVAX",
+    "eventType": "hack",
+    "id": "CRYPTO-427704",
+    "source": "The Block",
+    "priceChangePercent": -10
+  },
+  {
+    "headline": "ETH Surges as etf approval unfolds",
+    "body": "ETH saw significant market activity today following a etf approval event. Analysts at RouteSense noted the price moved 24% within 9 hours, with trading volume reaching $1082M across major exchanges.",
+    "createdAt": "August 24, 2026",
+    "asset": "ETH",
+    "eventType": "etf_approval",
+    "id": "CRYPTO-688967",
+    "source": "The Block",
+    "priceChangePercent": 27
+  },
+  {
+    "headline": "DOT Stabilizes as regulatory action unfolds",
+    "body": "DOT saw significant market activity today following a regulatory action event. Analysts at Quantix Systems noted the price moved 37% within 33 hours, with trading volume reaching $3585M across major exchanges.",
+    "createdAt": "Sun, 08 Jun 2025 00:00:00 GMT",
+    "asset": "DOT",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-605612",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 23,
+    "metadata": {
+      "volumeUSD": 1678662692,
+      "exchange": "Kraken"
+    }
+  },
+  {
+    "headline": "AVAX Stabilizes as network upgrade unfolds",
+    "body": "AVAX saw significant market activity today following a network upgrade event. Analysts at Nexora Inc. noted the price moved 12% within 18 hours, with trading volume reaching $5162M across major exchanges.",
+    "createdAt": 1765650600,
+    "asset": "AVAX",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-106402",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 37,
+    "metadata": {
+      "volumeUSD": 398867122,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "MATIC Rallies as exchange listing unfolds",
+    "body": "MATIC saw significant market activity today following a exchange listing event. Analysts at Tidewater Shipping noted the price moved 30% within 22 hours, with trading volume reaching $2678M across major exchanges.",
+    "createdAt": 1768329000,
+    "asset": "MATIC",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-856648",
+    "source": "The Block",
+    "priceChangePercent": 4,
+    "metadata": {
+      "volumeUSD": 8903662851,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "AVAX Rallies as partnership unfolds",
+    "body": "AVAX saw significant market activity today following a partnership event. Analysts at Tidewater Shipping noted the price moved 18% within 14 hours, with trading volume reaching $8494M across major exchanges.",
+    "createdAt": 1745692200,
+    "asset": "AVAX",
+    "eventType": "partnership",
+    "id": "CRYPTO-550797",
+    "source": "CoinDesk",
+    "priceChangePercent": -38,
+    "metadata": {
+      "volumeUSD": 7260279830,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "DOT Surges as network upgrade unfolds",
+    "body": "DOT saw significant market activity today following a network upgrade event. Analysts at Cedarwood Group noted the price moved 20% within 14 hours, with trading volume reaching $2348M across major exchanges.",
+    "createdAt": 1758220200,
+    "asset": "DOT",
+    "eventType": "network_upgrade",
+    "id": "CRYPTO-444061",
+    "source": "CoinDesk",
+    "priceChangePercent": 32,
+    "metadata": {
+      "volumeUSD": 854603440,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "XRP Surges as hack unfolds",
+    "body": "XRP saw significant market activity today following a hack event. Analysts at Marlow & Co. noted the price moved 3% within 28 hours, with trading volume reaching $407M across major exchanges.",
+    "createdAt": "2026-04-16T00:00:00",
+    "asset": "XRP",
+    "eventType": "hack",
+    "id": "CRYPTO-428267",
+    "source": "Decrypt",
+    "priceChangePercent": -27,
+    "metadata": {
+      "volumeUSD": 1839600515,
+      "exchange": "Kraken"
+    }
+  },
+  {
+    "headline": "DOT Stabilizes as partnership unfolds",
+    "body": "DOT saw significant market activity today following a partnership event. Analysts at Brightline Corp noted the price moved 28% within 7 hours, with trading volume reaching $4086M across major exchanges.",
+    "createdAt": "March 23, 2026",
+    "asset": "DOT",
+    "eventType": "partnership",
+    "id": "CRYPTO-519902",
+    "source": "CoinDesk",
+    "priceChangePercent": -20,
+    "metadata": {
+      "volumeUSD": 5346612046,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "ETH Stabilizes as exchange listing unfolds",
+    "body": "ETH saw significant market activity today following a exchange listing event. Analysts at Solace Health noted the price moved 10% within 16 hours, with trading volume reaching $1784M across major exchanges.",
+    "createdAt": 1748543400,
+    "asset": "ETH",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-306854",
+    "source": "CoinTelegraph",
+    "priceChangePercent": 5
+  },
+  {
+    "headline": "DOT Stabilizes as hack unfolds",
+    "body": "DOT saw significant market activity today following a hack event. Analysts at Helios Energy noted the price moved 29% within 5 hours, with trading volume reaching $7782M across major exchanges.",
+    "createdAt": "Sun, 29 Mar 2026 00:00:00 GMT",
+    "asset": "DOT",
+    "eventType": "hack",
+    "id": "CRYPTO-417530",
+    "source": "The Block",
+    "priceChangePercent": 23,
+    "metadata": {
+      "volumeUSD": 5728158856,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "DOGE Surges as regulatory action unfolds",
+    "body": "DOGE saw significant market activity today following a regulatory action event. Analysts at Meridian Financial noted the price moved 6% within 40 hours, with trading volume reaching $8407M across major exchanges.",
+    "createdAt": "01/29/2026",
+    "asset": "DOGE",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-708519",
+    "source": "CoinDesk",
+    "priceChangePercent": -37
+  },
+  {
+    "headline": "DOGE Drops as price surge unfolds",
+    "body": "DOGE saw significant market activity today following a price surge event. Analysts at Vertex Holdings noted the price moved 16% within 46 hours, with trading volume reaching $7272M across major exchanges.",
+    "createdAt": "March 26, 2026",
+    "asset": "DOGE",
+    "eventType": "price_surge",
+    "id": "CRYPTO-648141",
+    "source": "CoinTelegraph"
+  },
+  {
+    "headline": "BTC Surges as hack unfolds",
+    "body": "BTC saw significant market activity today following a hack event. Analysts at Granite Capital noted the price moved 7% within 36 hours, with trading volume reaching $6433M across major exchanges.",
+    "createdAt": 1760725800,
+    "asset": "BTC",
+    "eventType": "hack",
+    "id": "CRYPTO-858889",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -6,
+    "metadata": {
+      "volumeUSD": 5897436140,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "ETH Rallies as regulatory action unfolds",
+    "body": "ETH saw significant market activity today following a regulatory action event. Analysts at Meridian Financial noted the price moved 22% within 9 hours, with trading volume reaching $8724M across major exchanges.",
+    "createdAt": "Sun, 06 Apr 2025 00:00:00 GMT",
+    "asset": "ETH",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-803024",
+    "source": "Decrypt",
+    "priceChangePercent": -2,
+    "metadata": {
+      "volumeUSD": 5314917780,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "SOL Surges as price crash unfolds",
+    "body": "SOL saw significant market activity today following a price crash event. Analysts at Stratos Logistics noted the price moved 7% within 33 hours, with trading volume reaching $8943M across major exchanges.",
+    "createdAt": "2026-06-24T00:00:00",
+    "asset": "SOL",
+    "eventType": "price_crash",
+    "id": "CRYPTO-794083",
+    "source": "The Block",
+    "priceChangePercent": 39
+  },
+  {
+    "headline": "BTC Stabilizes as etf approval unfolds",
+    "body": "BTC saw significant market activity today following a etf approval event. Analysts at GlobalBank noted the price moved 16% within 29 hours, with trading volume reaching $4768M across major exchanges.",
+    "createdAt": "2026-04-05T00:00:00Z",
+    "asset": "BTC",
+    "eventType": "etf_approval",
+    "id": "CRYPTO-659951",
+    "source": "CoinTelegraph",
+    "metadata": {
+      "volumeUSD": 5228260438,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "ADA Rallies as etf approval unfolds",
+    "body": "ADA saw significant market activity today following a etf approval event. Analysts at Orbital Dynamics noted the price moved 13% within 39 hours, with trading volume reaching $2367M across major exchanges.",
+    "createdAt": "2025-09-14T00:00:00",
+    "asset": "ADA",
+    "eventType": "etf_approval",
+    "id": "CRYPTO-772324",
+    "source": "Decrypt"
+  },
+  {
+    "headline": "ADA Drops as partnership unfolds",
+    "body": "ADA saw significant market activity today following a partnership event. Analysts at TechGiant Corp noted the price moved 28% within 6 hours, with trading volume reaching $3737M across major exchanges.",
+    "createdAt": 1775500200,
+    "asset": "ADA",
+    "eventType": "partnership",
+    "id": "CRYPTO-127965",
+    "source": "Decrypt",
+    "priceChangePercent": 26,
+    "metadata": {
+      "volumeUSD": 5407626407,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "BTC Surges as hack unfolds",
+    "body": "BTC saw significant market activity today following a hack event. Analysts at TechGiant Corp noted the price moved 22% within 10 hours, with trading volume reaching $2354M across major exchanges.",
+    "createdAt": 1739039400,
+    "asset": "BTC",
+    "eventType": "hack",
+    "id": "CRYPTO-970068",
+    "source": "Decrypt",
+    "priceChangePercent": 31,
+    "metadata": {
+      "volumeUSD": 440272119,
+      "exchange": "Kraken"
+    }
+  },
+  {
+    "headline": "SOL Surges as etf approval unfolds",
+    "body": "SOL saw significant market activity today following a etf approval event. Analysts at NeuroLeap noted the price moved 19% within 16 hours, with trading volume reaching $5034M across major exchanges.",
+    "createdAt": "2025-05-05T00:00:00",
+    "asset": "SOL",
+    "eventType": "etf_approval",
+    "id": "CRYPTO-350021",
+    "source": "Decrypt",
+    "priceChangePercent": -5
+  },
+  {
+    "headline": "DOT Drops as exchange listing unfolds",
+    "body": "DOT saw significant market activity today following a exchange listing event. Analysts at Stratos Logistics noted the price moved 28% within 1 hours, with trading volume reaching $5880M across major exchanges.",
+    "createdAt": "September 04, 2025",
+    "asset": "DOT",
+    "eventType": "exchange_listing",
+    "id": "CRYPTO-536802",
+    "source": "CoinTelegraph"
+  },
+  {
+    "headline": "BTC Stabilizes as etf approval unfolds",
+    "body": "BTC saw significant market activity today following a etf approval event. Analysts at Aurora Biotech noted the price moved 2% within 23 hours, with trading volume reaching $1206M across major exchanges.",
+    "createdAt": "2025-12-20T00:00:00Z",
+    "asset": "BTC",
+    "eventType": "etf_approval",
+    "id": "CRYPTO-868544",
+    "source": "CoinDesk",
+    "priceChangePercent": -9
+  },
+  {
+    "headline": "LINK Drops as partnership unfolds",
+    "body": "LINK saw significant market activity today following a partnership event. Analysts at Helios Grid noted the price moved 9% within 5 hours, with trading volume reaching $7598M across major exchanges.",
+    "createdAt": 1738866600,
+    "asset": "LINK",
+    "eventType": "partnership",
+    "id": "CRYPTO-311383",
+    "source": "CoinDesk",
+    "priceChangePercent": 3
+  },
+  {
+    "headline": "XRP Stabilizes as regulatory action unfolds",
+    "body": "XRP saw significant market activity today following a regulatory action event. Analysts at Brandt Automotive AG noted the price moved 4% within 42 hours, with trading volume reaching $5538M across major exchanges.",
+    "createdAt": "2025-10-07T00:00:00",
+    "asset": "XRP",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-938171",
+    "source": "The Block",
+    "priceChangePercent": -26,
+    "metadata": {
+      "volumeUSD": 6055593943,
+      "exchange": "Coinbase"
+    }
+  },
+  {
+    "headline": "LINK Stabilizes as hack unfolds",
+    "body": "LINK saw significant market activity today following a hack event. Analysts at Helios Grid noted the price moved 6% within 47 hours, with trading volume reaching $7055M across major exchanges.",
+    "createdAt": "03/22/2025",
+    "asset": "LINK",
+    "eventType": "hack",
+    "id": "CRYPTO-731718",
+    "source": "CoinTelegraph",
+    "priceChangePercent": -21
+  },
+  {
+    "headline": "AVAX Rallies as price crash unfolds",
+    "body": "AVAX saw significant market activity today following a price crash event. Analysts at Solace Health noted the price moved 29% within 3 hours, with trading volume reaching $5876M across major exchanges.",
+    "createdAt": "09/22/2026",
+    "asset": "AVAX",
+    "eventType": "price_crash",
+    "id": "CRYPTO-387892",
+    "source": "CoinDesk",
+    "priceChangePercent": 26,
+    "metadata": {
+      "volumeUSD": 3018046336,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "DOT Surges as partnership unfolds",
+    "body": "DOT saw significant market activity today following a partnership event. Analysts at Helios Energy noted the price moved 5% within 16 hours, with trading volume reaching $6101M across major exchanges.",
+    "createdAt": "01/06/2026",
+    "asset": "DOT",
+    "eventType": "partnership",
+    "id": "CRYPTO-694799",
+    "source": "CoinDesk",
+    "metadata": {
+      "volumeUSD": 5992752604,
+      "exchange": "Binance"
+    }
+  },
+  {
+    "headline": "MATIC Rallies as hack unfolds",
+    "body": "MATIC saw significant market activity today following a hack event. Analysts at Granite Capital noted the price moved 18% within 16 hours, with trading volume reaching $1958M across major exchanges.",
+    "createdAt": "Mon, 27 Jan 2025 00:00:00 GMT",
+    "asset": "MATIC",
+    "eventType": "hack",
+    "id": "CRYPTO-295085",
+    "source": "Decrypt",
+    "priceChangePercent": -36,
+    "metadata": {
+      "volumeUSD": 7723414405,
+      "exchange": "OKX"
+    }
+  },
+  {
+    "headline": "DOT Rallies as regulatory action unfolds",
+    "body": "DOT saw significant market activity today following a regulatory action event. Analysts at Cedarwood Group noted the price moved 8% within 9 hours, with trading volume reaching $1313M across major exchanges.",
+    "createdAt": "2026-04-08T00:00:00Z",
+    "asset": "DOT",
+    "eventType": "regulatory_action",
+    "id": "CRYPTO-848022",
+    "source": "Decrypt",
+    "priceChangePercent": 21
+  }
+]

@@ -1,0 +1,902 @@
+[
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has documented cases affecting over 1,178,132 displaced families in drought-stricken areas of East Africa. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 1178132,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has assisted over 54,556 cholera cases in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "East Africa",
+      "casesTreated": 54556,
+      "reportPeriod": "Oct-Dec 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has documented cases affecting over 151,391 cholera cases in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "Sahel",
+      "casesTreated": 151391,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has assisted over 114,075 children in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "South Sudan",
+      "casesTreated": 114075,
+      "reportPeriod": "Oct-Dec 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has assisted over 1,261,637 cholera cases in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "Middle East",
+      "casesTreated": 1261637,
+      "reportPeriod": "Apr-Jun 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has documented cases affecting over 1,364,929 people in flood-affected regions of South Sudan. The organization is appealing for volunteer medical staff.",
+      "region": "Southeast Asia",
+      "casesTreated": 1364929,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has documented cases affecting over 324,767 people in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "East Africa",
+      "casesTreated": 324767,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has treated over 449,704 people in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "Middle East",
+      "casesTreated": 449704,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has treated over 736,068 children in drought-stricken areas of East Africa. The organization is appealing for volunteer medical staff.",
+      "region": "South Sudan",
+      "casesTreated": 736068,
+      "reportPeriod": "Oct-Dec 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has documented cases affecting over 975,725 people in drought-stricken areas of East Africa. The organization is calling for urgent international funding.",
+      "region": "Sahel",
+      "casesTreated": 975725,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has documented cases affecting over 1,378,831 displaced families in conflict zones in the Sahel. The organization is calling for urgent international funding.",
+      "region": "Sahel",
+      "casesTreated": 1378831,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has assisted over 1,477,036 cholera cases in conflict zones in the Sahel. The organization is calling for urgent international funding.",
+      "region": "East Africa",
+      "casesTreated": 1477036,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has treated over 539,804 people in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "Sahel",
+      "casesTreated": 539804,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has documented cases affecting over 785,140 displaced families in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "Southeast Asia",
+      "casesTreated": 785140,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has documented cases affecting over 115,726 cholera cases in conflict zones in the Sahel. The organization is requesting additional supplies.",
+      "region": "East Africa",
+      "casesTreated": 115726,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has assisted over 773,648 displaced families in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "Southeast Asia",
+      "casesTreated": 773648,
+      "reportPeriod": "Apr-Jun 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has treated over 1,418,040 displaced families in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "Southeast Asia",
+      "casesTreated": 1418040,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has documented cases affecting over 476,672 people in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 476672,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has assisted over 511,960 people in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 511960,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has treated over 234,195 displaced families in drought-stricken areas of East Africa. The organization is calling for urgent international funding.",
+      "region": "East Africa",
+      "casesTreated": 234195,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has documented cases affecting over 859,358 cholera cases in drought-stricken areas of East Africa. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 859358,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has documented cases affecting over 1,735,486 children in conflict zones in the Sahel. The organization is calling for urgent international funding.",
+      "region": "Sahel",
+      "casesTreated": 1735486,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has assisted over 1,108,325 displaced families in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "Southeast Asia",
+      "casesTreated": 1108325,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has treated over 1,752,662 children in refugee camps in the Middle East. The organization is calling for urgent international funding.",
+      "region": "Southeast Asia",
+      "casesTreated": 1752662,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has assisted over 440,129 children in flood-affected regions of South Sudan. The organization is calling for urgent international funding.",
+      "region": "South Sudan",
+      "casesTreated": 440129,
+      "reportPeriod": "Oct-Dec 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has documented cases affecting over 798,076 people in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "Southeast Asia",
+      "casesTreated": 798076,
+      "reportPeriod": "Apr-Jun 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has treated over 790,929 children in flood-affected regions of South Sudan. The organization is appealing for volunteer medical staff.",
+      "region": "Southeast Asia",
+      "casesTreated": 790929,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has documented cases affecting over 1,265,288 children in flood-affected regions of South Sudan. The organization is calling for urgent international funding.",
+      "region": "Middle East",
+      "casesTreated": 1265288,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has treated over 1,696,003 people in flood-affected regions of South Sudan. The organization is calling for urgent international funding.",
+      "region": "Sahel",
+      "casesTreated": 1696003,
+      "reportPeriod": "Oct-Dec 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has documented cases affecting over 534,722 cholera cases in refugee camps in the Middle East. The organization is calling for urgent international funding.",
+      "region": "East Africa",
+      "casesTreated": 534722,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has assisted over 75,375 displaced families in flood-affected regions of South Sudan. The organization is calling for urgent international funding.",
+      "region": "East Africa",
+      "casesTreated": 75375,
+      "reportPeriod": "Apr-Jun 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has documented cases affecting over 1,373,173 children in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "Southeast Asia",
+      "casesTreated": 1373173,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has documented cases affecting over 67,532 children in conflict zones in the Sahel. The organization is requesting additional supplies.",
+      "region": "East Africa",
+      "casesTreated": 67532,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has documented cases affecting over 1,919,870 cholera cases in refugee camps in the Middle East. The organization is appealing for volunteer medical staff.",
+      "region": "Southeast Asia",
+      "casesTreated": 1919870,
+      "reportPeriod": "Apr-Jun 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has documented cases affecting over 1,029,903 cholera cases in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "South Sudan",
+      "casesTreated": 1029903,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has assisted over 220,375 children in conflict zones in the Sahel. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 220375,
+      "reportPeriod": "Oct-Dec 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has assisted over 871,857 displaced families in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "Middle East",
+      "casesTreated": 871857,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has documented cases affecting over 219,440 people in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 219440,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has treated over 1,569,365 people in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "Sahel",
+      "casesTreated": 1569365,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has treated over 1,446,924 children in refugee camps in the Middle East. The organization is appealing for volunteer medical staff.",
+      "region": "Southeast Asia",
+      "casesTreated": 1446924,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has treated over 1,633,105 displaced families in conflict zones in the Sahel. The organization is calling for urgent international funding.",
+      "region": "Middle East",
+      "casesTreated": 1633105,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has treated over 1,889,375 cholera cases in drought-stricken areas of East Africa. The organization is requesting additional supplies.",
+      "region": "Sahel",
+      "casesTreated": 1889375,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has treated over 1,701,250 displaced families in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "Middle East",
+      "casesTreated": 1701250,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has documented cases affecting over 915,128 cholera cases in refugee camps in the Middle East. The organization is calling for urgent international funding.",
+      "region": "Sahel",
+      "casesTreated": 915128,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has assisted over 1,620,132 cholera cases in conflict zones in the Sahel. The organization is requesting additional supplies.",
+      "region": "Southeast Asia",
+      "casesTreated": 1620132,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has treated over 1,878,787 displaced families in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 1878787,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has documented cases affecting over 343,251 people in drought-stricken areas of East Africa. The organization is appealing for volunteer medical staff.",
+      "region": "Southeast Asia",
+      "casesTreated": 343251,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has documented cases affecting over 1,468,198 cholera cases in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 1468198,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has assisted over 684,933 cholera cases in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "Southeast Asia",
+      "casesTreated": 684933,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has treated over 627,451 people in drought-stricken areas of East Africa. The organization is appealing for volunteer medical staff.",
+      "region": "South Sudan",
+      "casesTreated": 627451,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has documented cases affecting over 1,946,176 cholera cases in refugee camps in the Middle East. The organization is appealing for volunteer medical staff.",
+      "region": "East Africa",
+      "casesTreated": 1946176,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has documented cases affecting over 255,457 displaced families in refugee camps in the Middle East. The organization is appealing for volunteer medical staff.",
+      "region": "Southeast Asia",
+      "casesTreated": 255457,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has treated over 160,060 cholera cases in flood-affected regions of South Sudan. The organization is appealing for volunteer medical staff.",
+      "region": "South Sudan",
+      "casesTreated": 160060,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has assisted over 1,331,370 people in flood-affected regions of South Sudan. The organization is appealing for volunteer medical staff.",
+      "region": "East Africa",
+      "casesTreated": 1331370,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has assisted over 1,098,730 people in flood-affected regions of South Sudan. The organization is calling for urgent international funding.",
+      "region": "South Sudan",
+      "casesTreated": 1098730,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has documented cases affecting over 624,232 displaced families in drought-stricken areas of East Africa. The organization is appealing for volunteer medical staff.",
+      "region": "East Africa",
+      "casesTreated": 624232,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has treated over 1,670,807 cholera cases in refugee camps in the Middle East. The organization is appealing for volunteer medical staff.",
+      "region": "Sahel",
+      "casesTreated": 1670807,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has documented cases affecting over 601,510 children in drought-stricken areas of East Africa. The organization is appealing for volunteer medical staff.",
+      "region": "Middle East",
+      "casesTreated": 601510,
+      "reportPeriod": "Apr-Jun 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has treated over 895,106 people in conflict zones in the Sahel. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 895106,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has treated over 175,926 people in conflict zones in the Sahel. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 175926,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has documented cases affecting over 1,438,714 cholera cases in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 1438714,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has assisted over 57,176 children in flood-affected regions of South Sudan. The organization is appealing for volunteer medical staff.",
+      "region": "South Sudan",
+      "casesTreated": 57176,
+      "reportPeriod": "Oct-Dec 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has treated over 548,386 displaced families in drought-stricken areas of East Africa. The organization is appealing for volunteer medical staff.",
+      "region": "Middle East",
+      "casesTreated": 548386,
+      "reportPeriod": "Oct-Dec 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has treated over 1,322,488 children in conflict zones in the Sahel. The organization is requesting additional supplies.",
+      "region": "Sahel",
+      "casesTreated": 1322488,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has treated over 999,457 children in drought-stricken areas of East Africa. The organization is appealing for volunteer medical staff.",
+      "region": "Middle East",
+      "casesTreated": 999457,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has assisted over 542,633 cholera cases in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "Middle East",
+      "casesTreated": 542633,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has documented cases affecting over 1,069,221 children in drought-stricken areas of East Africa. The organization is requesting additional supplies.",
+      "region": "East Africa",
+      "casesTreated": 1069221,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has treated over 1,076,377 people in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "Sahel",
+      "casesTreated": 1076377,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has documented cases affecting over 1,967,770 children in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "East Africa",
+      "casesTreated": 1967770,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has documented cases affecting over 1,122,062 cholera cases in flood-affected regions of South Sudan. The organization is calling for urgent international funding.",
+      "region": "Southeast Asia",
+      "casesTreated": 1122062,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has documented cases affecting over 1,794,121 cholera cases in refugee camps in the Middle East. The organization is calling for urgent international funding.",
+      "region": "Southeast Asia",
+      "casesTreated": 1794121,
+      "reportPeriod": "Apr-Jun 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has documented cases affecting over 1,564,934 displaced families in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "Middle East",
+      "casesTreated": 1564934,
+      "reportPeriod": "Apr-Jun 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has documented cases affecting over 1,406,869 displaced families in refugee camps in the Middle East. The organization is appealing for volunteer medical staff.",
+      "region": "Southeast Asia",
+      "casesTreated": 1406869,
+      "reportPeriod": "Oct-Dec 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has treated over 1,123,862 cholera cases in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "Sahel",
+      "casesTreated": 1123862,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has documented cases affecting over 218,909 displaced families in flood-affected regions of South Sudan. The organization is appealing for volunteer medical staff.",
+      "region": "Sahel",
+      "casesTreated": 218909,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has assisted over 922,716 displaced families in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "Middle East",
+      "casesTreated": 922716,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has documented cases affecting over 262,688 children in drought-stricken areas of East Africa. The organization is calling for urgent international funding.",
+      "region": "Middle East",
+      "casesTreated": 262688,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has documented cases affecting over 1,219,775 children in flood-affected regions of South Sudan. The organization is appealing for volunteer medical staff.",
+      "region": "Middle East",
+      "casesTreated": 1219775,
+      "reportPeriod": "Oct-Dec 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has assisted over 1,674,194 displaced families in refugee camps in the Middle East. The organization is appealing for volunteer medical staff.",
+      "region": "Southeast Asia",
+      "casesTreated": 1674194,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has documented cases affecting over 795,945 displaced families in conflict zones in the Sahel. The organization is requesting additional supplies.",
+      "region": "Southeast Asia",
+      "casesTreated": 795945,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has assisted over 1,397,421 cholera cases in refugee camps in the Middle East. The organization is appealing for volunteer medical staff.",
+      "region": "Middle East",
+      "casesTreated": 1397421,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has assisted over 755,406 displaced families in flood-affected regions of South Sudan. The organization is calling for urgent international funding.",
+      "region": "East Africa",
+      "casesTreated": 755406,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has assisted over 782,858 cholera cases in drought-stricken areas of East Africa. The organization is calling for urgent international funding.",
+      "region": "Southeast Asia",
+      "casesTreated": 782858,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has assisted over 287,212 displaced families in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "East Africa",
+      "casesTreated": 287212,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has documented cases affecting over 715,968 cholera cases in refugee camps in the Middle East. The organization is appealing for volunteer medical staff.",
+      "region": "Middle East",
+      "casesTreated": 715968,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has assisted over 1,456,716 children in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "East Africa",
+      "casesTreated": 1456716,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has treated over 1,646,506 displaced families in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "Middle East",
+      "casesTreated": 1646506,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has documented cases affecting over 825,946 cholera cases in refugee camps in the Middle East. The organization is calling for urgent international funding.",
+      "region": "Southeast Asia",
+      "casesTreated": 825946,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has documented cases affecting over 1,858,434 displaced families in refugee camps in the Middle East. The organization is calling for urgent international funding.",
+      "region": "Sahel",
+      "casesTreated": 1858434,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has treated over 1,143,104 children in refugee camps in the Middle East. The organization is appealing for volunteer medical staff.",
+      "region": "East Africa",
+      "casesTreated": 1143104,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has documented cases affecting over 1,906,808 cholera cases in conflict zones in the Sahel. The organization is requesting additional supplies.",
+      "region": "East Africa",
+      "casesTreated": 1906808,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has assisted over 1,274,912 people in refugee camps in the Middle East. The organization is appealing for volunteer medical staff.",
+      "region": "Sahel",
+      "casesTreated": 1274912,
+      "reportPeriod": "Oct-Dec 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Oxfam",
+      "summary": "Oxfam reports it has documented cases affecting over 1,437,663 cholera cases in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "Middle East",
+      "casesTreated": 1437663,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Amnesty International",
+      "summary": "Amnesty International reports it has treated over 1,193,320 people in refugee camps in the Middle East. The organization is calling for urgent international funding.",
+      "region": "Middle East",
+      "casesTreated": 1193320,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has treated over 997,205 cholera cases in conflict zones in the Sahel. The organization is appealing for volunteer medical staff.",
+      "region": "South Sudan",
+      "casesTreated": 997205,
+      "reportPeriod": "Jan-Mar 2026"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Red Cross",
+      "summary": "Red Cross reports it has assisted over 165,100 displaced families in refugee camps in the Middle East. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 165100,
+      "reportPeriod": "Oct-Dec 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has assisted over 122,136 people in flood-affected regions of South Sudan. The organization is requesting additional supplies.",
+      "region": "South Sudan",
+      "casesTreated": 122136,
+      "reportPeriod": "Apr-Jun 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "World Food Programme",
+      "summary": "World Food Programme reports it has documented cases affecting over 655,658 people in conflict zones in the Sahel. The organization is calling for urgent international funding.",
+      "region": "Middle East",
+      "casesTreated": 655658,
+      "reportPeriod": "Jul-Sep 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "UNICEF",
+      "summary": "UNICEF reports it has assisted over 1,753,157 children in drought-stricken areas of East Africa. The organization is requesting additional supplies.",
+      "region": "East Africa",
+      "casesTreated": 1753157,
+      "reportPeriod": "Jan-Mar 2025"
+    }
+  },
+  {
+    "ngoReport": {
+      "organization": "Doctors Without Borders",
+      "summary": "Doctors Without Borders reports it has assisted over 1,471,094 cholera cases in flood-affected regions of South Sudan. The organization is calling for urgent international funding.",
+      "region": "Sahel",
+      "casesTreated": 1471094,
+      "reportPeriod": "Jul-Sep 2026"
+    }
+  }
+]
